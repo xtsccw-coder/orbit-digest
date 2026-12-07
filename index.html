@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>极轨速览 · Orbit Digest</title>
+  <meta name="description" content="全球要闻早报、前沿专题与深度热点图文精选阅读站，仅供亲友内部阅览。" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <meta name="theme-color" content="#faf8f4" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318233a'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='10' fill='none' stroke='%2393c5fd' stroke-width='2.6' transform='rotate(-26 32 32)'/%3E%3Ccircle cx='32' cy='32' r='7.5' fill='%23f8fafc'/%3E%3Ccircle cx='49' cy='23' r='3.6' fill='%23f59e0b'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="readingProgress"></div>
+  </div>
+
+  <div class="page-shell">
+    <!-- 顶部品牌与工具栏 -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a class="brand" href="#home" id="brandLink" aria-label="返回极轨速览首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="32" height="32" fill="none">
+              <rect width="64" height="64" rx="16" fill="currentColor" class="mark-bg"/>
+              <ellipse cx="32" cy="32" rx="22" ry="10" stroke="#7db2ff" stroke-width="2.8" transform="rotate(-26 32 32)"/>
+              <circle cx="32" cy="32" r="7.2" fill="#ffffff"/>
+              <circle cx="49" cy="23" r="3.6" fill="#f59e0b"/>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-title-row">
+              <strong class="brand-name" id="siteTitle">极轨速览</strong>
+              <span class="brand-en" id="siteEn">ORBIT DIGEST</span>
+            </span>
+            <span class="brand-sub" id="siteTagline">全球要闻早报 · 前沿专题 · 热点图文深读</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn search-trigger" id="searchOpenBtn" aria-label="站内搜索（快捷键 Ctrl+K 或 /）">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="btn-label">搜索</span>
+            <kbd class="kbd-hint">/</kbd>
+          </button>
+
+          <button type="button" class="icon-btn" id="bookmarksOpenBtn" aria-label="打开稍后阅读收藏夹" title="我的收藏">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+            <span class="btn-label">收藏</span>
+            <span class="pill-count hidden" id="bookmarkCountBadge">0</span>
+          </button>
+
+          <div class="font-switcher" role="group" aria-label="字号调节">
+            <button type="button" class="font-btn active" data-font-size="md" title="标准字号">标准</button>
+            <button type="button" class="font-btn" data-font-size="lg" title="舒适字号">舒适</button>
+            <button type="button" class="font-btn" data-font-size="xl" title="大字模式">大字</button>
+          </div>
+
+          <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="切换浅色/夜间模式" title="切换夜间模式">
+            <span id="themeIcon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 主频道导航 -->
+      <nav class="channel-nav" aria-label="主频道导航">
+        <div class="channel-nav-inner">
+          <div class="channel-tabs" role="tablist">
+            <a href="#home" class="channel-tab active" data-tab="home" role="tab">今日精选</a>
+            <a href="#radar" class="channel-tab" data-tab="radar" role="tab">
+              全球早报 <span class="tab-num" id="navCountRadar">0</span>
+            </a>
+            <a href="#special" class="channel-tab" data-tab="special" role="tab">
+              前沿专题 <span class="tab-num" id="navCountSpecial">0</span>
+            </a>
+            <a href="#workshop" class="channel-tab" data-tab="workshop" role="tab">
+              工坊热读 <span class="tab-num" id="navCountWorkshop">0</span>
+            </a>
+          </div>
+          <div class="header-meta" id="headerMeta">更新中…</div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 主内容挂载区 -->
+    <main class="main-wrap" id="appMain" aria-live="polite">
+      <div class="loading-box">正在加载最新精选内容…</div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <strong>极轨速览 · Orbit Digest</strong>
+          <span>仅限亲友内部阅览 · 已屏蔽搜索引擎收录 · 所有观点与数据均附原始公开出处</span>
+        </div>
+        <div class="footer-right" id="footerMeta">—</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 回到顶部 -->
+  <button type="button" class="back-top-btn hidden" id="backTopBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+
+  <!-- 全局搜索弹窗 -->
+  <div class="modal-backdrop hidden" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+    <div class="modal-card search-card">
+      <div class="search-head">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="searchInput" placeholder="搜索早报事件、前沿专题或工坊热读…" autocomplete="off" aria-labelledby="searchModalTitle" />
+        <span id="searchModalTitle" class="sr-only">站内搜索</span>
+        <button type="button" class="ghost-btn" id="searchCloseBtn">Esc</button>
+      </div>
+      <div class="search-filters" id="searchFilters">
+        <button type="button" class="chip active" data-scope="all">全部</button>
+        <button type="button" class="chip" data-scope="radar">全球早报</button>
+        <button type="button" class="chip" data-scope="special">前沿专题</button>
+        <button type="button" class="chip" data-scope="workshop">工坊热读</button>
+      </div>
+      <div class="search-results" id="searchResults">
+        <div class="empty-hint">输入关键词即可跨早报、专题与工坊热读即时检索</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 收藏夹弹窗 -->
+  <div class="modal-backdrop hidden" id="bookmarksModal" role="dialog" aria-modal="true" aria-labelledby="bookmarksModalTitle">
+    <div class="modal-card bookmarks-card">
+      <div class="modal-head">
+        <h2 id="bookmarksModalTitle">稍后阅读收藏夹</h2>
+        <div class="modal-head-actions">
+          <button type="button" class="ghost-btn" id="bookmarksClearBtn">清空</button>
+          <button type="button" class="ghost-btn" id="bookmarksCloseBtn">关闭 ✕</button>
+        </div>
+      </div>
+      <div class="bookmarks-list" id="bookmarksList"></div>
+    </div>
+  </div>
+
+  <!-- 图片全屏灯箱 -->
+  <div class="lightbox-backdrop hidden" id="imageLightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="关闭大图">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- 轻量 Toast 提示 -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 支持离线直接打开，也支持在线优先拉取最新 JSON -->
+  <script src="./data/digest.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
