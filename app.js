@@ -8,6 +8,9 @@
   const state = {
     data: null,
     route: { view: 'home', id: '' },
+    archiveRegion: '全部',
+    archiveTier: 'all', // all | major | tracking | ai
+    archiveQuery: '',
     workshopCat: '全部',
     specialTag: '全部',
     searchScope: 'all',
@@ -142,30 +145,70 @@
     }
   }
 
-  /* ==================== 数据加载 ==================== */
+  /* ==================== 数据加载与全库扁平索引 ==================== */
   async function loadData() {
-    // 线上优先拉最新 JSON（避免缓存），离线双击时无缝回退 window.__ORBIT_DIGEST_DATA__
     if (window.location.protocol.startsWith('http')) {
       try {
         const res = await fetch(`./data/digest.json?v=${Date.now()}`, { cache: 'no-store' });
-        if (res.ok) {
-          return await res.json();
-        }
+        if (res.ok) return await res.json();
       } catch {
         // fallback below
       }
     }
-    if (window.__ORBIT_DIGEST_DATA__) {
-      return window.__ORBIT_DIGEST_DATA__;
-    }
+    if (window.__ORBIT_DIGEST_DATA__) return window.__ORBIT_DIGEST_DATA__;
     throw new Error('未能加载站点数据包');
+  }
+
+  let flatGlobalEventsCache = null;
+  function getAllGlobalEvents() {
+    if (flatGlobalEventsCache) return flatGlobalEventsCache;
+    const editions = state.data?.radar_editions || [];
+    const list = [];
+
+    editions.forEach(ed => {
+      const push = (tier, tierLabel, ev) => {
+        const regions = String(ev.region || '')
+          .split(/[\/｜|、]/)
+          .map(s => s.trim())
+          .filter(Boolean);
+        list.push({
+          editionSlug: ed.slug,
+          editionDate: ed.date,
+          tier,
+          tierLabel,
+          title: ev.title || '',
+          regionStr: ev.region || '',
+          regions,
+          date: ev.date || ed.date,
+          evidence: ev.evidence || '',
+          summary: ev.core_facts || ev.summary || ev.whats_new || (ev.updates || []).join(' ') || '',
+          judgement: ev.judgement || ev.impact || '',
+          updates: ev.updates || [],
+          sources: ev.sources || [],
+          is_ai: Boolean(ev.is_ai),
+        });
+      };
+      (ed.A || []).forEach(ev => push('major', '头版重点', ev));
+      (ed.tracking || []).forEach(ev => push('tracking', '追踪更正', ev));
+      (ed.B || []).forEach(ev => push('world', '世界短讯', ev));
+      (ed.C || []).forEach(ev => push('ai', 'AI与科技', ev));
+    });
+
+    flatGlobalEventsCache = list;
+    return list;
   }
 
   /* ==================== 路由解析 ==================== */
   function parseHash() {
     const raw = (window.location.hash || '#home').replace(/^#\/?/, '');
     const parts = raw.split('/').filter(Boolean);
-    const view = ['home', 'radar', 'special', 'workshop'].includes(parts[0]) ? parts[0] : 'home';
+    const first = parts[0] || 'home';
+    // 向后兼容旧路由 #radar/<slug>，统一归入全球大事件主刊
+    const view = first === 'radar'
+      ? 'home'
+      : ['home', 'archive', 'special', 'workshop'].includes(first)
+        ? first
+        : 'home';
     const id = decodeURIComponent(parts.slice(1).join('/') || '');
     return { view, id };
   }
@@ -180,18 +223,20 @@
     $('#siteTitle').textContent = d.site?.title || '极轨速览';
     $('#siteEn').textContent = d.site?.en || 'ORBIT DIGEST';
     $('#siteTagline').textContent = d.site?.tagline || '';
-    $('#navCountRadar').textContent = String(d.counts?.radar_editions || 0);
+    $('#navCountRadar').textContent = `${d.counts?.radar_editions || 0}期`;
+    const evEl = $('#navCountEvents');
+    if (evEl) evEl.textContent = String(d.counts?.radar_events || 0);
     $('#navCountSpecial').textContent = String(d.counts?.specials || 0);
     $('#navCountWorkshop').textContent = String(d.counts?.workshop || 0);
     $('#headerMeta').textContent = `最新期 ${d.latest_date || '—'} · 更新于 ${d.built_display || ''}`;
-    $('#footerMeta').textContent = `更新于 ${d.built_display || '—'} · 共 ${d.counts?.radar_editions || 0} 期早报 / ${d.counts?.specials || 0} 篇专题 / ${d.counts?.workshop || 0} 篇热读`;
+    $('#footerMeta').textContent = `更新于 ${d.built_display || '—'} · 全球早报 ${d.counts?.radar_editions || 0} 期（${d.counts?.radar_events || 0} 条核验事件）· 专题 ${d.counts?.specials || 0} 篇 · 副刊 ${d.counts?.workshop || 0} 篇`;
 
     $$('.channel-tab').forEach(tab => {
       tab.classList.toggle('active', tab.dataset.tab === state.route.view);
     });
   }
 
-  /* ==================== 公共卡片与片段渲染 ==================== */
+  /* ==================== 公共渲染片段 ==================== */
   function renderSourcesRow(sources) {
     if (!Array.isArray(sources) || !sources.length) return '';
     const links = sources
@@ -228,142 +273,59 @@
     `;
   }
 
-  /* ==================== 视图 1：今日精选首页 ==================== */
-  function renderHome() {
-    const d = state.data;
-    const latestEd = (d.radar_editions || [])[0];
-    const latestSp = (d.specials || [])[0];
-    const workshop = d.workshop || [];
-    const featuredMini = workshop.slice(0, 2);
-    const gridItems = workshop.slice(0, 9);
+  /* ==================== 视图 1（默认首页）：全球大事件主刊 ==================== */
+  function renderGlobalMain(targetSlug) {
+    const editions = state.data.radar_editions || [];
+    if (!editions.length) return '<div class="empty-hint">暂无全球大事件早报</div>';
 
-    document.title = `${d.site?.title || '极轨速览'} · 今日精选`;
+    const ed = editions.find(e => e.slug === targetSlug || e.id === targetSlug) || editions[0];
+    const isLatest = ed.slug === editions[0].slug;
+    document.title = isLatest
+      ? `${state.data.site?.title || '极轨速览'} · 全球大事件（${ed.date}）`
+      : `${ed.title} · ${state.data.site?.title || '极轨速览'}`;
 
-    const radarHero = latestEd ? `
-      <section class="hero-card">
-        <div>
-          <div class="hero-kicker">
-            <span class="badge badge-crimson">全球早报 · 最新一期</span>
-            <span class="badge badge-neutral">${escapeHtml(latestEd.date_display)}</span>
-          </div>
-          <h1 class="hero-edition-title">${escapeHtml(latestEd.title)}</h1>
-          <p class="hero-edition-sub">
-            共收录 ${latestEd.stats?.total_items || 0} 条多源核验事件
-            ${latestEd.stats?.languages ? ` · 原始语种 ${escapeHtml(latestEd.stats.languages)}` : ''}
-            ${latestEd.stats?.non_ai_pct != null ? ` · 非 AI 占比 ${latestEd.stats.non_ai_pct}%` : ''}
-          </p>
-          <ul class="headline-list">
-            ${(latestEd.A || []).slice(0, 4).map((item, idx) => `
-              <li class="headline-item" data-open-radar="${escapeHtml(latestEd.slug)}">
-                <span class="headline-num">0${idx + 1}</span>
-                <div class="headline-body">
-                  <div class="headline-title">${escapeHtml(item.title)}</div>
-                  <div class="headline-meta">
-                    ${item.region ? `<span>${escapeHtml(item.region)}</span>` : ''}
-                    ${item.evidence ? `<span class="badge ${evidenceBadgeClass(item.evidence)}">${escapeHtml(item.evidence)}</span>` : ''}
-                  </div>
-                </div>
-              </li>
-            `).join('')}
-          </ul>
-        </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="#radar/${encodeURIComponent(latestEd.slug)}">阅读完整早报 →</a>
-          <a class="btn" href="#radar">浏览全部 ${d.radar_editions.length} 期</a>
-        </div>
-      </section>
-    ` : '<section class="hero-card"><div class="empty-hint">暂无全球早报</div></section>';
+    const bmKey = `radar:${ed.slug}`;
+    const bookmarked = isBookmarked(bmKey);
 
-    const specialCard = latestSp ? `
-      <section class="special-spotlight">
-        <div class="hero-kicker">
-          <span class="badge badge-accent">${escapeHtml(latestSp.module_name)} · 专题深读</span>
-          <span style="font-size:12px;color:var(--text-muted);">${escapeHtml(latestSp.date)}</span>
-        </div>
-        <h3>${escapeHtml(latestSp.title)}</h3>
-        <p>${escapeHtml(latestSp.executive_summary || latestSp.focus_summary)}</p>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
-          <span style="font-size:12.5px;color:var(--text-muted);">${(latestSp.highlights || []).length} 条深度拆解 · 附一手官方出处</span>
-          <a class="btn btn-sm btn-primary" href="#special/${encodeURIComponent(latestSp.id)}">查看专题 →</a>
+    const pills = editions.map((e, idx) => `
+      <button type="button" class="chip ${e.slug === ed.slug ? 'active' : ''}" data-open-radar="${escapeHtml(e.slug)}">
+        ${idx === 0 ? '最新 · ' : ''}${escapeHtml(e.date)}
+      </button>
+    `).join('');
+
+    // 头版核心大事件（A 节，第 1 条做成重磅头版大卡）
+    const secA = ed.A || [];
+    const secAHtml = secA.length ? `
+      <section class="radar-section" id="sec-a">
+        <h2 class="radar-section-title">🌍 全球核心大事件 <span class="badge badge-crimson">本期 ${secA.length} 件大事</span></h2>
+        <div class="event-list">
+          ${secA.map((item, idx) => `
+            <article class="${idx === 0 ? 'lead-story-card' : 'event-card'}">
+              <div class="event-badges">
+                <span class="badge badge-crimson">${idx === 0 ? '头版头条' : `核心大事件 0${idx + 1}`}</span>
+                ${item.region ? `<span class="badge badge-neutral">${escapeHtml(item.region)}</span>` : ''}
+                ${item.date ? `<span class="badge badge-neutral">${escapeHtml(item.date)}</span>` : ''}
+                ${item.evidence ? `<span class="badge ${evidenceBadgeClass(item.evidence)}">${escapeHtml(item.evidence)}</span>` : ''}
+              </div>
+              <h3 class="event-card-title">${escapeHtml(item.title)}</h3>
+              <p class="event-text" style="margin-top:12px;">${renderInlineMd(item.core_facts)}</p>
+              ${item.judgement ? `<div class="event-judgement"><strong>价值与格局判断：</strong>${renderInlineMd(item.judgement)}</div>` : ''}
+              ${renderSourcesRow(item.sources)}
+            </article>
+          `).join('')}
         </div>
       </section>
     ` : '';
 
-    const miniCards = featuredMini.map(item => `
-      <article class="feature-mini-card" data-open-workshop="${escapeHtml(item.id)}">
-        ${item.cover
-          ? `<img class="feature-mini-thumb" src="${escapeHtml(item.cover)}" alt="${escapeHtml(item.title)}" loading="lazy" />`
-          : `<div class="feature-mini-thumb card-cover-placeholder" style="font-size:13px;">${escapeHtml(item.category)}</div>`}
-        <div class="feature-mini-body">
-          <div>
-            <span class="badge badge-amber" style="margin-bottom:6px;">${escapeHtml(item.category)}</span>
-            <h3 class="feature-mini-title">${escapeHtml(item.title)}</h3>
-          </div>
-          <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(item.date)} · 约 ${item.read_minutes} 分钟</div>
-        </div>
-      </article>
-    `).join('');
-
-    const editionsStrip = (d.radar_editions || []).slice(0, 6).map(ed => `
-      <div class="edition-mini-card" data-open-radar="${escapeHtml(ed.slug)}">
-        <div class="edition-mini-date">
-          <span>${escapeHtml(ed.date)}</span>
-          <span class="badge badge-neutral">${ed.stats?.total_items || 0} 条</span>
-        </div>
-        <div class="edition-mini-lead">${escapeHtml((ed.lead_titles || [])[0] || ed.title)}</div>
-      </div>
-    `).join('');
-
-    return `
-      <div class="home-hero-grid">
-        ${radarHero}
-        <div class="hero-right-col">
-          ${specialCard}
-          ${miniCards}
-        </div>
-      </div>
-
-      <div class="section-bar">
-        <h2>工坊热读 · 精选图文</h2>
-        <a class="section-bar-sub" href="#workshop">查看全部 ${workshop.length} 篇 →</a>
-      </div>
-      <div class="cards-grid">
-        ${gridItems.map(renderWorkshopCard).join('')}
-      </div>
-
-      <div class="section-bar">
-        <h2>往期全球早报</h2>
-        <span class="section-bar-sub">按日期直达往期全球要闻与 AI 雷达</span>
-      </div>
-      <div class="editions-strip">
-        ${editionsStrip}
-      </div>
-    `;
-  }
-
-  /* ==================== 视图 2：全球早报 ==================== */
-  function renderRadar(targetSlug) {
-    const editions = state.data.radar_editions || [];
-    if (!editions.length) return '<div class="empty-hint">暂无全球早报期号</div>';
-
-    const ed = editions.find(e => e.slug === targetSlug || e.id === targetSlug) || editions[0];
-    document.title = `${ed.title} · ${state.data.site?.title || '极轨速览'}`;
-    const bmKey = `radar:${ed.slug}`;
-    const bookmarked = isBookmarked(bmKey);
-
-    const pills = editions.map(e => `
-      <button type="button" class="chip ${e.slug === ed.slug ? 'active' : ''}" data-open-radar="${escapeHtml(e.slug)}">
-        ${escapeHtml(e.date)}
-      </button>
-    `).join('');
-
+    // 持续追踪与局势更新（Tracking）
     const trackingHtml = (ed.tracking || []).length ? `
       <section class="radar-section" id="sec-tracking">
-        <h2 class="radar-section-title">🔄 既有事件追踪与更正 <span class="badge badge-neutral">${ed.tracking.length}</span></h2>
+        <h2 class="radar-section-title">🔄 持续追踪与局势更新 <span class="badge badge-amber">${ed.tracking.length}</span></h2>
         <div class="event-list">
           ${ed.tracking.map(t => `
             <article class="event-card">
               <div class="event-badges">
+                <span class="badge badge-amber">跨期追踪</span>
                 ${t.region ? `<span class="badge badge-neutral">${escapeHtml(t.region)}</span>` : ''}
                 ${t.evidence ? `<span class="badge ${evidenceBadgeClass(t.evidence)}">${escapeHtml(t.evidence)}</span>` : ''}
               </div>
@@ -378,31 +340,34 @@
       </section>
     ` : '';
 
-    const secAHtml = (ed.A || []).length ? `
-      <section class="radar-section" id="sec-a">
-        <h2 class="radar-section-title">🌍 A. 今日最值得知道的重点 <span class="badge badge-crimson">${ed.A.length}</span></h2>
+    // 重大议题深度观察（D 节提前呈现，增强全球大事件纵深感）
+    const secDHtml = (ed.D || []).length ? `
+      <section class="radar-section" id="sec-d">
+        <h2 class="radar-section-title">🔎 重大议题深度观察 <span class="badge badge-violet">${ed.D.length}</span></h2>
         <div class="event-list">
-          ${ed.A.map(item => `
+          ${ed.D.map(item => `
             <article class="event-card">
               <div class="event-badges">
-                <span class="badge badge-crimson">重点 ${escapeHtml(item.index)}</span>
-                ${item.region ? `<span class="badge badge-neutral">${escapeHtml(item.region)}</span>` : ''}
-                ${item.date ? `<span class="badge badge-neutral">${escapeHtml(item.date)}</span>` : ''}
+                <span class="badge badge-violet">深度脉络 0${escapeHtml(item.index)}</span>
                 ${item.evidence ? `<span class="badge ${evidenceBadgeClass(item.evidence)}">${escapeHtml(item.evidence)}</span>` : ''}
               </div>
               <h3 class="event-card-title">${escapeHtml(item.title)}</h3>
-              <p class="event-text" style="margin-top:12px;">${renderInlineMd(item.core_facts)}</p>
-              ${item.judgement ? `<div class="event-judgement"><strong>一句话价值判断：</strong>${renderInlineMd(item.judgement)}</div>` : ''}
-              ${renderSourcesRow(item.sources)}
+              <div class="detail-kv-grid" style="margin-top:12px;">
+                ${item.background ? `<div class="detail-kv"><span class="detail-kv-label">背景脉络</span>${renderInlineMd(item.background)}</div>` : ''}
+                ${item.known_facts ? `<div class="detail-kv"><span class="detail-kv-label">已核实事实</span>${renderInlineMd(item.known_facts)}</div>` : ''}
+                ${item.disputes ? `<div class="detail-kv"><span class="detail-kv-label">争议与不确定性</span>${renderInlineMd(item.disputes)}</div>` : ''}
+                ${item.watch_next ? `<div class="detail-kv"><span class="detail-kv-label">后续看点</span>${renderInlineMd(item.watch_next)}</div>` : ''}
+              </div>
             </article>
           `).join('')}
         </div>
       </section>
     ` : '';
 
+    // 世界边角料（全球各洲精选短讯）
     const secBHtml = (ed.B || []).length ? `
       <section class="radar-section" id="sec-b">
-        <h2 class="radar-section-title">🧭 B. 世界边角料 <span class="badge badge-amber">${ed.B.length}</span></h2>
+        <h2 class="radar-section-title">🧭 世界各洲精选短讯 <span class="badge badge-neutral">${ed.B.length}</span></h2>
         <div class="b-grid">
           ${ed.B.map(item => `
             <article class="event-card">
@@ -420,9 +385,10 @@
       </section>
     ` : '';
 
+    // 科技与 AI 雷达
     const secCHtml = (ed.C || []).length ? `
       <section class="radar-section" id="sec-c">
-        <h2 class="radar-section-title">⚡ C. AI 与科技雷达 <span class="badge badge-accent">${ed.C.length}</span></h2>
+        <h2 class="radar-section-title">⚡ 科技与 AI 前沿动向 <span class="badge badge-accent">${ed.C.length}</span></h2>
         <div class="event-list">
           ${ed.C.map(item => `
             <article class="event-card">
@@ -445,25 +411,51 @@
       </section>
     ` : '';
 
-    const secDHtml = (ed.D || []).length ? `
-      <section class="radar-section" id="sec-d">
-        <h2 class="radar-section-title">🔎 D. 深度观察与背景 <span class="badge badge-violet">${ed.D.length}</span></h2>
-        <div class="event-list">
-          ${ed.D.map(item => `
-            <article class="event-card">
-              <div class="event-badges">
-                <span class="badge badge-violet">深读 ${escapeHtml(item.index)}</span>
-                ${item.evidence ? `<span class="badge ${evidenceBadgeClass(item.evidence)}">${escapeHtml(item.evidence)}</span>` : ''}
+    // 底部克制延伸副刊（前沿专题 1 篇 + 工坊热读 3 条紧凑列表）
+    const latestSp = (state.data.specials || [])[0];
+    const recentWorkshops = (state.data.workshop || []).slice(0, 3);
+    const supplementHtml = (latestSp || recentWorkshops.length) ? `
+      <section class="supplement-section">
+        <div class="supplement-header">
+          <h2>延伸阅读 · 前沿专题与热点副刊</h2>
+          <div style="display:flex;gap:12px;font-size:13px;">
+            <a href="#archive">按地区检索全部 ${state.data.counts?.radar_events || 0} 条全球事件 →</a>
+            <a href="#workshop">进入热点副刊 (${(state.data.workshop || []).length}) →</a>
+          </div>
+        </div>
+        <div class="supplement-grid">
+          ${latestSp ? `
+            <div class="special-spotlight" style="display:flex;flex-direction:column;justify-content:space-between;">
+              <div>
+                <div class="hero-kicker">
+                  <span class="badge badge-accent">${escapeHtml(latestSp.module_name)} · 专题深读</span>
+                  <span style="font-size:12px;color:var(--text-muted);">${escapeHtml(latestSp.date)}</span>
+                </div>
+                <h3>${escapeHtml(latestSp.title)}</h3>
+                <p>${escapeHtml(latestSp.executive_summary || latestSp.focus_summary)}</p>
               </div>
-              <h3 class="event-card-title">${escapeHtml(item.title)}</h3>
-              <div class="detail-kv-grid" style="margin-top:12px;">
-                ${item.background ? `<div class="detail-kv"><span class="detail-kv-label">背景脉络</span>${renderInlineMd(item.background)}</div>` : ''}
-                ${item.known_facts ? `<div class="detail-kv"><span class="detail-kv-label">已核实事实</span>${renderInlineMd(item.known_facts)}</div>` : ''}
-                ${item.disputes ? `<div class="detail-kv"><span class="detail-kv-label">争议与不确定性</span>${renderInlineMd(item.disputes)}</div>` : ''}
-                ${item.watch_next ? `<div class="detail-kv"><span class="detail-kv-label">后续看点</span>${renderInlineMd(item.watch_next)}</div>` : ''}
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+                <span style="font-size:12.5px;color:var(--text-muted);">${(latestSp.highlights || []).length} 条深度拆解</span>
+                <a class="btn btn-sm btn-primary" href="#special/${encodeURIComponent(latestSp.id)}">阅读完整专题 →</a>
               </div>
-            </article>
-          `).join('')}
+            </div>
+          ` : ''}
+          <div class="supplement-list">
+            ${recentWorkshops.map(w => `
+              <article class="supplement-row" data-open-workshop="${escapeHtml(w.id)}">
+                ${w.cover
+                  ? `<img class="supplement-thumb" src="${escapeHtml(w.cover)}" alt="${escapeHtml(w.title)}" loading="lazy" />`
+                  : `<div class="supplement-thumb card-cover-placeholder" style="font-size:11px;padding:6px;">${escapeHtml(w.category)}</div>`}
+                <div style="min-width:0;">
+                  <div class="supplement-row-title">${escapeHtml(w.title)}</div>
+                  <div class="supplement-row-meta">
+                    <span class="badge badge-neutral" style="padding:1px 7px;font-size:11px;">${escapeHtml(w.category)}</span>
+                    <span>${escapeHtml(w.date)} · 约 ${w.read_minutes} 分钟</span>
+                  </div>
+                </div>
+              </article>
+            `).join('')}
+          </div>
         </div>
       </section>
     ` : '';
@@ -472,10 +464,11 @@
       <div class="edition-toolbar">
         <div class="edition-pills" role="navigation" aria-label="选择期号">${pills}</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn btn-sm" href="#archive">🗺️ 按地区看全部</a>
           <button type="button" class="btn btn-sm ${bookmarked ? 'btn-bookmarked' : ''}" data-bookmark-radar="${escapeHtml(ed.slug)}">
             ${bookmarked ? '★ 已收藏本期' : '☆ 收藏本期'}
           </button>
-          <button type="button" class="btn btn-sm" data-copy-link="radar/${escapeHtml(ed.slug)}" data-copy-label="${escapeHtml(ed.title)}">
+          <button type="button" class="btn btn-sm" data-copy-link="home/${escapeHtml(ed.slug)}" data-copy-label="${escapeHtml(ed.title)}">
             🔗 复制链接
           </button>
         </div>
@@ -483,30 +476,130 @@
 
       <header class="broadsheet-header">
         <div class="hero-kicker" style="margin-bottom:4px;">
-          <span class="badge badge-crimson">全球信息雷达 · 每日早报</span>
+          <span class="badge badge-crimson">全球大事件 · 每日早报主刊</span>
           <span style="font-size:13px;color:var(--text-muted);">${escapeHtml(ed.subtitle)}</span>
         </div>
         <h1>${escapeHtml(ed.title)}</h1>
         <div class="broadsheet-meta">
-          <span><strong>${ed.stats?.total_items || 0}</strong> 条精选事件</span>
-          ${ed.stats?.non_ai_pct != null ? `<span>非 AI 占比 <strong>${ed.stats.non_ai_pct}%</strong></span>` : ''}
+          <span>本期收录 <strong>${ed.stats?.total_items || 0}</strong> 条多源核验事件</span>
+          ${ed.stats?.non_ai_pct != null ? `<span>非 AI 全球事件占比 <strong>${ed.stats.non_ai_pct}%</strong></span>` : ''}
           ${ed.stats?.languages ? `<span>原始来源语种 <strong>${escapeHtml(ed.stats.languages)}</strong></span>` : ''}
-          ${(ed.stats?.top_regions || []).length ? `<span>覆盖：${escapeHtml(ed.stats.top_regions.join(' / '))}</span>` : ''}
         </div>
+        ${(ed.stats?.top_regions || []).length ? `
+          <div class="region-quick-strip">
+            <span style="font-size:12px;color:var(--text-muted);">本期热点地区：</span>
+            ${ed.stats.top_regions.map(r => `<button type="button" class="region-pill" data-jump-region="${escapeHtml(r)}">${escapeHtml(r)} ↗</button>`).join('')}
+          </div>
+        ` : ''}
         <div class="anchor-nav">
-          ${(ed.tracking || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-tracking">追踪更正</a>' : ''}
-          ${(ed.A || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-a">A. 今日重点</a>' : ''}
-          ${(ed.B || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-b">B. 世界边角料</a>' : ''}
-          ${(ed.C || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-c">C. AI 与科技</a>' : ''}
-          ${(ed.D || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-d">D. 深度观察</a>' : ''}
+          ${secA.length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-a">🌍 核心大事件</a>' : ''}
+          ${(ed.tracking || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-tracking">🔄 持续追踪</a>' : ''}
+          ${(ed.D || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-d">🔎 深度观察</a>' : ''}
+          ${(ed.B || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-b">🧭 各洲短讯</a>' : ''}
+          ${(ed.C || []).length ? '<a class="chip" href="javascript:void(0)" data-scroll-to="sec-c">⚡ 科技与 AI</a>' : ''}
         </div>
       </header>
 
-      ${trackingHtml}
       ${secAHtml}
+      ${trackingHtml}
+      ${secDHtml}
       ${secBHtml}
       ${secCHtml}
-      ${secDHtml}
+      ${supplementHtml}
+    `;
+  }
+
+  /* ==================== 视图 2：跨期全球大事件地区全库 ==================== */
+  function renderArchive() {
+    const all = getAllGlobalEvents();
+    document.title = `地区全库 · 全球大事件 · ${state.data.site?.title || '极轨速览'}`;
+    if (!all.length) return '<div class="empty-hint">暂无事件记录</div>';
+
+    // 统计各地区事件数
+    const regionCounts = new Map();
+    all.forEach(ev => {
+      ev.regions.forEach(r => regionCounts.set(r, (regionCounts.get(r) || 0) + 1));
+    });
+    const sortedRegions = Array.from(regionCounts.entries()).sort((a, b) => b[1] - a[1]);
+
+    const q = state.archiveQuery.trim().toLowerCase();
+    const filtered = all.filter(ev => {
+      if (state.archiveRegion !== '全部' && !ev.regions.includes(state.archiveRegion)) return false;
+      if (state.archiveTier === 'major' && ev.tier !== 'major') return false;
+      if (state.archiveTier === 'tracking' && ev.tier !== 'tracking') return false;
+      if (state.archiveTier === 'non_ai' && ev.is_ai) return false;
+      if (state.archiveTier === 'ai' && !ev.is_ai) return false;
+      if (q) {
+        const hay = `${ev.title} ${ev.summary} ${ev.judgement} ${ev.regionStr}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const tierOpts = [
+      { id: 'all', label: '全部事件' },
+      { id: 'major', label: '仅看头版重点' },
+      { id: 'tracking', label: '追踪与更正' },
+      { id: 'non_ai', label: '纯全球时政/经济/社会（非AI）' },
+      { id: 'ai', label: '仅看 AI 与科技' },
+    ];
+
+    return `
+      <div class="section-bar" style="margin-top:0;">
+        <h2>🗺️ 全球大事件 · 跨期地区全库</h2>
+        <span class="section-bar-sub">汇总全部 ${state.data.radar_editions.length} 期早报 · 共 ${all.length} 条可溯源核验记录</span>
+      </div>
+
+      <section class="archive-controls">
+        <div class="archive-top-row">
+          <input type="search" id="archiveSearchInput" class="archive-search-input" placeholder="在全部全球大事件中筛选关键词（如 厄尔尼诺、中东、印度、芯片…）" value="${escapeHtml(state.archiveQuery)}" />
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            ${tierOpts.map(opt => `
+              <button type="button" class="chip ${state.archiveTier === opt.id ? 'active' : ''}" data-archive-tier="${opt.id}">
+                ${opt.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+        <div class="filter-chips">
+          <button type="button" class="chip ${state.archiveRegion === '全部' ? 'active' : ''}" data-archive-region="全部">
+            全部地区 (${all.length})
+          </button>
+          ${sortedRegions.map(([reg, cnt]) => `
+            <button type="button" class="chip ${state.archiveRegion === reg ? 'active' : ''}" data-archive-region="${escapeHtml(reg)}">
+              ${escapeHtml(reg)} (${cnt})
+            </button>
+          `).join('')}
+        </div>
+      </section>
+
+      <div style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">
+        当前筛选命中 <strong>${filtered.length}</strong> 条全球事件
+        ${state.archiveRegion !== '全部' ? ` · 地区：${escapeHtml(state.archiveRegion)}` : ''}
+      </div>
+
+      ${filtered.length ? `
+        <div class="event-list">
+          ${filtered.map(ev => `
+            <article class="event-card">
+              <div class="event-badges">
+                <button type="button" class="badge badge-accent" style="border:none;cursor:pointer;" data-open-radar="${escapeHtml(ev.editionSlug)}" title="打开当期完整早报">
+                  ${escapeHtml(ev.editionDate)} 期 ↗
+                </button>
+                <span class="badge ${ev.tier === 'major' ? 'badge-crimson' : ev.tier === 'tracking' ? 'badge-amber' : 'badge-neutral'}">${escapeHtml(ev.tierLabel)}</span>
+                ${ev.regionStr ? `<span class="badge badge-neutral">${escapeHtml(ev.regionStr)}</span>` : ''}
+                ${ev.evidence ? `<span class="badge ${evidenceBadgeClass(ev.evidence)}">${escapeHtml(ev.evidence)}</span>` : ''}
+              </div>
+              <h3 class="event-card-title">${escapeHtml(ev.title)}</h3>
+              ${ev.updates && ev.updates.length
+                ? `<ul class="event-updates" style="margin-top:10px;">${ev.updates.map(u => `<li>${renderInlineMd(u)}</li>`).join('')}</ul>`
+                : `<p class="event-text" style="margin-top:10px;">${renderInlineMd(ev.summary)}</p>`}
+              ${ev.judgement ? `<div class="event-judgement"><strong>核心判断：</strong>${renderInlineMd(ev.judgement)}</div>` : ''}
+              ${renderSourcesRow(ev.sources)}
+            </article>
+          `).join('')}
+        </div>
+      ` : '<div class="empty-hint">当前筛选条件下暂无匹配事件，试试切换地区或清空关键词吧</div>'}
     `;
   }
 
@@ -600,11 +693,11 @@
     `;
   }
 
-  /* ==================== 视图 4：工坊热读列表 & 沉浸阅读 ==================== */
+  /* ==================== 视图 4：热点副刊（工坊热读） ==================== */
   function renderWorkshopList() {
     const list = state.data.workshop || [];
-    document.title = `工坊热读 · ${state.data.site?.title || '极轨速览'}`;
-    if (!list.length) return '<div class="empty-hint">暂无工坊热读文章</div>';
+    document.title = `热点副刊 · ${state.data.site?.title || '极轨速览'}`;
+    if (!list.length) return '<div class="empty-hint">暂无热点副刊文章</div>';
 
     const cats = ['全部', ...Array.from(new Set(list.map(x => x.category)))];
     if (!cats.includes(state.workshopCat)) state.workshopCat = '全部';
@@ -612,7 +705,7 @@
 
     return `
       <div class="section-bar" style="margin-top:0;">
-        <h2>工坊热读 · 图文深挖精选</h2>
+        <h2>热点副刊 · 科技与社会图文深读</h2>
         <span class="section-bar-sub">核验信源 · 沉浸排版 · 共 ${filtered.length} 篇</span>
       </div>
       <div class="filter-bar">
@@ -645,7 +738,7 @@
     return `
       <article class="article-reader">
         <div class="reader-topbar">
-          <a class="btn btn-sm" href="#workshop">← 返回工坊热读</a>
+          <a class="btn btn-sm" href="#workshop">← 返回热点副刊</a>
           <div class="reader-actions">
             <button type="button" class="btn btn-sm ${bookmarked ? 'btn-bookmarked' : ''}" data-bookmark-workshop="${escapeHtml(art.id)}">
               ${bookmarked ? '★ 已收藏' : '☆ 收藏本文'}
@@ -718,23 +811,23 @@
     `;
   }
 
-  /* ==================== 主渲染与事件委托 ==================== */
-  function renderApp() {
+  /* ==================== 主渲染与路由入口 ==================== */
+  function renderApp(keepScroll = false) {
     if (!state.data) return;
     state.route = parseHash();
     updateHeaderNav();
 
     const mount = $('#appMain');
     if (state.route.view === 'home') {
-      mount.innerHTML = renderHome();
-    } else if (state.route.view === 'radar') {
-      mount.innerHTML = renderRadar(state.route.id);
+      mount.innerHTML = renderGlobalMain(state.route.id);
+    } else if (state.route.view === 'archive') {
+      mount.innerHTML = renderArchive();
     } else if (state.route.view === 'special') {
       mount.innerHTML = renderSpecial(state.route.id);
     } else if (state.route.view === 'workshop') {
       mount.innerHTML = state.route.id ? renderWorkshopArticle(state.route.id) : renderWorkshopList();
     }
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    if (!keepScroll) window.scrollTo({ top: 0, behavior: 'instant' });
     updateReadingProgress();
   }
 
@@ -748,25 +841,25 @@
       const pushEvt = (secLabel, ev, text) => {
         items.push({
           scope: 'radar',
-          badge: `早报 ${ed.date} · ${secLabel}`,
+          badge: `全球大事件 ${ed.date} · ${secLabel}`,
           title: ev.title,
           text: `${ev.title} ${text || ''} ${ev.region || ''}`,
           snippet: text || '',
-          hash: `radar/${ed.slug}`,
+          hash: `home/${ed.slug}`,
         });
       };
-      (ed.tracking || []).forEach(ev => pushEvt('追踪', ev, (ev.updates || []).join(' ')));
-      (ed.A || []).forEach(ev => pushEvt('重点', ev, `${ev.core_facts || ''} ${ev.judgement || ''}`));
-      (ed.B || []).forEach(ev => pushEvt('边角料', ev, ev.summary || ''));
-      (ed.C || []).forEach(ev => pushEvt('AI科技', ev, `${ev.whats_new || ''} ${ev.impact || ''}`));
-      (ed.D || []).forEach(ev => pushEvt('深读', ev, `${ev.background || ''} ${ev.known_facts || ''}`));
+      (ed.A || []).forEach(ev => pushEvt('头版重点', ev, `${ev.core_facts || ''} ${ev.judgement || ''}`));
+      (ed.tracking || []).forEach(ev => pushEvt('持续追踪', ev, (ev.updates || []).join(' ')));
+      (ed.D || []).forEach(ev => pushEvt('深度观察', ev, `${ev.background || ''} ${ev.known_facts || ''}`));
+      (ed.B || []).forEach(ev => pushEvt('各洲短讯', ev, ev.summary || ''));
+      (ed.C || []).forEach(ev => pushEvt('科技与AI', ev, `${ev.whats_new || ''} ${ev.impact || ''}`));
     });
 
     (d.specials || []).forEach(sp => {
       (sp.highlights || []).forEach(h => {
         items.push({
           scope: 'special',
-          badge: `专题 · ${sp.module_name}`,
+          badge: `前沿专题 · ${sp.module_name}`,
           title: h.title,
           text: `${h.title} ${h.entity || ''} ${h.summary || ''} ${h.significance || ''}`,
           snippet: h.summary || h.significance || '',
@@ -779,7 +872,7 @@
       const bodyTxt = (w.sections || []).map(s => `${s.heading || ''} ${(s.paragraphs || []).join(' ')}`).join(' ');
       items.push({
         scope: 'workshop',
-        badge: `工坊 · ${w.category}`,
+        badge: `热点副刊 · ${w.category}`,
         title: w.title,
         text: `${w.title} ${w.lead || ''} ${bodyTxt}`,
         snippet: w.lead || bodyTxt.slice(0, 120),
@@ -802,7 +895,7 @@
     const box = $('#searchResults');
     if (!box) return;
     if (!q) {
-      box.innerHTML = '<div class="empty-hint">输入关键词即可跨早报、专题与工坊热读即时检索</div>';
+      box.innerHTML = '<div class="empty-hint">输入关键词即可跨全球大事件、前沿专题与热点副刊即时检索</div>';
       return;
     }
     if (!searchCorpus) searchCorpus = buildSearchCorpus();
@@ -886,7 +979,7 @@
 
   /* ==================== 事件绑定 ==================== */
   function bindEvents() {
-    window.addEventListener('hashchange', renderApp);
+    window.addEventListener('hashchange', () => renderApp(false));
     window.addEventListener('scroll', updateReadingProgress, { passive: true });
 
     $('#themeToggleBtn')?.addEventListener('click', () => {
@@ -967,6 +1060,20 @@
       }
     });
 
+    // 地区全库实时输入框筛选
+    $('#appMain')?.addEventListener('input', e => {
+      if (e.target.id === 'archiveSearchInput') {
+        state.archiveQuery = e.target.value;
+        const pos = e.target.selectionStart || 0;
+        renderApp(true);
+        const nextInput = $('#archiveSearchInput');
+        if (nextInput) {
+          nextInput.focus();
+          nextInput.setSelectionRange(pos, pos);
+        }
+      }
+    });
+
     // 主内容区交互委托
     $('#appMain')?.addEventListener('click', e => {
       const wCard = e.target.closest('[data-open-workshop]');
@@ -976,7 +1083,26 @@
       }
       const rCard = e.target.closest('[data-open-radar]');
       if (rCard) {
-        navigate(`radar/${encodeURIComponent(rCard.dataset.openRadar)}`);
+        navigate(`home/${encodeURIComponent(rCard.dataset.openRadar)}`);
+        return;
+      }
+      const jumpReg = e.target.closest('[data-jump-region]');
+      if (jumpReg) {
+        state.archiveRegion = jumpReg.dataset.jumpRegion;
+        state.archiveTier = 'all';
+        navigate('archive');
+        return;
+      }
+      const archReg = e.target.closest('[data-archive-region]');
+      if (archReg) {
+        state.archiveRegion = archReg.dataset.archiveRegion;
+        renderApp(true);
+        return;
+      }
+      const archTier = e.target.closest('[data-archive-tier]');
+      if (archTier) {
+        state.archiveTier = archTier.dataset.archiveTier;
+        renderApp(true);
         return;
       }
       const sCard = e.target.closest('[data-open-special]');
@@ -987,13 +1113,13 @@
       const wCat = e.target.closest('[data-workshop-cat]');
       if (wCat) {
         state.workshopCat = wCat.dataset.workshopCat;
-        renderApp();
+        renderApp(true);
         return;
       }
       const sTag = e.target.closest('[data-special-tag]');
       if (sTag) {
         state.specialTag = sTag.dataset.specialTag;
-        renderApp();
+        renderApp(true);
         return;
       }
       const scrollBtn = e.target.closest('[data-scroll-to]');
@@ -1016,8 +1142,8 @@
       if (bmW) {
         const art = (state.data.workshop || []).find(x => x.id === bmW.dataset.bookmarkWorkshop);
         if (art) {
-          toggleBookmark({ key: `workshop:${art.id}`, badge: `工坊 · ${art.category}`, title: art.title, hash: `workshop/${art.id}` });
-          renderApp();
+          toggleBookmark({ key: `workshop:${art.id}`, badge: `热点副刊 · ${art.category}`, title: art.title, hash: `workshop/${art.id}` });
+          renderApp(true);
         }
         return;
       }
@@ -1025,8 +1151,8 @@
       if (bmR) {
         const ed = (state.data.radar_editions || []).find(x => x.slug === bmR.dataset.bookmarkRadar);
         if (ed) {
-          toggleBookmark({ key: `radar:${ed.slug}`, badge: `全球早报 · ${ed.date}`, title: ed.title, hash: `radar/${ed.slug}` });
-          renderApp();
+          toggleBookmark({ key: `radar:${ed.slug}`, badge: `全球大事件 · ${ed.date}`, title: ed.title, hash: `home/${ed.slug}` });
+          renderApp(true);
         }
         return;
       }
@@ -1034,8 +1160,8 @@
       if (bmS) {
         const sp = (state.data.specials || []).find(x => x.id === bmS.dataset.bookmarkSpecial);
         if (sp) {
-          toggleBookmark({ key: `special:${sp.id}`, badge: `专题 · ${sp.module_name}`, title: sp.title, hash: `special/${sp.id}` });
-          renderApp();
+          toggleBookmark({ key: `special:${sp.id}`, badge: `前沿专题 · ${sp.module_name}`, title: sp.title, hash: `special/${sp.id}` });
+          renderApp(true);
         }
       }
     });
@@ -1046,7 +1172,7 @@
     bindEvents();
     try {
       state.data = await loadData();
-      renderApp();
+      renderApp(false);
     } catch (err) {
       $('#appMain').innerHTML = `<div class="empty-hint">内容加载失败：${escapeHtml(err?.message || '未知错误')}</div>`;
     }
