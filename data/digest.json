@@ -6,14 +6,16 @@
     "tagline": "全球大事件多语种核验早报 · 地区追踪与专题副刊",
     "description": "以全球大事件为核心的多语种事实核验早报、跨期地区追踪与科技热点副刊阅读站，仅供亲友内部阅览。"
   },
-  "built_at_cst": "2026-12-08T09:43:35+08:00",
-  "built_display": "2026-12-08 09:43 CST",
+  "built_at_cst": "2026-12-08T10:19:16+08:00",
+  "built_display": "2026-12-08 10:19 CST",
   "latest_date": "2026-12-08",
   "counts": {
     "radar_editions": 6,
     "radar_events": 75,
+    "bio_reports": 1,
+    "bio_papers": 160,
     "specials": 1,
-    "workshop": 16
+    "workshop": 17
   },
   "radar_editions": [
     {
@@ -1802,6 +1804,2005 @@
       ]
     }
   ],
+  "bio_oncology": {
+    "module_id": "bio_oncology",
+    "module_name": "生物医学期刊 · 癌症与放疗",
+    "fetched_at": "2026-12-08T10:15:39+08:00",
+    "fetched_date": "2026-12-08",
+    "disclaimer": "学术声明：本频道仅追踪公开同行评审期刊与预印本科研进展，如实标注研究阶段与阅读深度，不构成任何个体临床诊疗或用药建议。",
+    "subtopics": [
+      {
+        "id": "radiotherapy",
+        "label": "放疗核心期刊"
+      },
+      {
+        "id": "rt_tech",
+        "label": "前沿放疗技术"
+      },
+      {
+        "id": "top_oncology",
+        "label": "顶刊肿瘤"
+      },
+      {
+        "id": "preprints",
+        "label": "预印本"
+      }
+    ],
+    "journals": [
+      {
+        "name": "Advances in Radiation Oncology",
+        "count": 12
+      },
+      {
+        "name": "Cancer Cell",
+        "count": 12
+      },
+      {
+        "name": "Journal of Clinical Oncology (JCO)",
+        "count": 12
+      },
+      {
+        "name": "Physics World · Medical Physics",
+        "count": 12
+      },
+      {
+        "name": "Practical Radiation Oncology (PRO)",
+        "count": 12
+      },
+      {
+        "name": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "count": 12
+      },
+      {
+        "name": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "count": 12
+      },
+      {
+        "name": "The Lancet Oncology",
+        "count": 12
+      },
+      {
+        "name": "bioRxiv · Cancer Biology",
+        "count": 12
+      },
+      {
+        "name": "medRxiv · Oncology",
+        "count": 12
+      },
+      {
+        "name": "红皮杂志 IJROBP (ASTRO)",
+        "count": 12
+      },
+      {
+        "name": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "count": 12
+      },
+      {
+        "name": "Nature Cancer",
+        "count": 8
+      },
+      {
+        "name": "Nature Reviews Cancer",
+        "count": 8
+      }
+    ],
+    "reports": [
+      {
+        "id": "rep_bio_oncology_20261208_101800",
+        "module_id": "bio_oncology",
+        "module_name": "生物医学期刊 · 癌症与放疗",
+        "date": "2026-12-08",
+        "created_at": "2026-12-08T10:18:00+08:00",
+        "title": "AI肺癌筛查登JCO，Nature Cancer连发免疫与ADC标志物，红皮聚焦近距放疗与质子临床",
+        "focus_summary": "基于 2026年12月8日 14 本肿瘤与放射治疗核心期刊及 PubMed/预印本实时聚合快照（283 篇），精选 7 篇 12月上旬高关注文献进行中文标题精译与摘要梳理。",
+        "executive_summary": "12月上旬肿瘤与放疗前沿呈现三条鲜明主线：一是顶刊肿瘤临床加速向精准分层纵深推进，JCO 刊出针对亚洲高危非吸烟人群的 AI 引导肺癌筛查前瞻性研究（LC-SHIELD），Nature Cancer 同日刊发两项生物标志物重磅，分别揭示三级淋巴结构（TLS）需具备免疫功能完整性方能转化免疫治疗获益，以及 NF1 突变可作为微管抑制剂载荷 ADC 敏感性的跨靶点预测标志物；二是放疗核心期刊与物理技术双轨推进，红皮 IJROBP 聚焦宫颈癌近距离放疗“需求越大却越易漏做”的临床悖论与前列腺癌放疗联合 Relugolix 对比亮丙瑞林的生活质量随机分析，PRO 分析 Elekta Unity MR-Linac 治疗时长波动来源；三是前沿技术端，FLASH 超高剂量率放疗对比常规放疗的小鼠体内控瘤与正常组织保护、以及 S-1 联合中等大分割质子治疗局部晚期胰腺癌 II 期前瞻试验均迎来新发表。",
+        "tags": [
+          "顶刊肿瘤",
+          "放疗核心期刊",
+          "前沿放疗技术",
+          "预印本前沿"
+        ],
+        "highlights": [
+          {
+            "tag": "顶刊肿瘤",
+            "title": "LC-SHIELD 前瞻性研究：面向亚洲高危非吸烟人群的 AI 引导肺癌筛查",
+            "entity": "Journal of Clinical Oncology (JCO)",
+            "stage": "前瞻性临床研究",
+            "published_date": "2026-12-07",
+            "summary": "2026年12月7日发表于临床肿瘤学顶刊 JCO（DOI: 10.1200/JCO-26-02559，PMID: 43148127）。研究团队开展名为 LC-SHIELD 的前瞻性研究，聚焦长期被传统吸烟史筛查标准覆盖不足的亚洲高危非吸烟人群，探索由人工智能辅助引导的肺癌筛查路径。",
+            "significance": "东亚地区非吸烟肺癌占比显著高于欧美，传统按吸烟包年制定的低剂量 CT 筛查指南存在明显盲区，JCO 收录前瞻性 AI 引导筛查方案标志着精准早筛向真实世界人群分层落地。",
+            "reading_depth": "仅读PubMed元数据（未读全文PDF）",
+            "sources": [
+              {
+                "label": "PubMed PMID: 43148127 (JCO)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43148127/"
+              }
+            ]
+          },
+          {
+            "tag": "顶刊肿瘤",
+            "title": "Nature Cancer：三级淋巴结构（TLS）必须具备免疫功能完整性，才能预测免疫治疗获益",
+            "entity": "Nature Cancer",
+            "stage": "临床试验转化分析（II期 REGOMUNE）",
+            "published_date": "2026-12-07",
+            "summary": "2026年12月7日在线发表于 Nature Cancer（DOI: 10.1038/s43018-026-01274-4）。虽然成熟三级淋巴结构（TLS）常与免疫检查点抑制剂更好疗效相关，但并非所有 TLS 阳性肿瘤均能获益；作者结合 REGOMUNE II 期临床试验（瑞戈非尼联合阿维鲁单抗）数据，指出仅靠形态学 TLS 阳性不足以保证疗效，其内部免疫功能状态才是决定获益的关键。",
+            "significance": "为临床筛选免疫联合治疗优势人群提供了更精细的功能学视角，提示后续生物标志物开发需从“有无 TLS”迈向“TLS 是否具备功能活性”。",
+            "reading_depth": "仅读期刊摘要（未读全文PDF）",
+            "sources": [
+              {
+                "label": "Nature Cancer (s43018-026-01274-4)",
+                "url": "https://www.nature.com/articles/s43018-026-01274-4"
+              }
+            ]
+          },
+          {
+            "tag": "顶刊肿瘤",
+            "title": "Nature Cancer：跳出单纯靶点表达，NF1 突变调控微管修复并预测 ADC 药物敏感性",
+            "entity": "Nature Cancer",
+            "stage": "基础与转化研究",
+            "published_date": "2026-12-07",
+            "summary": "2026年12月7日发表于 Nature Cancer（DOI: 10.1038/s43018-026-01250-y）。随着抗体偶联药物（ADC）在临床高速扩张，学界亟需超越表面抗原表达量的疗效预测标志物。该研究揭示 NF1 参与调控细胞微管修复，而 NF1 突变可作为预测肿瘤对微管抑制剂载荷类 ADC 药物敏感性的新型生物标志物。",
+            "significance": "在 ADC 赛道高度聚焦靶点丰度的背景下，把目光转向“肿瘤对毒素载荷的细胞内修复脆弱性”，为跨瘤种精准匹配微管抑制剂类 ADC 提供了新思路。",
+            "reading_depth": "仅读期刊摘要（未读全文PDF）",
+            "sources": [
+              {
+                "label": "Nature Cancer (s43018-026-01250-y)",
+                "url": "https://www.nature.com/articles/s43018-026-01250-y"
+              }
+            ]
+          },
+          {
+            "tag": "放疗核心期刊",
+            "title": "红皮 IJROBP：宫颈癌近距离放疗的“大小悖论”——肿瘤越大获益越关键，临床漏做率反而越高",
+            "entity": "红皮杂志 IJROBP (ASTRO)",
+            "stage": "临床队列分析",
+            "published_date": "2026-12-07",
+            "summary": "2026年12月7日刊登于放射肿瘤学顶刊红皮杂志 IJROBP。近距离放疗（插植/腔内后装）是宫颈癌根治性放化疗的核心环节，但真实世界中仍有部分患者未接受该治疗；研究探讨了不同肿瘤体积下近距离放疗带来的生存获益与遗漏比例，直指大体积病灶对中心区剂量爬坡和复杂靶区覆盖要求更高、却更易出现治疗缺失的临床悖论。",
+            "significance": "直击妇科肿瘤放疗质控的真实短板，提示大型放疗中心在复杂大病灶三维后装与插植技术可及性上仍有重要改进空间。",
+            "reading_depth": "仅读期刊摘要（未读全文PDF）",
+            "sources": [
+              {
+                "label": "IJROBP (S0360-3016(26)04531-1)",
+                "url": "https://www.redjournal.org/article/S0360-3016(26)04531-1/fulltext?rss=yes"
+              }
+            ]
+          },
+          {
+            "tag": "放疗核心期刊",
+            "title": "PRO：Elekta Unity 磁共振直线加速器（MR-Linac）日常治疗时长波动的机构系统分析",
+            "entity": "Practical Radiation Oncology (PRO)",
+            "stage": "临床流程与医学物理",
+            "published_date": "2026-12-07",
+            "summary": "2026年12月7日发表于 Practical Radiation Oncology。单次治疗耗时过长且波动大，是各大放疗中心引入磁共振引导在线自适应放疗（MRgRT）时的核心运营痛点。该单中心研究系统拆解了日常临床实践中使用 Elekta Unity MR-Linac 时造成单次治疗时长波动的关键环节与来源。",
+            "significance": "对计划或已装机 MR-Linac 的放疗物理与技术团队具备直接流程参考价值，有助于优化在线自适应勾画、计划重算与排班吞吐效率。",
+            "reading_depth": "仅读期刊摘要（未读全文PDF）",
+            "sources": [
+              {
+                "label": "Practical Radiation Oncology (S1879-8500(26)00400-5)",
+                "url": "https://www.practicalradonc.org/article/S1879-8500(26)00400-5/fulltext?rss=yes"
+              }
+            ]
+          },
+          {
+            "tag": "前沿放疗技术",
+            "title": "FLASH 超高剂量率放疗对比常规放疗：MC38 荷瘤小鼠的肿瘤控制与正常组织保护评估",
+            "entity": "Int J Radiat Biol (PubMed)",
+            "stage": "临床前动物研究",
+            "published_date": "2026-12-07",
+            "summary": "2026年12月7日收录于 PubMed（International Journal of Radiation Biology，PMID: 43147554，DOI: 10.1080/09553002.2026.2765917）。研究在 MC38 荷瘤小鼠模型中头对头比较了 FLASH 超高剂量率放疗与传统常规剂量率放疗在肿瘤局部控制以及正常组织保护效应上的表现。",
+            "significance": "FLASH 放疗“等控瘤、减损伤”的生物学机制与适用剂量窗口仍是国际放射生物学的头号热点，该动物实验为进一步界定 FLASH 生物学效应边界补充了实证数据。",
+            "reading_depth": "仅读PubMed元数据（未读全文PDF）",
+            "sources": [
+              {
+                "label": "PubMed PMID: 43147554",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43147554/"
+              }
+            ]
+          },
+          {
+            "tag": "前沿放疗技术",
+            "title": "S-1 同步中等大分割质子治疗局部晚期胰腺癌：单中心前瞻性 II 期临床试验",
+            "entity": "Japanese Journal of Clinical Oncology (PubMed)",
+            "stage": "II期前瞻性临床试验",
+            "published_date": "2026-12-03",
+            "summary": "2026年12月3日收录于 PubMed（JJCO，PMID: 43131080，DOI: 10.1093/jjco/hyag222）。针对预后凶险且紧邻胃肠道敏感危及器官的局部晚期胰腺癌，日本研究团队报告了一项采用口服替吉奥（S-1）同步联合中等大分割质子治疗的单中心前瞻性 II 期临床试验结果。",
+            "significance": "质子束独特的布拉格峰物理剂量优势可显著压低胃十二指肠受量，同步联合大分割放化疗探索兼顾局部剂量爬坡与消化道安全性。",
+            "reading_depth": "仅读PubMed元数据（未读全文PDF）",
+            "sources": [
+              {
+                "label": "PubMed PMID: 43131080",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/"
+              }
+            ]
+          },
+          {
+            "tag": "预印本前沿",
+            "title": "【预印本未同行评审】低剂量口服莫达非尼（100mg/日）改善根治性放疗患者癌因性疲乏的随机对照研究",
+            "entity": "medRxiv Oncology",
+            "stage": "预印本（未经同行评审）",
+            "published_date": "2026-12-06",
+            "summary": "2026年12月6日上传于 medRxiv（DOI: 10.64898/2026.12.06.26369142v1）。癌因性疲乏（CRF）困扰 70%–100% 接受放射治疗的患者；不同于既往多在化放疗后人群测试 200mg/日剂量，该分层单盲随机安慰剂对照试验评估了低剂量（100mg/日）口服莫达非尼在接受根治性放疗患者中的有效性与安全性。",
+            "significance": "关注放疗期间支持治疗与生活质量这一临床高频痛点；须明确注意本文为未经同行评审的预印本，任何用药结论仍须等待正式期刊同行评议验证，严禁作为个体用药参考。",
+            "reading_depth": "仅读预印本摘要（未经同行评审）",
+            "sources": [
+              {
+                "label": "medRxiv (2026.12.06.26369142v1)",
+                "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369142v1"
+              }
+            ]
+          }
+        ],
+        "watchlist": [
+          "跟踪 JCO《LC-SHIELD》全文披露的 AI 模型敏感度/特异度以及对亚洲非吸烟高危人群早期检出率的具体终点数据。",
+          "关注 Nature Cancer 两项生物标志物研究（功能性 TLS 与 NF1-微管修复预测 ADC 敏感性）在后续前瞻性队列中的临床伴随诊断转化。",
+          "持续跟进 FLASH 超高剂量率放疗与质子大分割方案在实体瘤（尤其是胰腺癌与头颈/胸部肿瘤）中的长期安全性与随机对照证据。"
+        ],
+        "notes": "学术声明：本速报严格基于 2026-12-08 实时抓源快照（14 本公开肿瘤与放疗期刊/PubMed/预印本共 283 条元数据与公开摘要）整理，所有条目均如实标注阅读深度与研究阶段，未绕过任何付费墙，不构成任何个体临床诊疗、用药或筛查决策建议。"
+      }
+    ],
+    "papers": [
+      {
+        "id": "519eef06a4",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Tumor control and normal tissue sparing of FLASH versus conventional radiotherapy in MC38 tumor-bearing mice",
+        "summary": "International journal of radiation biology · 2026 Dec 7 · Wang N, He X, Fang Z et al. · PMID: 43147554 · DOI: 10.1080/09553002.2026.2765917 · Journal Article",
+        "date": "2026-12-07",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147554/",
+        "score": 89.35
+      },
+      {
+        "id": "956ff08e0e",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "LC-SHIELD: A Prospective Study on Artificial-Intelligence-Guided Lung Cancer Screening for Asian High-Risk Never-Smokers",
+        "summary": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 7 · Li MS, Chang A, Chan J et al. · PMID: 43148127 · DOI: 10.1200/JCO-26-02559 · Journal Article",
+        "date": "2026-12-07",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148127/",
+        "score": 86.16
+      },
+      {
+        "id": "e4946cb1f4",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Size-Dependent Brachytherapy Benefit in Cervical Cancer: A Treatment Paradox of Greatest Need and Highest Omission",
+        "summary": "Brachytherapy is essential to definitive chemoradiotherapy in cervical cancer, yet some patients do not receive it. In clinical practice, bulky tumors often require greater central dose escalation and more complex target coverage. We therefore examined how brachytherapy-associated survival benefit and omission vary across tumor-size grou…",
+        "date": "2026-12-07",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04531-1/fulltext?rss=yes",
+        "score": 83.84
+      },
+      {
+        "id": "111d912bb9",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Relugolix versus leuprolide in combination with radiotherapy for localized prostate cancer: patient-reported quality of life analysis in a randomized trial",
+        "summary": "Androgen deprivation therapy (ADT) using the GnRH antagonist relugolix is associated with rapid and more profound testosterone suppression and faster recovery upon cessation versus the GnRH agonist leuprolide. In this secondary analysis of a randomized trial (XXXX, NCTXXXX), we compare 12-month patient-reported outcomes (PROs) of patient…",
+        "date": "2026-12-07",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04499-8/fulltext?rss=yes",
+        "score": 83.84
+      },
+      {
+        "id": "267e2ba2b0",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Curative-Intent Chemoradiation and Total Ablative Therapy in Oligometastatic Anal Squamous Cell Carcinoma",
+        "summary": "Metastatic anal squamous cell carcinoma (ASCC) is considered incurable, with limited long-term survival. Whether a subset of patients with oligometastatic ASCC may achieve durable remission or cure with aggressive local therapy remains undefined. We evaluated outcomes following definitive chemoradiation (CRT), with or without metastasis-…",
+        "date": "2026-12-07",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04527-X/fulltext?rss=yes",
+        "score": 83.84
+      },
+      {
+        "id": "25b9f93ff8",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "Tumor-draining lymph nodes at the crossroads of antitumor immunity and metastases",
+        "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01293-1 In this Review, Padera and colleagues provide an overview of tumor-draining lymph nodes as sites at the interface between anticancer immune responses and metastatic cancer dissemination, discussing related clinical implications in the immunotherapy era.",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s43018-026-01293-1",
+        "score": 78.06
+      },
+      {
+        "id": "4291fd1898",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Variation in treatment session time on the Elekta Unity MR-Linac: a single-institution analysis",
+        "summary": "Treatment session time on the Elekta Unity MR-Linac is a primary operational concern for programs adopting MR-guided online adaptive radiotherapy, yet the sources of session-time variation in routine practice have not been systematically characterized.",
+        "date": "2026-12-07",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00400-5/fulltext?rss=yes",
+        "score": 78.06
+      },
+      {
+        "id": "ce10472283",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "Tertiary lymphoid structures require immune functionality for immunotherapy benefit",
+        "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01274-4 Mature tertiary lymphoid structures (TLSs) are linked to improved responses to immune checkpoint blockade, but not all TLS-positive tumors benefit. Data from the REGOMUNE phase 2 trial show that responses to regorafenib plus avelumab were linked to effectiv…",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s43018-026-01274-4",
+        "score": 78.06
+      },
+      {
+        "id": "66dddb5c76",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "Predicting ADC response beyond target expression",
+        "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01250-y With the rapid clinical development of antibody–drug conjugates (ADCs), there is increasing demand for response biomarkers. A study now identifies mutant NF1 as a predictive biomarker of sensitivity to the payload of a tubulin inhibitor-based ADC, highlight…",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s43018-026-01250-y",
+        "score": 78.06
+      },
+      {
+        "id": "c2a6c49e7e",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "NF1 modulates microtubule repair and sensitivity to antibody–drug conjugates",
+        "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01233-z Mazzarella and colleagues demonstrate that NF1 is a microtubule-associated protein and its loss can sensitize cancer cells to the antibody–drug conjugate T-DM1 through a RAS-independent function.",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s43018-026-01233-z",
+        "score": 78.06
+      },
+      {
+        "id": "d303e775f0",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "Fibroblast-driven PDAC metabolism",
+        "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01295-z Nutrient scavenging supports cancer cell survival across diverse microenvironments, yet nutrient acquisition mechanisms remain unknown. A study shows that cancer-associated fibroblasts transfer membrane lipids to tumor cells via anoctamin 6-mediated trogocy…",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s43018-026-01295-z",
+        "score": 78.06
+      },
+      {
+        "id": "2bdc3991e9",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "Publisher Correction: Recent advances in therapeutic cancer vaccines",
+        "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01013-y Publisher Correction: Recent advances in therapeutic cancer vaccines",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s41568-026-01013-y",
+        "score": 75.17
+      },
+      {
+        "id": "f7ff26ca39",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "Overcoming the barriers to clinical translation of engineered extracellular vesicle therapeutics in cancer",
+        "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-00998-w Engineered extracellular vesicles can deliver therapeutics, act as decoys to sequester pro-tumorigenic factors, modify the extracellular matrix and present tumour antigens to stimulate immune responses. In this Roadmap, Rohde et al. outline the barr…",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s41568-026-00998-w",
+        "score": 75.17
+      },
+      {
+        "id": "9577b19fd8",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "Decoding cancer cell states with single-cell multiomics",
+        "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01011-0 In this Tools of the Trade, Victoire Guéroult describes the development and use of OneCell CUT&Tag, a single-cell multiomic approach that integrates cell-surface marker profiling with transcriptomic and epigenomic analysis in the same cell, providin…",
+        "date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s41568-026-01011-0",
+        "score": 75.17
+      },
+      {
+        "id": "f74d576661",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "RESISTANCE AND TOLERANCE TO RAS INHIBITION CONVERGE ON A SHARED TARGETABLE VULNERABILITY IN NRAS-MUTANT MELANOMA",
+        "summary": "NRAS-mutant (NRASMut) melanoma remains one of the most treatment-refractory cancers, lacking approved targeted therapies that deliver durable responses. Although RAS inhibitors (RASi) represent a therapeutic breakthrough, resistance limits efficacy. Furthermore, mechanisms underlying RASi tolerance in NRASMut melanoma have not yet been i…",
+        "date": "2026-12-07",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770541v1?rss=1",
+        "score": 63.6
+      },
+      {
+        "id": "db32c6ad25",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "C* spliceosome interface mutations and YLPM1 loss drive aberrant splicing in cancer",
+        "summary": "Splicing dysregulation is pervasive and therapeutically targetable in cancer, but only a few trans-acting drivers, such as SF3B1, have been characterized. Differential splicing analyses require sample groupings to be specified in advance, typically by mutation status in a candidate gene, and so they cannot recover programs driven by unch…",
+        "date": "2026-12-07",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770565v1?rss=1",
+        "score": 63.6
+      },
+      {
+        "id": "d21c23529d",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Pain Response to Radiotherapy for Pathologic Fractures in Multiple Myeloma: A Population-Based Study",
+        "summary": "Radiotherapy (RT) is an established modality for symptom control in multiple myeloma (MM), but outcomes in patients with pathologic fractures are poorly characterized. We evaluated pain response following RT for myeloma-related fractures and explored factors associated with response.",
+        "date": "2026-12-06",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00279-4/fulltext?rss=yes",
+        "score": 52.17
+      },
+      {
+        "id": "7b6f6df7c0",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Process and flow of molecular profiling in metastatic Colorectal cancer in a community hospital",
+        "summary": "Last year, more than 25,000 Canadians were diagnosed with colorectal cancer (CRC). As more treatment options become available for many of these patients, the treatment algorithm has become more complex. Molecular profiling results are essential to inform optimal treatment decisions. However, there is concern regarding delays in obtaining…",
+        "date": "2026-12-06",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369618v1?rss=1",
+        "score": 47.99
+      },
+      {
+        "id": "b5b5a05965",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Efficacy and Safety of Low-Dose Oral Modafinil (100 mg Daily) for Cancer-Related Fatigue in Patients Undergoing Curative Radiotherapy: A Stratified, Single-Blind, Randomized Placebo-Controlled Trial",
+        "summary": "Background: Cancer-related fatigue (CRF) affects 70%-100% of patients undergoing radiotherapy (RT), severely impairing functional status and quality of life (QOL). While the eugeroic agent modafinil has been studied in post-treatment cancer survivors and chemotherapy cohorts at 200 mg/day, prospective randomized evidence evaluating low-d…",
+        "date": "2026-12-06",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369142v1?rss=1",
+        "score": 47.99
+      },
+      {
+        "id": "978f98cfce",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics",
+        "summary": "Glioblastoma (GBM) is a lethal, treatment-resistant malignancy whose microenvironment is shaped by glioblastoma-associated myeloid cells (GAMs), including microglia and macrophages, which can constitute up to half of the tumour mass. Through immunoregulatory signalling and extracellular matrix (ECM) remodelling, GAMs contribute to the tu…",
+        "date": "2026-12-06",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1?rss=1",
+        "score": 45.91
+      },
+      {
+        "id": "b8b086490c",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Low-Dose TBI versus TNI in Ex Vivo T-Cell Depleted Haploidentical Transplantation: Dose and Dose Rate are Associated with Mucosal Toxicity and Non-Relapse Mortality",
+        "summary": "Total nodal irradiation (TNI) and low-dose total body irradiation (TBI) are both used to provide host immunosuppression in reduced-intensity conditioning for ex vivo T-cell depleted haploidentical haematopoietic cell transplantation (Haplo-HCT). Although TNI limits dose to some non-target organs such as the lungs, a high incidence of muc…",
+        "date": "2026-12-05",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04497-4/fulltext?rss=yes",
+        "score": 47.34
+      },
+      {
+        "id": "09f61e17fd",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Reproducible Multidomain Harmonization Framework for AI/ML-Ready Real-World Oncology Data: Pipeline Development, Stage-Concordance Measurement, and Treatment Pattern Analysis in Early-Stage Breast Cancer",
+        "summary": "Background and Purpose: Electronic health record (EHR)-derived real-world data (RWD) can characterize breast cancer treatment across US practice settings but require solving incomplete staging and biomarker documentation, ambiguous treatment intent and stage-treatment discordance. We developed a reproducible harmonization framework yield…",
+        "date": "2026-12-05",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369596v1?rss=1",
+        "score": 37.55
+      },
+      {
+        "id": "31d0372d63",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Analytical and Clinical Validation of a Saliva-Based Liquid Biopsy Assay (HNKlear) for Head and Neck Squamous Cell Carcinoma",
+        "summary": "Abstract Background: Rigorous analytical and clinical validation represents a critical bottleneck in translating promising molecular biomarkers into robust and reliable diagnostic assays for clinical use. We previously developed HNKlear, a saliva-based liquid biopsy assay for head and neck squamous cell carcinoma (HNSCC) based on DNA met…",
+        "date": "2026-12-05",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369610v1?rss=1",
+        "score": 37.55
+      },
+      {
+        "id": "7874fd3969",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments",
+        "summary": "Cellular modules describe groups of cell states whose proportions co-vary across tumours. Establishing reproducible modules requires a source-traceable atlas and explicit assessment of capture, annotation and factorisation choices. We assembled linked resources spanning a discovery collection of 4,676,787 cells from 54 GEO series and 1,3…",
+        "date": "2026-12-05",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1?rss=1",
+        "score": 35.91
+      },
+      {
+        "id": "9ba2a68619",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling",
+        "summary": "Glioblastoma (GBM) invariably recurs after therapy. A major contributing factor is tumor hypoxia, but the mechanisms are unclear and long-term cell fate of hypoxic GBM cells has not been mapped. Here, we designed a genetic hypoxia-lineage reporter to track hypoxia-exposed cells during GBM expansion and relapse. We show that both hypoxic…",
+        "date": "2026-12-05",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1?rss=1",
+        "score": 35.91
+      },
+      {
+        "id": "0f3d6464a1",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Delta-radiomics analysis of cone-beam CT images for predicting distant metastases and local recurrence in prostate cancer patients undergoing stereotactic body radiotherapy",
+        "summary": "Radiation and environmental biophysics · 2026 Dec 4 · Cananoglu M, Aslan MTY, Hurmuz P et al. · PMID: 43137756 · DOI: 10.1007/s00411-026-01277-w · Journal Article",
+        "date": "2026-12-04",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137756/",
+        "score": 45.94
+      },
+      {
+        "id": "c4b5e98258",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controll…",
+        "summary": "The Lancet. Oncology · 2026 Dec 4 · Azad AA, Saad F, Mateo J et al. · PMID: 43139050 · DOI: 10.1016/S1470-2045(26)00583-8 · Journal Article",
+        "date": "2026-12-04",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139050/",
+        "score": 44.3
+      },
+      {
+        "id": "87e1febebe",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing",
+        "summary": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 4 · Meattini I, Kraja F, Becherini C et al. · PMID: 43138519 · DOI: 10.1200/JCO-26-00256 · Journal Article / Review",
+        "date": "2026-12-04",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138519/",
+        "score": 44.3
+      },
+      {
+        "id": "38fb9457e0",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Expanding Therapeutic Strategies in Metastatic Androgen Pathway Modulator-Resistant Prostate Cancer",
+        "summary": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 4 · Zugman M, Tagawa S, Dorff TB · PMID: 43136101 · DOI: 10.1200/JCO-26-01333 · Journal Article / Review",
+        "date": "2026-12-04",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43136101/",
+        "score": 44.3
+      },
+      {
+        "id": "3b64e5407a",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Multimodal deep neural network for predicting post-SBRT recurrence in early-stage NSCLC integrating heterogeneous features for personalized treatment",
+        "summary": "Lung cancer is one of the most prevalent malignancies worldwide and remains the leading cause of cancer-related mortality [1]. Non-small cell lung cancer (NSCLC) constitutes approximately 87 % of lung cancer cases, whereas small-cell lung cancer (SCLC) accounts for the remaining [2].",
+        "date": "2026-12-04",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04565-2/fulltext?rss=yes",
+        "score": 38.88
+      },
+      {
+        "id": "24cd00a3d4",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "Genomic landscape and preclinical therapeutic insights from the NCI’s Patient-Derived Cancer Models Repository",
+        "summary": "Nature Cancer, Published online: 04 December 2026; doi:10.1038/s43018-026-01248-6 Das et al. present the Patient-Derived Models Repository from the National Cancer Institute, providing a collection of xenografts, organoids and cells covering more than 45 cancer types with annotated genomic and clinical data, readily available for researc…",
+        "date": "2026-12-04",
+        "url": "https://www.nature.com/articles/s43018-026-01248-6",
+        "score": 36.2
+      },
+      {
+        "id": "18e218c7b3",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Employment Outcomes for Canadian Radiation Oncology Graduates: 2025 Assessment and Longitudinal Trends",
+        "summary": "Radiation oncology (RO) trainees in Canada have faced challenges securing staff employment after graduating from residency training. The present study was conducted to evaluate current employment trends and perform comparisons to previously reported assessments.",
+        "date": "2026-12-04",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00283-6/fulltext?rss=yes",
+        "score": 33.52
+      },
+      {
+        "id": "2447ebe660",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Durable Local and Systemic Response After Single-Fraction SBRT with Pembrolizumab for MSI-High Metastatic Colon Cancer",
+        "summary": "The abscopal effect, first described by Mole in 1953, refers to tumor regression outside the treatment field after radiation therapy (RT).(1) Although uncommon, this phenomenon has gained renewed interest with the advent of immune checkpoint inhibitors (ICIs). RT can promote immunogenic cell death and release tumor-associated antigens, f…",
+        "date": "2026-12-04",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00281-2/fulltext?rss=yes",
+        "score": 33.52
+      },
+      {
+        "id": "f7b7985ebb",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer",
+        "summary": "Background Older patients with cancer are at risk of experiencing severe chemotherapy-related toxicity. The Cancer and Aging Research Group (CARG) toxicity tool was developed in the United States to predict grade [≥]3 chemotoxicity in older adults. The aim of this study was to validate the CARG toxicity tool in a Dutch cohort of older pa…",
+        "date": "2026-12-04",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369469v1?rss=1",
+        "score": 30.84
+      },
+      {
+        "id": "8b23d39598",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
+        "summary": "Innate-like T cells (ILTCs) are specialized T cell subsets that bridge innate and adaptive immunity, yet their therapeutic potential in cancer immunotherapy remains largely unexplored compared with conventional T cells. By integrating single-cell RNA-seq and TCR-seq data from liver metastases (LvMet) of patients with colorectal cancer, w…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "e3b2a15715",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface",
+        "summary": "The ten-gene IFN{gamma} gene expression profile (GEP) predicts response to neoadjuvant immunotherapy in melanoma, and can guide prospective treatment selection. However, as a bulk measurement, it lacks cellular and spatial resolution. Here, we used single-cell spatial transcriptomics on 272 samples from 141 primary and metastatic melanom…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "b202077413",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.",
+        "summary": "Evaluation of the extremes of phenotype can lead to mechanism discovery, such as in the rare enigmatic responses to an anti-cancer agent. Here, we performed a Bayesian Phase IIa biomarker directed trial (EuroSarc-LINES) of sixteen participants with advanced and refractory Ewing sarcoma (EWS) that underwent bulk tumour RNA-Seq and 18FDG-P…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "54a0a1e1f8",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer",
+        "summary": "Pancreatic ductal adenocarcinoma (PDAC) exhibits extensive tumour-cell heterogeneity, yet its patient-specific configuration and therapeutic implications remain unclear. Using single-cell RNA sequencing of 41 patient-derived PDAC cultures, we developed PANCprofiler, a transcriptional framework identifying 28 recurrent tumour-cell program…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770744v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "fa37f47274",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade",
+        "summary": "Background: Meningiomas (MGMs) are the most common tumors of the central nervous system with a significant proportion exhibiting early and multiple recurrences that require novel systemic therapies. As MGMs are highly infiltrated by immunosuppressive tumor-associated macrophages (TAMs), these cells present attractive targets for immunoth…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "1f35289930",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy",
+        "summary": "Ultra-high dose rate (UHDR) radiotherapy induces a \"FLASH effect\" characterized by normal tissue sparing and unchanged tumoricidal effects. A significant area of investigation into the mechanism of FLASH sparing has focused on oxygen consumption, a phenomenon characterized by acute decreases in tissue oxygen tension immediately following…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "9e7c856345",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma",
+        "summary": "Children and adolescents with metastatic or relapsed Ewing sarcoma have few effective treatment options, and the low somatic mutational burden of this cancer limits conventional neoantigen-directed immunotherapy. Whether other HLA-presented peptides are recurrently displayed in patient tumours, and whether they are immunogenic, has remai…",
+        "date": "2026-12-04",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1?rss=1",
+        "score": 29.49
+      },
+      {
+        "id": "ba75c563d6",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
+        "summary": "Japanese journal of clinical oncology · 2026 Dec 3 · Nakajima K, Iwata H, Hattori Y et al. · PMID: 43131080 · DOI: 10.1093/jjco/hyag222 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/",
+        "score": 40.25
+      },
+      {
+        "id": "14c8b4819d",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "A Case of a Rectal Protruding Ulcer after Hydrogel Spacer Insertion Prior to Undergoing Carbon-ion Radiotherapy for Prostate Cancer",
+        "summary": "Internal medicine (Tokyo, Japan) · 2026 Dec 3 · Tateishi H, Inoue Y, Kaku K et al. · PMID: 43127194 · DOI: 10.2169/internalmedicine.7516-26 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127194/",
+        "score": 40.25
+      },
+      {
+        "id": "71eca511ca",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "[(18)F]16α-Fluoro-17β-Estradiol-Positron Emission Tomography as a Predictive Measure for First-Line Endocrine Therapy in Patients With Newly Diagnosed Metastatic Breast Cancer (ECOG-ACRIN EAI142)",
+        "summary": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 3 · Linden HM, Duan F, Dehdashti F et al. · PMID: 43131467 · DOI: 10.1200/JCO-26-00698 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131467/",
+        "score": 38.81
+      },
+      {
+        "id": "731053ae20",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Engineered protein circuits for cancer therapy",
+        "summary": "Science (New York, N.Y.) · 2026 Dec 3 · Lu AC, Moeller L, Moore S et al. · PMID: 43131313 · DOI: 10.1126/science.ady7257 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131313/",
+        "score": 38.81
+      },
+      {
+        "id": "74325e1676",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
+        "summary": "Science (New York, N.Y.) · 2026 Dec 3 · Brenner MK · PMID: 43131376 · DOI: 10.1126/science.aem9861 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131376/",
+        "score": 38.81
+      },
+      {
+        "id": "a844f66b9d",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer. Reply",
+        "summary": "The New England journal of medicine · 2026 Dec 3 · Hong DS, Arbour KC · PMID: 43125625 · DOI: 10.1056/NEJMc2612934 · Letter / Comment",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43125625/",
+        "score": 38.81
+      },
+      {
+        "id": "85ea5993e7",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer",
+        "summary": "The New England journal of medicine · 2026 Dec 3 · Sünger E, Muğlu H, Bilici A · PMID: 43125624 · DOI: 10.1056/NEJMc2612934 · Letter / Comment",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43125624/",
+        "score": 38.81
+      },
+      {
+        "id": "e100e155f5",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Cryotherapy Using Frozen Gloves and Socks for Docetaxel-Induced Nail Toxic Effects in Early Breast Cancer: The BANQUISE Randomized Clinical Trial",
+        "summary": "JAMA oncology · 2026 Dec 3 · Mathiot L, Poiraud C, Dimet J et al. · PMID: 43131051 · DOI: 10.1001/jamaoncol.2026.5003 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131051/",
+        "score": 38.81
+      },
+      {
+        "id": "b40423c05a",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Comprehensive Cancer Pain Management",
+        "summary": "The New England journal of medicine · 2026 Dec 3 · Blinderman CD, Gulati A · PMID: 43125612 · DOI: 10.1056/NEJMra2514107 · Journal Article / Review",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43125612/",
+        "score": 38.81
+      },
+      {
+        "id": "a1d5bcbc46",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "PubMed · CNS/NEJM/JAMA 肿瘤顶刊聚合",
+        "title": "Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial",
+        "summary": "Cancer discovery · 2026 Dec 3 · Ai X, Yu Y, Li M et al. · PMID: 43130438 · DOI: 10.1158/2159-8290.CD-26-1151 · Journal Article",
+        "date": "2026-12-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130438/",
+        "score": 38.81
+      },
+      {
+        "id": "548d60ada8",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Prospective multicenter comparison of planning MRI and planning CT for primary tumor delineation in head and neck cancer",
+        "summary": "Radiotherapy planning for head and neck cancer (HNC) typically relies on computed tomography (CT), which allows image acquisition with a wide field of view with acceptable acquisition times in the treatment position and provides electron density distribution for dose calculation [1]. However, CT has limited soft-tissue contrast, particul…",
+        "date": "2026-12-03",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04564-0/fulltext?rss=yes",
+        "score": 32.98
+      },
+      {
+        "id": "a5e0ab659e",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "How to treat seminoma with radiotherapy in the modern era: a practical guide to patient selection, target volume definition, and treatment planning",
+        "summary": "Testicular cancer is the most common malignancy in young men between the age of 15 and 44 years, with seminoma comprising approximately half of the cases. Cure rates with current regimens are amongst the highest of any solid tumor, with five-year survival rates exceeding 95 % for newly diagnosed seminoma. This therapeutic success means t…",
+        "date": "2026-12-03",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04566-4/fulltext?rss=yes",
+        "score": 32.98
+      },
+      {
+        "id": "367d173a7c",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "Contact-dependent intercellular dTMP transfer sustains tumor cell proliferation",
+        "summary": "Nature Cancer, Published online: 03 December 2026; doi:10.1038/s43018-026-01292-2 Ceppi and colleagues report that tumor cells acquire thymidylate from malignant and nonmalignant neighboring cells through gap junctions, allowing cells unable to generate the DNA synthesis precursor to survive within the tumor microenvironment.",
+        "date": "2026-12-03",
+        "url": "https://www.nature.com/articles/s43018-026-01292-2",
+        "score": 30.71
+      },
+      {
+        "id": "391759de09",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Sustainable particle accelerators deliver benefits to science and medicine",
+        "summary": "Accelerator physicist Carsten Welsch is our podcast guest",
+        "date": "2026-12-03",
+        "url": "https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/",
+        "score": 29.78
+      },
+      {
+        "id": "e671b7e3ff",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Predicting the optimal switching time for extinction therapy in cancer",
+        "summary": "Therapeutic resistance remains a major source of treatment failure and disease progression in cancer. Evolutionary models can help identify new vulnerabilities created as therapy changes the size and composition of a tumor. Extinction therapy seeks to exploit these vulnerabilities by applying a second treatment after an effective first t…",
+        "date": "2026-12-03",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369490v1?rss=1",
+        "score": 26.16
+      },
+      {
+        "id": "0dfdab3488",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Response-adapted postoperative radiotherapy after neoadjuvant immunotherapy in resectable head and neck squamous cell carcinoma: a framework for interpreting an emerging evidence landscape",
+        "summary": "Oral oncology · 2026 Dec 2 · Merlotti A, Alterio D, Felice F et al. · PMID: 43126059 · DOI: 10.1016/j.oraloncology.2026.108264 · Journal Article",
+        "date": "2026-12-02",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126059/",
+        "score": 36.05
+      },
+      {
+        "id": "60cb98e104",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Associations of radiotherapy quality assurance and dosimetric parameters with clinical outcomes in glioblastoma: the ARGOS post hoc analysis of the EORTC-1709-BTG/CCTG CE.8 (MIRAGE) trial",
+        "summary": "Glioblastoma is the most aggressive primary brain tumour in adults and has a poor prognosis despite multimodal treatment approaches [1,2]. The current standard of care (SoC) consists of maximal safe surgical resection followed by radiotherapy with concomitant and adjuvant temozolomide according to the EORTC-26981–2298/CAN-NCIC-CE3 regime…",
+        "date": "2026-12-02",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04552-4/fulltext?rss=yes",
+        "score": 28.64
+      },
+      {
+        "id": "2ee8216b81",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Cancer",
+        "title": "CDK12 regulates protein translation independent of kinase activity and its degradation sensitizes colorectal cancer to mTOR inhibition",
+        "summary": "Nature Cancer, Published online: 02 December 2026; doi:10.1038/s43018-026-01284-2 Li et al. identify a kinase-independent role of CDK12 regulating ribosome biogenesis via FBL and NPM1. CDK12 degradation and mTOR inhibition synergistically repress the translation of oncogenes in colorectal cancer and reduce tumor progression.",
+        "date": "2026-12-02",
+        "url": "https://www.nature.com/articles/s43018-026-01284-2",
+        "score": 26.67
+      },
+      {
+        "id": "020d92c4f1",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "Circadian profiling of circulating tumour-derived extracellular vesicles with ctEV-CLOCK",
+        "summary": "Nature Reviews Cancer, Published online: 02 December 2026; doi:10.1038/s41568-026-01009-8 In this Tools of the Trade article, Mingying Chen describes the development of ctEV-CLOCK, a strategy for characterizing circulating tumour-derived extracellular vesicles with 12-h temporal resolution in mouse tumour models.",
+        "date": "2026-12-02",
+        "url": "https://www.nature.com/articles/s41568-026-01009-8",
+        "score": 25.68
+      },
+      {
+        "id": "0a9edf21f7",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Tumours in their developmental context: the Central Nervous System Tumour Anatomy Database",
+        "summary": "Tumours of the CNS appear to follow the developmental organisation of the brain, yet existing neuro-oncological databases capture tumour anatomy only coarsely and without reference to brain ontogeny. Here, we present the design and methodology of the CNS Tumour Anatomy Database (CTADb), a web-based longitudinal registry that documents ea…",
+        "date": "2026-12-02",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369305v1?rss=1",
+        "score": 22.71
+      },
+      {
+        "id": "eb50c10cb4",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Personalized interpretation of prostate-specific antigen to enhance prostate cancer screening",
+        "summary": "Prostate specific antigen (PSA) testing is a major component of prostate cancer (PC) screening. However, while elevated PSA is strongly associated with future PC risk, its interpretation is confounded by many other factors which influence PSA, such as age, prostate volume, and genetics. Despite this, PSA tests are often interpreted using…",
+        "date": "2026-12-02",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369501v1?rss=1",
+        "score": 22.71
+      },
+      {
+        "id": "811b6e767e",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "FLASH Radiotherapy: A Paradigm Shift in Radiation Oncology from Physical to Biological Precision",
+        "summary": "Cancer letters · 2026 Dec 1 · Yuan R, Li H, Lv S et al. · PMID: 43113006 · DOI: 10.1016/j.canlet.2026.219004 · Journal Article / Review",
+        "date": "2026-12-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43113006/",
+        "score": 32.84
+      },
+      {
+        "id": "be8e4a9f7f",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Defining the position of stereotactic body radiotherapy in the management of oligometastatic prostate cancer: a meta‑analysis of randomized controlled trials",
+        "summary": "Radiation oncology (London, England) · 2026 Dec 1 · Belabaci Z, Werner RA, Rogowski P et al. · PMID: 43114531 · DOI: 10.1186/s13014-026-02943-5 · Journal Article / Meta-Analysis",
+        "date": "2026-12-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114531/",
+        "score": 32.84
+      },
+      {
+        "id": "3459f78157",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Involved-Node Stereotactic Ablative Radiotherapy for Limited Nodal Metastases: Long-Term Outcomes From a Phase II Trial and Consecutive Real-World Cohort",
+        "summary": "Lymph nodes (LNs) are among the most common sites of disease recurrence or progression after initial cancer treatment, and LN metastasis (LNM) is typically associated with an unfavorable outcome (1). Oligometastases (OM), first introduced in 1995, denote a limited number of metastatic sites, in contrast to locoregional disease alone or d…",
+        "date": "2026-12-01",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04484-6/fulltext?rss=yes",
+        "score": 25.31
+      },
+      {
+        "id": "b40846e5a5",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Towards consensus on practical probabilistic evaluation metrics for clinical decision making in radiotherapy",
+        "summary": "In radiotherapy we aim for sufficient dose in the clinical target volume (CTV) while minimizing dose to surrounding organs at risk (OARs). This aim is translated into clinical goals that specify dosimetric or radiobiological requirements for the CTV and OARs.",
+        "date": "2026-12-01",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04555-X/fulltext?rss=yes",
+        "score": 25.31
+      },
+      {
+        "id": "f7e84f0393",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Dentist-Led Systematic Oral Education Programs for Preventing Oral Mucositis in Patients With Head and Neck Cancer Receiving Radiation Therapy: A Randomized Clinical Trial",
+        "summary": "Oral health education is a recommended component of supportive care to reduce radiation-induced oral toxicities (RIOTs) in patients with head and neck cancer (HNC). However, the effectiveness of structured implementation strategies and the role of dentist-led systematic oral care during radiation therapy remain unclear. We aimed to evalu…",
+        "date": "2026-12-01",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04402-0/fulltext?rss=yes",
+        "score": 25.31
+      },
+      {
+        "id": "9198c838b2",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Corrigendum to ‘Surgically Targeted Radiation Therapy (STaRT) for Brain Metastases: Initial Experience from a Prospective Multi-Institutional Registry’ [ROB, 2260, Volume 117, Issue 2, Supplement, e120, October 01, 2023]",
+        "summary": "The authors regret that the conflict of interest disclosure for Dr. Simon Hanft was incomplete in the original publication. Dr. Hanft wishes to disclose a consulting relationship with GT Medical Technologies, Inc., which was not included in the original disclosure statement.",
+        "date": "2026-12-01",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04478-0/fulltext?rss=yes",
+        "score": 25.31
+      },
+      {
+        "id": "f4005faac9",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "METTL1 meets its match",
+        "summary": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and haematological cancer models.",
+        "date": "2026-12-01",
+        "url": "https://www.nature.com/articles/s41568-026-01008-9",
+        "score": 22.69
+      },
+      {
+        "id": "0cdf7c3511",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "WinEvidence: A Training-free, Entity-aware Framework for Localizing Supporting Literature Evidence Sentences in the CIViC Database",
+        "summary": "Background and objectiveThe Clinical Interpretation of Variants in Cancer (CIViC) knowledge base connects curated evidence items to source publications, but it lacks sentence-level anchors for the supporting texts. We developed WinEvidence, a training-free, entity-aware framework that localizes and ranks supporting one- to three-sentence…",
+        "date": "2026-12-01",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369279v1?rss=1",
+        "score": 20.07
+      },
+      {
+        "id": "48858047bc",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Machine-learning inference of alternative lengthening of telomeres (ALT) from tumor sequencing defines the pan-cancer ALT landscape",
+        "summary": "Alternative lengthening of telomeres (ALT) sustains replicative immortality in 10-15% of cancers, yet clinical detection remains limited by the lack of scalable assays and unreliable ATRX/DAXX genetic surrogates. We developed a machine learning classifier using off-target reads from the FDAauthorized MSK-IMPACT sequencing panel, trained…",
+        "date": "2026-12-01",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369337v1?rss=1",
+        "score": 20.07
+      },
+      {
+        "id": "564c3efdfa",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "A 19-gene transcriptomic signature associated with immune infiltration and overall survival in triple-negative breast cancer",
+        "summary": "BackgroundMultigene assays developed for oestrogen-receptor-positive or mixed-subtype disease underperform in triple-negative breast cancer (TNBC), and TNBC-specific signatures rarely report cross-platform validation or time-dependent effects. MethodsWe derived TNBC-19, a 19-gene overall survival signature, by lasso-penalised Cox regress…",
+        "date": "2026-12-01",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369311v1?rss=1",
+        "score": 20.07
+      },
+      {
+        "id": "b528d5e9f1",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Stereotactic body radiotherapy in prostate cancer: integrating local therapy into precision oncology across the disease continuum",
+        "summary": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico · 2026 Nov 30 · Romero Zoghbi SE, López Campos F, Ferrario F et al. · PMID: 43111500 · DOI: 10.1007/s12094-026-04606-z · Journal Article / Review",
+        "date": "2026-11-30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111500/",
+        "score": 30.29
+      },
+      {
+        "id": "3112377446",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Consolidative MRI-guided adaptive radiotherapy combined with hyperthermia in locally advanced pancreatic cancer patients unsuitable for resection after induction chemotherapy (HOTPANC): a prospective phase I trial",
+        "summary": "Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft ... [et al] · 2026 Nov 30 · Maier SH, Schumann M, Zimmermann AS et al. · PMID: 43111558 · DOI: 10.1007/s00066-026-02624-y · Journal Article",
+        "date": "2026-11-30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111558/",
+        "score": 30.29
+      },
+      {
+        "id": "61190ab180",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Magnetic Resonance-Guided Radiosurgery in Liver Malignancies and Metastases: The Prospective Single Shot Liver Study",
+        "summary": "In recent years, the importance of local-ablative radiotherapy in the treatment of inoperable hepatic metastases/malignancies has increased significantly. Until now, multifraction concepts (mostly 3-5 fractions) have been the standard therapy. In the prospective single-center Single Shot Liver study, magnetic resonance (MR)-guided single…",
+        "date": "2026-11-30",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04401-9/fulltext?rss=yes",
+        "score": 22.67
+      },
+      {
+        "id": "4e3be27d74",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Experimental Evidence of Cellular Sparing under Single-Pulse Picosecond Irradiation at Extreme Dose Rates",
+        "summary": "Understanding how biological cells respond to radiation delivered on extremely short timescales is central to resolving the fundamental mechanisms underlying radiotherapy and to defin-ing new regimes of radiobiology. Experimentally accessing these earliest stages of physicochemical response is crucial to benchmark current numerical codes…",
+        "date": "2026-11-30",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04483-4/fulltext?rss=yes",
+        "score": 22.67
+      },
+      {
+        "id": "de2c37e7bb",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "DNA Double-Strand Break Modelling in Proton Relative Biological Effectiveness Estimation: A Scoping Review",
+        "summary": "Proton therapy offers highly conformal dose distributions, but its clinical optimisation remains limited by uncertainty in relative biological effectiveness (RBE).",
+        "date": "2026-11-30",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04479-2/fulltext?rss=yes",
+        "score": 22.67
+      },
+      {
+        "id": "cef404d705",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Daily Online Adaptive Radiotherapy Improves Per-Fraction Reliability and Organ-at-Risk Sparing in Postoperative Endometrial Cancer: Dosimetric Outcomes of an ITV-Free, Reduced-PTV-Margin Adaptive Workflow",
+        "summary": "Daily Cone-Beam CT (CBCT)-guided online adaptive radiotherapy (oART) may improve treatment precision in adjuvant postoperative endometrial cancer treatment and enable margin reduction without compromising target coverage. This analysis assessed the dosimetric impact of an internal target volume (ITV) free, small planning target volume (P…",
+        "date": "2026-11-30",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00369-3/fulltext?rss=yes",
+        "score": 21.11
+      },
+      {
+        "id": "a1d007b274",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "How to choose the wrong mentor",
+        "summary": "Nature Reviews Cancer, Published online: 30 November 2026; doi:10.1038/s41568-026-01010-1 Choosing a mentor is one of the most consequential decisions a young scientist can make. In this Comment, Itai Yanai outlines common ways scientists choose a mentor, why these criteria can be misleading and what qualities may matter more for a succe…",
+        "date": "2026-11-30",
+        "url": "https://www.nature.com/articles/s41568-026-01010-1",
+        "score": 20.32
+      },
+      {
+        "id": "11f76800e6",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
+        "summary": "Nature Reviews Cancer, Published online: 30 November 2026; doi:10.1038/s41568-026-00999-9 CAR T cell persistence is a key determinant of durable clinical benefit in some haematological malignancies and may represent a major barrier to efficacy in solid tumours. Here, Salter and Mackall explore the biological mechanisms governing CAR T ce…",
+        "date": "2026-11-30",
+        "url": "https://www.nature.com/articles/s41568-026-00999-9",
+        "score": 20.32
+      },
+      {
+        "id": "fd385154b8",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Simultaneous Integrated Boost in Short-Course Neoadjuvant Radiotherapy for Rectal Cancer. A retrospective evaluation of clinical and functional results.",
+        "summary": "Short-course radiotherapy (SCRT) is an important modality for rectal cancer treatment in the neoadjuvant setting. This study evaluated the feasibility, toxicity, and functional outcomes of individualized dose intensification using a simultaneous integrated boost (SIB) during SCRT.",
+        "date": "2026-11-30",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00277-0/fulltext?rss=yes",
+        "score": 19.54
+      },
+      {
+        "id": "bebd78591d",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "medRxiv · Oncology",
+        "title": "Pretreatment Lesion Burden and Cerebrovascular Spatial Context Define Distinct Early Response Trajectories of Brain Metastases After Stereotactic Radiosurgery",
+        "summary": "BackgroundEarly imaging changes after stereotactic radiosurgery (SRS) for brain metastases are heterogeneous and can be difficult to interpret clinically. We hypothesized that pretreatment lesion burden and the surrounding cerebrovascular spatial context contribute differently to early post-SRS response. MethodsIndividual brain metastase…",
+        "date": "2026-11-29",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369087v1?rss=1",
+        "score": 16.28
+      },
+      {
+        "id": "bef040c110",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Practical Method for Pretreatment Verification of Dose-Averaged LET in Brain Proton Therapy",
+        "summary": "Practical radiation oncology · 2026 Nov 28 · Biswal NC, Banskota A, Parchur AK et al. · PMID: 43110403 · DOI: 10.1016/j.prro.2026.11.023 · Journal Article",
+        "date": "2026-11-28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110403/",
+        "score": 26.51
+      },
+      {
+        "id": "fa95db03b8",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Proton therapy ± short-term androgen deprivation for intermediate-risk prostate cancer: PCG GU003 phase 3 randomized clinical trial",
+        "summary": "The role of short-term androgen deprivation therapy (ADT) in men with intermediate-risk prostate cancer treated with external beam radiotherapy has evolved substantially over the past two decades. Early randomized trials conducted in the era of conventional radiation doses demonstrated clear oncologic benefits from the addition of ADT, w…",
+        "date": "2026-11-28",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04554-8/fulltext?rss=yes",
+        "score": 18.76
+      },
+      {
+        "id": "711514259f",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Skeletal Muscle Dose-Volume Thresholds for Three-Fraction Bone SBRT: A Secondary Analysis of Two Prospective Trials",
+        "summary": "Musculoskeletal toxicity is an infrequently described complication after bone stereotactic radiotherapy (SBRT). We identified dose-volume thresholds for skeletal muscle through a secondary analysis of two prospective trials.",
+        "date": "2026-11-28",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04482-2/fulltext?rss=yes",
+        "score": 18.76
+      },
+      {
+        "id": "07f361f5a4",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "红皮杂志 IJROBP (ASTRO)",
+        "title": "Immune Remodeling in Response to 177Lu-PNT2002 and Stereotactic Body Radiotherapy: Translational Correlative Analyses from the LUNAR Trial",
+        "summary": "Characterize tumor-specific T-cell remodeling induced by lutetium-177 prostate-specific membrane antigen (177Lu-PNT2002) radioligand therapy and evaluate associations with survival.",
+        "date": "2026-11-28",
+        "url": "https://www.redjournal.org/article/S0360-3016(26)04485-8/fulltext?rss=yes",
+        "score": 18.76
+      },
+      {
+        "id": "3d266c319d",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Multidisciplinary Approach to the Management of Technically Resectable/Medically Operable Stage III Non-Small Cell Lung Cancer – Part 2 Adjuvant Management: Executive Summary",
+        "summary": "Given recent practice-changing data evaluating the role of systemic therapies and radiation therapy in the adjuvant setting after surgery for non-small cell lung cancer (NSCLC), the multidisciplinary American Radium Society (ARS) Thoracic Committee developed Appropriate Use Criteria (AUC) on the role and sequencing of adjuvant therapy in…",
+        "date": "2026-11-28",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00363-2/fulltext?rss=yes",
+        "score": 17.47
+      },
+      {
+        "id": "246e59fa5e",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Adult Temporal Bone Langerhans Cell Histiocytosis: Multimodality Imaging with 18F-FDG PET/CT and Pathologic Confirmation",
+        "summary": "",
+        "date": "2026-11-28",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00348-6/fulltext?rss=yes",
+        "score": 17.47
+      },
+      {
+        "id": "a6d9fba6b3",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Image-guided setup, residual positional deviations, and intrafraction motion in pediatric extracranial proton therapy: A prospective study",
+        "summary": "Pencil-beam scanning proton therapy delivers highly conformal dose distributions, such that even small geometric uncertainties can meaningfully affect target coverage and normal-tissue sparing [1]. Accurate patient positioning is therefore critical, particularly in pediatric patients. Their smaller anatomy and shorter distances between t…",
+        "date": "2026-11-27",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04553-6/fulltext?rss=yes",
+        "score": 17.27
+      },
+      {
+        "id": "c5170d5d72",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Multidisciplinary Approach to the Management of Technically Resectable/Medically Operable Stage III Non-Small Cell Lung Cancer – Part 1 Upfront Management: Executive Summary",
+        "summary": "With recent practice-changing neoadjuvant, adjuvant, and perioperative phase III clinical trials supporting new multimodality standards of care for the management of stage III non-small cell lung cancer (NSCLC) patients, parsing out the role and sequencing of systemic therapy, surgery, and/or radiation therapy is more critical. We develo…",
+        "date": "2026-11-27",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00362-0/fulltext?rss=yes",
+        "score": 16.08
+      },
+      {
+        "id": "36f4f12614",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Low-Dose Radiation Therapy for Quadriceps Tendinopathy",
+        "summary": "MRI response data supporting low-dose radiation therapy (LDRT) for inflammatory periarticular disorders such as tendinopathy are limited.1,2 This is a case of a 46-year-old male with a 3-year history of persistent left knee pain despite activity restriction, several months of physical therapy, and a platelet-rich plasma injection. While…",
+        "date": "2026-11-27",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00364-4/fulltext?rss=yes",
+        "score": 16.08
+      },
+      {
+        "id": "45159d2ddf",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Nature Reviews Cancer",
+        "title": "Programmable immunity: Logic-gated CAR T cells for precision cancer therapy",
+        "summary": "Nature Reviews Cancer, Published online: 27 November 2026; doi:10.1038/s41568-026-00994-0 Logic-gated CAR T cell therapies utilize Boolean logic to improve the precision and control of antitumour immune responses. In this Review, Foisey, Wyman and Roybal discuss logic-gated CAR T cell design principles, evaluate safety and efficacy trade…",
+        "date": "2026-11-27",
+        "url": "https://www.nature.com/articles/s41568-026-00994-0",
+        "score": 15.48
+      },
+      {
+        "id": "69d48d3484",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Deep learning model for automated Xsight lung tracking-view (AXLT) solution based on Cyberknife lung tracking with DRR and live images",
+        "summary": "This study is hypothesis-generating research and investigates the potential of implementing a deep learning model for an automated Xsight lung tracking-view (AXLT) approach based on Cyberknife lung tracking with DRR and live images.",
+        "date": "2026-11-27",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00273-3/fulltext?rss=yes",
+        "score": 14.89
+      },
+      {
+        "id": "e978a46403",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Bladder Trigone Sparing in Prostate Cancer Stereotactic Body Radiotherapy: Dosimetric Evidence and Future Perspectives",
+        "summary": "Genitourinary (GU) toxicity remains the principal dose-limiting constraint in stereotactic body radiotherapy (SBRT) for prostate cancer, with the bladder trigone increasingly recognized as a critical anatomical substrate of late urinary symptoms such as urgency, frequency, and dysuria. This editorial synthesizes contemporary dosimetric e…",
+        "date": "2026-11-27",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00276-9/fulltext?rss=yes",
+        "score": 14.89
+      },
+      {
+        "id": "804d1ac681",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Temporal delivery, biological context and predictive modelling of normal tissue sparing in FLASH radiotherapy",
+        "summary": "ArXiv · 2026 Nov 26 · Whitmore L, Corvino A, Mutahar AZI et al. · PMID: 43134770 · Journal Article / Preprint",
+        "date": "2026-11-26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134770/",
+        "score": 23.85
+      },
+      {
+        "id": "87759c619e",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Evaluating Patient Motion in Spine SBRT: Implications of Less Rigid Immobilization",
+        "summary": "To evaluate intrafraction motion during spine SBRT to determine if less rigid immobilization can offer similar motion reduction compared to near-rigid full body systems, such as the Elekta BodyFIX, when used during FFF VMAT treatments.",
+        "date": "2026-11-26",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00275-7/fulltext?rss=yes",
+        "score": 13.79
+      },
+      {
+        "id": "a508b1682a",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Routine Skin Flash May Not Improve Superficial Dose Accuracy in Nonreconstructed Postmastectomy Radiotherapy Delivered with Volumetric-modulated Arc Therapy under Modern Image-guided Radiotherapy: A Prospective In Vivo Dosimetry Study",
+        "summary": "To evaluate the real-world dosimetric effect of skin flash in nonreconstructed postmastectomy radiotherapy (PMRT) delivered using volumetric-modulated arc therapy (VMAT) and determine whether routine skin flash improves superficial dose coverage under modern image-guided radiotherapy (IGRT).",
+        "date": "2026-11-25",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00361-9/fulltext?rss=yes",
+        "score": 13.88
+      },
+      {
+        "id": "5e612db815",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Incidence and Timing of Post-Radiation Imaging Changes in Meningiomas Treated with IMPT or VMAT",
+        "summary": "Intensity-modulated proton therapy (IMPT) offers normal tissue sparing compared with volumetric-modulated arc therapy (VMAT) but may increase post-radiation imaging changes, potentially related to elevated linear energy transfer (LET). We evaluated whether IMPT is associated with increased incidence and onset of imaging changes in mening…",
+        "date": "2026-11-25",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00264-2/fulltext?rss=yes",
+        "score": 12.85
+      },
+      {
+        "id": "92450d2de8",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Out-of-Office Illusion",
+        "summary": "Journal of Clinical Oncology, Ahead of Print.",
+        "date": "2026-11-24",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01835?af=R",
+        "score": 13.27
+      },
+      {
+        "id": "032b43c6cd",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Difference in breathing volumes and surface motion between the upright and supine patient positions",
+        "summary": "Radiotherapy is recommended for over half of all cancer patients; however, global access remains unacceptably low. This disparity is particularly pronounced in low and middle-income countries, where up to 90% of cancer patients lack access to radiotherapy1, 2 Conventional radiotherapy is delivered with the patient in a supine position, u…",
+        "date": "2026-11-24",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00272-1/fulltext?rss=yes",
+        "score": 12.02
+      },
+      {
+        "id": "cc15cf357f",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Area Deprivation Index is Associated with Financial Toxicity in Cancer Patients Receiving Radiotherapy",
+        "summary": "Financial toxicity (FT) is recognized as an important patient-reported outcome for patients with cancer but is understudied in patients who receive radiotherapy (RT). We assessed the association between the Area Deprivation Index (ADI) and FT in radiotherapy patients.",
+        "date": "2026-11-24",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00274-5/fulltext?rss=yes",
+        "score": 12.02
+      },
+      {
+        "id": "baffb52ed8",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Primary Pulmonary Chondroma Mimicking Lung Cancer",
+        "summary": "A 73-year-old woman presented with an incidentally detected right upper-lobe pulmonary nodule that had been identified two months earlier. She was asymptomatic, and serum tumor markers were within normal limits. Chest computed tomography (CT) revealed a well-circumscribed, mildly lobulated subpleural nodule in the posterior segment of th…",
+        "date": "2026-11-23",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00359-0/fulltext?rss=yes",
+        "score": 12.2
+      },
+      {
+        "id": "50899e7f3c",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "A calcified pelvic mass",
+        "summary": "Calcified pelvic masses are frequently detected incidentally by radiologists during imaging examinations for other indications, particularly after trauma. The diagnoses include many benign and malignant conditions. We presented a typical image of an entirely calcified uterine leiomyoma in an elderly woman and analyzed the imaging charact…",
+        "date": "2026-11-23",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00360-7/fulltext?rss=yes",
+        "score": 12.2
+      },
+      {
+        "id": "dd0db6c47b",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Pain response, local control and vertebral compression fracture after stereotactic body radiotherapy for spinal metastases: a real-world cohort study",
+        "summary": "Annals of palliative medicine · 2026 Nov 19 · Nuntapon V, Dhanachai M, Panyaping T et al. · PMID: 43126491 · DOI: 10.21037/apm-2026-0080 · Journal Article",
+        "date": "2026-11-19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126491/",
+        "score": 18.6
+      },
+      {
+        "id": "f48ebf3ad4",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Feasibility of DLAS-Driven Reoptimization to Accelerate MR-guided Online Adaptive Radiotherapy for Abdominal Malignancies",
+        "summary": "MR-guided online adaptive radiation therapy (MRgOART) adjusts for daily anatomical changes. One challenge is prolonged treatment time due to organs-at-risk (OARs) contour editing. Recently, deep learning auto-segmentation (DLAS) models have demonstrated accuracy on MRI images, reducing contour editing demands. In this retrospective study…",
+        "date": "2026-11-19",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00357-7/fulltext?rss=yes",
+        "score": 9.83
+      },
+      {
+        "id": "e09744239d",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Comparison of Early-Stage Breast Cancer Patients with Three or More Positive Sentinel Lymph Nodes Treated with Regional Nodal Irradiation Alone or with Completion Axillary Lymph Node Dissection with or without Regional Nodal Irradiation: A Population Based St…",
+        "summary": "The optimal management of patients with early-stage breast cancer who have ≥3 positive sentinel lymph nodes (SLNs) is unknown. Our study aims to determine whether there is a difference in recurrence free survival (RFS) and breast cancer specific survival (BCSS) in this patient population who were treated with regional nodal irradiation (…",
+        "date": "2026-11-19",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00350-4/fulltext?rss=yes",
+        "score": 9.83
+      },
+      {
+        "id": "fbbf84882a",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Can immunotherapy reshape resectable hepatocellular carcinoma?",
+        "summary": "Hepatocellular carcinoma has long challenged perioperative drug development. Although resection and ablation can be curative, recurrence remains common, and systemic strategies capable of reducing this risk have been elusive.1–3 In that context, the phase Ib PRIME-HCC study by Antonio D’Alessio and colleagues4 is an important contributio…",
+        "date": "2026-11-18",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00391-8/fulltext?rss=yes",
+        "score": 9.72
+      },
+      {
+        "id": "b9cfb905e7",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Practical Radiation Oncology (PRO)",
+        "title": "Single- Versus Two-Fraction HDR Brachytherapy Boost for Prostate Cancer: Long-Term Oncologic and Toxicity Outcomes",
+        "summary": "High-dose-rate (HDR) brachytherapy boost with external beam radiotherapy (EBRT) is an established dose-escalation strategy for high-risk prostate cancer, but the optimal number of HDR fractions is unclear. We compared oncological outcomes and toxicity between single- and two-fraction HDR boost.",
+        "date": "2026-11-18",
+        "url": "https://www.practicalradonc.org/article/S1879-8500(26)00353-X/fulltext?rss=yes",
+        "score": 9.38
+      },
+      {
+        "id": "b5e946984a",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Patient-specific 3D range modulator enables rapid, motion-robust carbon-ion therapy",
+        "summary": "Replacing energy switching with passive beam shaping could pave the way for FLASH-compatible carbon-ion treatments",
+        "date": "2026-11-18",
+        "url": "https://physicsworld.com/a/patient-specific-3d-range-modulator-enables-rapid-motion-robust-carbon-ion-therapy/",
+        "score": 8.53
+      },
+      {
+        "id": "0de5deac69",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Meningioma mimicry by neurosarcoidosis: a case report",
+        "summary": "Neurosarcoidosis is a rare manifestation of sarcoidosis, occurring in approximately 5 to 15% of cases, and can closely mimic intracranial neoplasms on imaging. Its variable presentation and nonspecific radiographic features pose significant diagnostic challenges, particularly in the absence of known systemic disease.",
+        "date": "2026-11-16",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00260-5/fulltext?rss=yes",
+        "score": 7.95
+      },
+      {
+        "id": "b5f4055b42",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Cranial radiosurgery homogeneity versus heterogeneity across delivery platforms: does one size fit all?",
+        "summary": "Join the audience for a live webinar at 4 p.m. GMT/8 a.m. PST on 4 February 2027 Beyond dogma: what does the evidence say about SRS prescription isodose?",
+        "date": "2026-11-16",
+        "url": "https://physicsworld.com/a/cranial-radiosurgery-homogeneity-versus-heterogeneity-across-delivery-platforms-does-one-size-fit-all/",
+        "score": 7.79
+      },
+      {
+        "id": "6c5a0095c3",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "Advances in Radiation Oncology",
+        "title": "Single Radiosurgery Prescription Increases Efficiency Without Clinical Detriment in Patients with Multiple Brain Metastases of Varying Sizes: A Retrospective Review of Zero Margin, Frameless, Single-Isocenter, Multitarget Radiosurgery",
+        "summary": "Single-fraction stereotactic radiosurgery (SRS) is typically used for tumors <2 cm, whereas fractionated SRS (fSRS) is preferred for larger tumors to reduce the risk of radionecrosis. In patients with mixed tumor sizes, generating separate treatment plans increases planning complexity, treatment time, and physics quality assurance (QA) r…",
+        "date": "2026-11-15",
+        "url": "https://www.advancesradonc.org/article/S2452-1094(26)00268-X/fulltext?rss=yes",
+        "score": 7.62
+      },
+      {
+        "id": "63b722b12c",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Genomically matched targeted therapy for ovarian clear cell carcinoma",
+        "summary": "Ovarian clear cell cancer is a biologically distinct and clinically aggressive ovarian cancer subtype, representing approximately 20–25% of ovarian cancers in the Asia-Pacific region. Its genomic landscape is characterised by a predominantly homologous-recombination deficiency-negative phenotype, with recurrent alterations in ARID1A (40–…",
+        "date": "2026-11-11",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00404-3/fulltext?rss=yes",
+        "score": 7.34
+      },
+      {
+        "id": "235c3132fa",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "To Be Loved",
+        "summary": "Journal of Clinical Oncology, Ahead of Print.",
+        "date": "2026-11-10",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00493?af=R",
+        "score": 6.92
+      },
+      {
+        "id": "0f76c330a2",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Neutrophils are known by their neighbors in breast cancer",
+        "summary": "In this issue of Cancer Cell, Xu et al. combine large-scale computational pathology, spatial omics, and functional experiments to examine neutrophil organization in triple-negative breast tumors. They identify two neutrophil niches with different clinical associations: tumor-proximal neutrophils are linked to favorable prognosis, whereas…",
+        "date": "2026-11-09",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00475-7?rss=yes",
+        "score": 6.62
+      },
+      {
+        "id": "a848cd6b04",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Decoding neutrophil spatial heterogeneity and clinical implications in breast cancer",
+        "summary": "Xu et al. investigate neutrophil spatial heterogeneity by integrating AI-powered computational pathology and single-cell spatial omics in comprehensive breast cancer cohorts. They identify clinically relevant neutrophil spatial patterns and provide mechanistic insights into the underlying biology. Combining neutrophil spatial patterns wi…",
+        "date": "2026-11-09",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00471-X?rss=yes",
+        "score": 6.62
+      },
+      {
+        "id": "92670bfed9",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "A stroma-sensing TGF-β blockade reprograms CAF-myeloid niches to induce durable tumor immunity",
+        "summary": "Kang et al. show that anchoring a soluble TGF-β trap (FEBP-sTβRII) to FN-EDB-rich matrix overcomes fibrotic immune exclusion. This localized blockade drives IFN-γ-dependent CAF-myeloid reprogramming, enhances T cell infiltration, and establishes durable, cross-protective antitumor immunity.",
+        "date": "2026-11-09",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00473-3?rss=yes",
+        "score": 6.62
+      },
+      {
+        "id": "1d889d1d78",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Mastering the role of radiotherapy in pancreatic ductal adenocarcinoma: who and why?",
+        "summary": "For the past decade, radiotherapy in pancreatic ductal adenocarcinoma (PDAC) has been evaluated in randomised trials1–5 with mixed results. Over that same period, radiotherapy delivery techniques have improved substantially.6 Radiotherapy today is materially better than it was 10 years ago. It is more accurate and normal organ dose const…",
+        "date": "2026-11-07",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00582-6/fulltext?rss=yes",
+        "score": 6.44
+      },
+      {
+        "id": "feeac00f87",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Co-targeting angiogenesis and immune checkpoints in breast cancer",
+        "summary": "The advent of immune checkpoint inhibitors has revolutionised the treatment options for patients with metastatic triple-negative breast cancer whose median overall survival remains less than 2 years.1 The addition of pembrolizumab, an anti-PD-1 monoclonal antibody, to first-line chemotherapy has shown clinically meaningful activity and i…",
+        "date": "2026-11-06",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00526-7/fulltext?rss=yes",
+        "score": 6.25
+      },
+      {
+        "id": "12ed770052",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] A council of the willing for cancer in the Commonwealth",
+        "summary": "What can be achieved when we gather the council of the willing to address a problem of great magnitude?",
+        "date": "2026-11-05",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00600-5/fulltext?rss=yes",
+        "score": 6.07
+      },
+      {
+        "id": "80986bec3e",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] From Commonwealth ambition to African action on cancer",
+        "summary": "We commend Rifat Atun and colleagues for this essential and authoritative 2026 Lancet Oncology Commission on cancer in the Commonwealth,1 which reframes cancer control across the Commonwealth as a health, development, economic, and equity imperative. For African member states, the ambition of this Commission is particularly welcome. Yet…",
+        "date": "2026-11-04",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00470-5/fulltext?rss=yes",
+        "score": 5.99
+      },
+      {
+        "id": "ae563f16ae",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Turning shared inheritance into shared action",
+        "summary": "Sir Shridath “Sonny” Ramphal, Commonwealth Secretary-General 1975–90, made the observation that the Commonwealth cannot negotiate for the world, but it can help the world to negotiate.1 Cancer now tests that notion.",
+        "date": "2026-11-04",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00538-3/fulltext?rss=yes",
+        "score": 5.99
+      },
+      {
+        "id": "ec8af3b701",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] The Commonwealth's cancer moment",
+        "summary": "The Commonwealth of Nations emerged in 1949 from the remnants of a colonial empire. What initially served as a mechanism for managing the transition away from imperial rule, evolved, through the Singapore and Harare Declarations and eventually the Commonwealth Charter, into a voluntary association of 56 sovereign states, bound not by pow…",
+        "date": "2026-11-04",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00531-0/fulltext?rss=yes",
+        "score": 5.99
+      },
+      {
+        "id": "efeebc8e24",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Small island developing states and the Commonwealth",
+        "summary": "The Commonwealth's 56 nations include nearly half classified as small island developing states (SIDS).1 These nations are typically geographically isolated, with small populations, fragile economies, small economies of scale, and disproportionate exposure to climate change effects.",
+        "date": "2026-11-04",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00468-7/fulltext?rss=yes",
+        "score": 5.99
+      },
+      {
+        "id": "20d81c5276",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Armamentarium of scientific tools enough to win cancer fight in the Commonwealth",
+        "summary": "Cancer is a global health crisis that spares no country. Alarmingly, it is also a crisis of inequity. How grave the crisis is depends largely on geographical location and economic status, with those who are disadvantaged everywhere left behind. But it does not have to be this way.",
+        "date": "2026-11-04",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00455-9/fulltext?rss=yes",
+        "score": 5.99
+      },
+      {
+        "id": "04258e2933",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Comment] Addressing gaps in cancer care in the Caribbean",
+        "summary": "Cancer is becoming an increasing problem in the Caribbean region, as the incidence continues to rise (191·9 per 100 000 people in the Caribbean, according to the International Agency for Research on Cancer) and mortality rates are surpassed only by cardiovascular diseases.1 Efforts to disrupt this escalating trend face structural barrier…",
+        "date": "2026-11-04",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00523-1/fulltext?rss=yes",
+        "score": 5.99
+      },
+      {
+        "id": "efb52c8149",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Electronic implant shows promise for drug-free diabetes control",
+        "summary": "An electrocatalyst that removes excess glucose from the bloodstream could offer a new way to manage type 2 diabetes and obesity",
+        "date": "2026-11-04",
+        "url": "https://physicsworld.com/a/electronic-implant-shows-promise-for-drug-free-diabetes-control/",
+        "score": 5.11
+      },
+      {
+        "id": "cb608b5dc7",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Reversing Alzheimer’s disease: nanoparticle platform converts brain cells into new neurons",
+        "summary": "Reprogramming existing brain support cells into neurons offers a novel way to combat brain degeneration in mice with Alzheimer’s disease",
+        "date": "2026-11-03",
+        "url": "https://physicsworld.com/a/reversing-alzheimers-disease-nanoparticle-platform-converts-brain-cells-into-new-neurons/",
+        "score": 4.97
+      },
+      {
+        "id": "07bc095007",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "KRASG12D-targeted therapy sensitivity depends on interferon signaling activation in pancreatic cancer",
+        "summary": "Zhang et al. show that intrinsic resistance to KRASG12D-targeted therapy in pancreatic cancer is driven by suppressed interferon signaling associated with sustained MYC activity. Activation of interferon pathways, particularly via IFN-β, resensitizes resistant tumors and synergizes with KRAS inhibitors, revealing interferon signaling as…",
+        "date": "2026-10-29",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00467-8?rss=yes",
+        "score": 4.87
+      },
+      {
+        "id": "6d88cca2ba",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Intrinsic resistance to KRAS inhibition: Interfering with interferon",
+        "summary": "In this issue of Cancer Cell, Zhang et al. perform multi-omics profiling on a large collection of patient-derived pancreatic ductal adenocarcinoma organoids to elucidate the mechanisms underlying intrinsic resistance to KRAS inhibition. This work identifies suppression of innate immune signaling through sustained MYC activity as the prin…",
+        "date": "2026-10-29",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00436-8?rss=yes",
+        "score": 4.87
+      },
+      {
+        "id": "795e5b14bf",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "A sex-specific platelet switch controls anti-tumor immunity in glioblastoma",
+        "summary": "Sloan et al. show that platelets suppress anti-tumor immunity through PAR4 signaling in glioblastoma. Blocking PAR4 selectively benefits females by enhancing estrogen receptor β-dependent CD8+ T cell responses, uncovering a mechanism that links thrombosis, sex differences, and immunotherapy and suggesting new opportunities for precision…",
+        "date": "2026-10-29",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00470-8?rss=yes",
+        "score": 4.87
+      },
+      {
+        "id": "6386dd18fd",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "KEYNOTE-867: A Phase III, Randomized, Double-Blind Study of Stereotactic Body Radiotherapy With Pembrolizumab for Unresected Stage I or II Non–Small Cell Lung Cancer",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3321-3330, December 2026.",
+        "date": "2026-10-28",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00404?af=R",
+        "score": 4.79
+      },
+      {
+        "id": "8b800333ec",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Immunotherapy With Stereotactic Body Radiation Therapy in Early-Stage Non‑Small Cell Lung Cancer: Matching Risk, Biology, and Timing",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3293-3295, December 2026.",
+        "date": "2026-10-28",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01966?af=R",
+        "score": 4.79
+      },
+      {
+        "id": "4ae21c155c",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Art as a Shared Space: Tracing the Unseen Through a Body Map",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3378-3379, December 2026.",
+        "date": "2026-10-27",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01143?af=R",
+        "score": 4.68
+      },
+      {
+        "id": "e10fe18480",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Advancing Cascade Genetic Testing for BRCA1/2 Pathogenic Variants Beyond the Academic Research Setting",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3289-3292, December 2026.",
+        "date": "2026-10-27",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-02163?af=R",
+        "score": 4.68
+      },
+      {
+        "id": "89fb2eccb6",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Antibiotics and outcomes of cancer immunotherapy: An updated meta-analysis and clinical applications",
+        "summary": "Antibiotic-induced dysbiosis is increasingly recognized as a driver of resistance to immune checkpoint inhibitors, yet its clinical impact across cancer immunotherapy has lacked a comprehensive, up-to-date assessment. Porcari et al. report an updated meta-analysis of 116 cohorts and nearly 98,000 ICI-treated patients, showing that antibi…",
+        "date": "2026-10-27",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00431-9?rss=yes",
+        "score": 4.65
+      },
+      {
+        "id": "04da728df0",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Finding MES: A hidden cell state in neuroblastoma",
+        "summary": "In this issue of Cancer Cell, Patel et al. integrate bulk and single-cell/single-nucleus RNA sequencing with spatial transcriptomics and spatial proteomics across neuroblastoma patient-derived xenografts and annotated tumors to reveal adrenergic and mesenchymal signatures, identify distinct tumor cell populations in vivo, and demonstrate…",
+        "date": "2026-10-26",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00434-4?rss=yes",
+        "score": 4.54
+      },
+      {
+        "id": "711ab18dde",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Phase II Study of Neoadjuvant Cemiplimab for Stage II to IV Cutaneous Squamous Cell Carcinoma: Final Analysis",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3305-3310, December 2026.",
+        "date": "2026-10-24",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-02166?af=R",
+        "score": 4.37
+      },
+      {
+        "id": "a40df688da",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Erratum: Treatment of Stage IV Favorable Histology Wilms Tumor With Lung Metastases: A Report From the Children's Oncology Group AREN0533 Study",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3385-3385, December 2026.",
+        "date": "2026-10-22",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-02522?af=R",
+        "score": 4.19
+      },
+      {
+        "id": "f11a654957",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Erratum: Modernizing Drug Development for Exceptional Therapies in High-Unmet Need Diseases: A Call for Pragmatism and Patient Centricity",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3385-3385, December 2026.",
+        "date": "2026-10-22",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-02591?af=R",
+        "score": 4.19
+      },
+      {
+        "id": "e30f2ce1b5",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "The neoantigen quality model: Is closer to self more non-self?",
+        "summary": "T cells recognize antigens from pathogens and transformed cells. Yet what antigen is “ideal”? We propose a theoretical framework in which recognition is governed by T cell selection maximized near, not far from, self. Genomic errors generate antigens closer to self that paradoxically overlap with pathogen antigens and are immunogenic and…",
+        "date": "2026-10-22",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00432-0?rss=yes",
+        "score": 4.17
+      },
+      {
+        "id": "51a21130ba",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Multiomic characterization of microsatellite-stable colorectal cancer reveals distinct biology and targetable vulnerabilities",
+        "summary": "Sadanandam et al. integrate multiomic, single-cell, and clinical data from ∼2,000 CRC tumors (∼4,500 multiomic profiles including 195,246 cells/nuclei) to define microsatellite stable (MSS) CRC complexity. Analyses identify replication stress, right-sidedness, glutaminolysis, and MYC-E2F-associated epigenetic programs as key features and…",
+        "date": "2026-10-22",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00433-2?rss=yes",
+        "score": 4.17
+      },
+      {
+        "id": "ecf3f865ba",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "Lung neuroendocrine cancer induces immunosuppressive macrophages via serotonin to drive resistance to the T cell engager tarlatamab",
+        "summary": "Nomura et al. identify a neuroimmune mechanism of resistance to DLL3 × CD3-directed T cell engager and ICB therapy in SCLCs and LCNECs. They show that tumor-derived serotonin programs immunosuppressive macrophages through HTR7 signaling, dampening antitumor T cell responses and limiting immunotherapy efficacy, while revealing a therapeut…",
+        "date": "2026-10-22",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00435-6?rss=yes",
+        "score": 4.17
+      },
+      {
+        "id": "c72f2b5655",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Cancer Cell",
+        "title": "How far are we from multi-omics states to therapeutic targets in microsatellite-stable colorectal cancer?",
+        "summary": "In this issue of Cancer Cell, Sadanandam et al. integrate multi-omics profiling of microsatellite-stable colorectal cancer with patient-derived models, identifying focal adhesion kinase and phosphoinositide-dependent kinase 1 as promising therapeutic targets. The study advances multi-omics discoveries toward functional precision oncology…",
+        "date": "2026-10-22",
+        "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00398-3?rss=yes",
+        "score": 4.17
+      },
+      {
+        "id": "87362aa747",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "QART or SMART? Expanding quality assurance into the safe Management, assurance and reporting of radiotherapy techniques",
+        "summary": "On the final day of the European Society for Radiotherapy and Oncology (ESTRO) 2026 Congress in Stockholm, a debate explored the relative roles of clinical trials and technological innovation in transforming radiation oncology. Entitled Beyond the gadget, the session highlighted the increasing complexity of radiotherapy at a time when te…",
+        "date": "2026-10-21",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)00691-2/fulltext?rss=yes",
+        "score": 4.39
+      },
+      {
+        "id": "cdefe3435d",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "How to plan and deliver lung cancer reirradiation: A consensus approach from the ESTRO reirradiation and lung focus groups and ReCOG",
+        "summary": "The growing number of long-term lung-cancer survivors is a testament to advances in local and systemic therapy, yet many patients treated with curative (chemo-)radiotherapy experience locoregional recurrence, oligometastatic disease, or new lung cancers. This creates a pressing need for effective local treatment options in these settings…",
+        "date": "2026-10-21",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)00677-8/fulltext?rss=yes",
+        "score": 4.39
+      },
+      {
+        "id": "31ac45645b",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "First-In-Human Study of 211At-CD45 Radioimmunotherapy With Nonmyeloablative Conditioning Hematopoietic Cell Transplantation for Adults With Hematologic Malignancies",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3340-3351, December 2026.",
+        "date": "2026-10-15",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00877?af=R",
+        "score": 3.66
+      },
+      {
+        "id": "f9b261dc76",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Expert Histopathologic Evaluation and Molecular Analyses for Ambiguous Cutaneous Melanocytic Tumors",
+        "summary": "Journal of Clinical Oncology, Ahead of Print.",
+        "date": "2026-10-15",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00432?af=R",
+        "score": 3.66
+      },
+      {
+        "id": "61b4eb6e85",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Selective lipid metabolic remodelling in radiosensitive normal tissues after FLASH radiotherapy",
+        "summary": "Radiotherapy is a central component of the management of head and neck cancers (HNC), but its efficacy is constrained by dose-dependent toxicity to surrounding normal tissues [1]. Irradiation of the oral cavity, salivary gland, and tongue frequently induces severe acute and chronic side effects, including oral mucositis, hypogeusia, xero…",
+        "date": "2026-10-14",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)00665-1/fulltext?rss=yes",
+        "score": 3.84
+      },
+      {
+        "id": "e4aefdf47c",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Multi-center comparison of relative stopping power estimation of an ex vivo phantom using clinical X-ray CT scanners and a proton CT prototype",
+        "summary": "Accurate estimation of relative stopping power (RSP) is essential for proton therapy (PT) treatment planning. Emerging X-ray computed tomography (xCT) technologies are enabling more advanced RSP calibration strategies, but may also introduce greater variability across centers. This study aimed to assess inter-center variability in xCT ca…",
+        "date": "2026-10-14",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)00627-4/fulltext?rss=yes",
+        "score": 3.84
+      },
+      {
+        "id": "12d5d3b634",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "Journal of Clinical Oncology (JCO)",
+        "title": "Selpercatinib in Pediatric and Adolescent Patients With RET-Altered Solid Tumors: Safety and Efficacy Results From the Phase I/II LIBRETTO-121 Study",
+        "summary": "Journal of Clinical Oncology, Volume 44, Issue 34 , Page 3352-3361, December 2026.",
+        "date": "2026-10-14",
+        "url": "https://ascopubs.org/doi/abs/10.1200/JCO-25-03013?af=R",
+        "score": 3.6
+      },
+      {
+        "id": "38222b30b8",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
+        "title": "Initial complete local therapy without systemic therapy versus systemic-therapy-based management in selected patients with oligometastatic renal cell carcinoma: a matched comparative study",
+        "summary": "Renal cell carcinoma (RCC) accounts for approximately 2–3 % of malignancies and represents the most common type of kidney cancer [1]. Approximately 17 % of patients present with metastatic disease at initial diagnosis, and an additional 20–40 % of those treated for localized disease will develop distant recurrence following nephrectomy […",
+        "date": "2026-10-13",
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)00667-5/fulltext?rss=yes",
+        "score": 3.78
+      },
+      {
+        "id": "b0ed89a621",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Optogenetic therapy shows promise for vision restoration",
+        "summary": "Researchers report encouraging findings from the first clinical cohort of blind people treated with optogenetic therapy",
+        "date": "2026-10-08",
+        "url": "https://physicsworld.com/a/optogenetic-therapy-shows-promise-for-vision-restoration/",
+        "score": 2.9
+      },
+      {
+        "id": "e801ea1b07",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Radiotherapy trials shape future treatments of brain metastases",
+        "summary": "Studies presented at the ASTRO 2026 meeting provide new evidence that could help inform radiation treatments of patients with brain metastases",
+        "date": "2026-09-30",
+        "url": "https://physicsworld.com/a/radiotherapy-trials-shape-future-treatments-of-brain-metastases/",
+        "score": 2.57
+      },
+      {
+        "id": "be78587c91",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Siemens Healthineers unveils ultrafast Accela radiotherapy system",
+        "summary": "Launched at ASTRO 2026, the high-speed Accela platform can deliver stereotactic treatments in a single breath-hold",
+        "date": "2026-09-29",
+        "url": "https://physicsworld.com/a/siemens-healthineers-unveils-ultrafast-accela-radiotherapy-system/",
+        "score": 2.53
+      },
+      {
+        "id": "f7f0c061c1",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Pathways to commercial and academic success in medical physics",
+        "summary": "Nick Zacharopoulos, CEO of Aktina Medical, is our podcast guest",
+        "date": "2026-09-24",
+        "url": "https://physicsworld.com/a/pathways-to-commercial-and-academic-success-in-medical-physics/",
+        "score": 2.37
+      },
+      {
+        "id": "f6250a6895",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Miniature microprobe enables internal imaging of smaller blood vessels than ever before",
+        "summary": "A microprobe can navigate and image smaller arteries than previously possible, helping diagnose and plan treatments for vascular diseases",
+        "date": "2026-09-23",
+        "url": "https://physicsworld.com/a/miniature-microprobe-enables-internal-imaging-of-smaller-blood-vessels-than-ever-before/",
+        "score": 2.33
+      },
+      {
+        "id": "a7a7afdb58",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Tiny biodegradable stars enhance drug delivery to the skin",
+        "summary": "Microneedle-coated polymer particles rubbed onto the skin increase the delivery of medication by up to 37-fold",
+        "date": "2026-09-18",
+        "url": "https://physicsworld.com/a/tiny-biodegradable-stars-enhance-drug-delivery-to-the-skin/",
+        "score": 2.19
+      },
+      {
+        "id": "b9cabbe4d2",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "Physics World · Medical Physics",
+        "title": "Establishing a research career in advanced X-ray imaging: insights from Xiaochuan Pan and PMB award winner Ronan Smith",
+        "summary": "Available to watch now, sponsored by the IOP Publishing journal, Physics in Medicine and Biology . An expert-led discussion examining the future of advanced X-ray imaging.",
+        "date": "2026-09-16",
+        "url": "https://physicsworld.com/a/establishing-a-research-career-in-advanced-x-ray-imaging-insights-from-xiaochuan-pan-and-pmb-award-winner-ronan-smith/",
+        "score": 2.14
+      },
+      {
+        "id": "8ca64a75fb",
+        "subtopic": "top_oncology",
+        "subtopic_label": "顶刊肿瘤",
+        "journal": "The Lancet Oncology",
+        "title": "[Editorial] Amplifying the patient voice in cancer health systems",
+        "summary": "In recent years, the importance of re-establishing the patient's voice and their lived experience in all aspects of health care—from drug development and research through to treatment guidelines, the design of clinical pathways, and how our health systems are built and managed—has gained considerable momentum. On Nov 5, 2026, the UK's Me…",
+        "date": "",
+        "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00631-5/fulltext?rss=yes",
+        "score": 39.2
+      }
+    ]
+  },
   "specials": [
     {
       "id": "rep_ai_frontier_20261207_120556_98e2f2a2",
@@ -2005,6 +4006,93 @@
     }
   ],
   "workshop": [
+    {
+      "id": "w20261208_95b44b69",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T10:08:00+08:00",
+      "category": "AI与科技",
+      "title": "新款OLED苹果本频闪跌62倍，用户看屏头晕，官方已调查",
+      "lead": "换上全新双层串联OLED（PROLED XDR）屏的新款MacBook Pro，本来是今年数码圈最受期待的显示升级，结果大批用户到手没几天就反馈看屏幕眼疲劳、头晕甚至偏头痛。实验室实测揪出了关键数字：它的PWM调光频率从上代Mini-LED的14880Hz直降到240Hz，暴跌62倍，苹果官方已经悄悄启动调查。",
+      "cover": "./assets/media/w20261208_95b44b69/cover.webp",
+      "image_count": 4,
+      "read_minutes": 4,
+      "word_count": 2003,
+      "pinned": false,
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "花一两万买一台主打顶级屏幕的笔记本，结果盯着写半小时文档就开始眼酸、发胀、隐隐头疼，这事最近在海外果粉社区直接炸开了锅。",
+            "主角是苹果最新推出、搭载全新双层串联OLED（PROLED XDR）显示屏的新款MacBook Pro。新机上市没多久，MacRumors论坛、Reddit以及X平台上就集中冒出大量吐槽帖，不少老Mac用户表示，自己过去用Mini-LED版MacBook Pro连干十个小时毫无压力，换了这块新OLED屏之后，尤其在深色模式下看黑底白字，很快就会出现眼睛干涩、眩晕甚至恶心感。",
+            "在MacRumors社区发起的用户投票里，有近三分之一的受访者反馈对这块新屏存在不同程度的眼部不适。争议迅速发酵后，苹果官方已经正式下场调查。"
+          ],
+          "callout": "",
+          "images": [
+            {
+              "src": "./assets/media/w20261208_95b44b69/img_01.webp",
+              "caption": "▲ 新款双层OLED版MacBook Pro官方产品图（图源苹果官网）",
+              "alt": "苹果新款MacBook Pro官方产品图"
+            }
+          ]
+        },
+        {
+          "heading": "实测揪出病根：从14880Hz跌到240Hz，还叠了56%深度闪",
+          "paragraphs": [
+            "为什么画质更通透、对比度更高的双层OLED屏幕，反倒让一部分人的眼睛先扛不住了？权威评测机构Notebookcheck对14英寸PROLED XDR版MacBook Pro的屏幕实验室测试，把底牌摊得明明白白。",
+            "问题出在亮度调节方式——PWM脉冲宽度调制。简单说，屏幕并不是一直把灯光调暗，而是靠极快地“一亮一灭”来让大脑觉得画面变暗。Notebookcheck实测发现，只要把新款MacBook Pro的屏幕亮度从100%往下调，哪怕只降到99%，这块屏就会全面启用240Hz的低频PWM调光，而且每次明暗切换的调制深度高达约56%。",
+            "光看240Hz可能没概念，拿上一代产品一对比就触目惊心了。同样是Notebookcheck的实测数据，前代采用Mini-LED背光的MacBook Pro（以M4 Pro机型为例），其PWM调光频率高达14880Hz，是新款的整整62倍。按IEEE 1789国际频闪参考标准，超过1250Hz才进入低风险区间，超过3000Hz才基本无显著影响；240Hz加上56%的大幅度明暗落差，正好落在了人眼视觉神经最容易产生隐性疲劳的敏感区。哪怕肉眼根本看不出屏幕在闪，视神经和眼周睫状肌也在高频对抗这种脉冲波动，时间一长就会引发眼胀、视物模糊和头疼。"
+          ],
+          "callout": "",
+          "images": [
+            {
+              "src": "./assets/media/w20261208_95b44b69/img_02.webp",
+              "caption": "▲ 新款OLED与上代Mini-LED屏频闪频率及波形对比（据Notebookcheck）",
+              "alt": "新款OLED与上代Mini-LED版MacBook Pro PWM调光频率与20毫秒波形对比图"
+            }
+          ]
+        },
+        {
+          "heading": "苹果退货单暗藏细节，软件补丁到底能不能救回来",
+          "paragraphs": [
+            "面对越来越集中的退货潮，苹果这一次并没有装作看不见。据AppleInsider和MacRumors多方证实，苹果支持团队的高级技术顾问已经开始主动致电在论坛和官方渠道发声的用户，逐项记录他们在什么亮度、什么光线环境下出现症状。",
+            "更有意思的细节出现在Apple Store线下退货环节。多位前去退机的用户发现，自己的退货单被系统专门打上了“早期现场故障分析（Early Field Failure Analysis，简称EFFA）”标记，不仅需要门店经理级审批，还会引导用户填写额外的视觉不适详情问卷，退回的机器将直接送往工程团队做底层复查。这说明在苹果内部，这批投诉已经被当成了需要工程级追踪的重点样本。",
+            "不过，硬件圈对苹果能不能靠一次系统更新彻底修好这件事，看法分歧很大。部分iOS设备上已经上线了“显示脉冲平滑”之类的软件减闪开关，但macOS目前压根没有对应选项。更棘手的是，OLED面板之所以普遍爱用低频PWM，是因为在低亮度下靠降低电流直接调光很容易偏色、发绿或灰阶断层，苹果为了保住PROLED XDR引以为傲的色准表现，把240Hz驱动方案写得很死。如果硬件驱动IC本身不支持超高频PWM或类DC调光，单靠软件微调能缓解多少，现在还是个未知数。"
+          ],
+          "callout": "",
+          "images": [
+            {
+              "src": "./assets/media/w20261208_95b44b69/img_03.webp",
+              "caption": "▲ 新款OLED MacBook Pro频闪争议、苹果EFFA调查与买前自测指南",
+              "alt": "新款OLED MacBook Pro频闪诱因、苹果EFFA调查进展与选机自测三步指南图"
+            }
+          ]
+        },
+        {
+          "heading": "近期打算换机的人，下单前先做这三步自测",
+          "paragraphs": [
+            "频闪敏感度极其因人而异，大约三分之二的人对着240Hz屏幕全天办公依然毫无感觉，但一旦自己属于那敏感的三分之一，再顶级的黑场和HDR亮度都救不回看屏头晕的折磨。",
+            "近期正准备入手新款MacBook Pro的朋友，建议直接把功课做在下单前。第一，尽量先去线下门店把样机亮度调到50%左右，切进深色模式对着纯文字网页连续阅读15分钟，亲自感受眼眶有没有发紧发干；第二，线上盲买一定盯紧官方无理由退货窗口，到手头几天别光看电影，用它连续处理文档和代码测试真实耐受度；第三，如果平时用低频OLED手机就容易眼累，现阶段不妨先等苹果工程调查结果和macOS后续更新，或者直接考虑Mini-LED款以及外接高频护眼显示器过渡。",
+            "屏幕升级从来不只是比谁更亮、黑得更纯粹，能让重度办公人群踏实盯上一整天不难受，才是高端生产力笔记本绕不过去的底线。"
+          ],
+          "callout": "",
+          "images": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Notebookcheck：14英寸PROLED XDR MacBook Pro 240Hz PWM频闪与上代Mini-LED实测对比",
+          "url": "https://www.notebookcheck.net/"
+        },
+        {
+          "label": "MacRumors：OLED MacBook Pro用户眼疲劳头痛反馈与社区投票追踪",
+          "url": "https://www.macrumors.com/"
+        },
+        {
+          "label": "AppleInsider：苹果客服回访与门店EFFA早期现场故障分析退货调查报道",
+          "url": "https://appleinsider.com/"
+        }
+      ]
+    },
     {
       "id": "w20261208_faea3cd3",
       "date": "2026-12-08",

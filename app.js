@@ -11,6 +11,10 @@
     archiveRegion: '全部',
     archiveTier: 'all', // all | major | tracking | ai
     archiveQuery: '',
+    bioTag: '全部',
+    bioSubtopic: 'all',
+    bioJournal: '全部',
+    bioQuery: '',
     workshopCat: '全部',
     specialTag: '全部',
     searchScope: 'all',
@@ -206,7 +210,7 @@
     // 向后兼容旧路由 #radar/<slug>，统一归入全球大事件主刊
     const view = first === 'radar'
       ? 'home'
-      : ['home', 'archive', 'special', 'workshop'].includes(first)
+      : ['home', 'archive', 'bio', 'special', 'workshop'].includes(first)
         ? first
         : 'home';
     const id = decodeURIComponent(parts.slice(1).join('/') || '');
@@ -226,10 +230,12 @@
     $('#navCountRadar').textContent = `${d.counts?.radar_editions || 0}期`;
     const evEl = $('#navCountEvents');
     if (evEl) evEl.textContent = String(d.counts?.radar_events || 0);
+    const bioEl = $('#navCountBio');
+    if (bioEl) bioEl.textContent = String(d.counts?.bio_papers || 0);
     $('#navCountSpecial').textContent = String(d.counts?.specials || 0);
     $('#navCountWorkshop').textContent = String(d.counts?.workshop || 0);
     $('#headerMeta').textContent = `最新期 ${d.latest_date || '—'} · 更新于 ${d.built_display || ''}`;
-    $('#footerMeta').textContent = `更新于 ${d.built_display || '—'} · 全球早报 ${d.counts?.radar_editions || 0} 期（${d.counts?.radar_events || 0} 条核验事件）· 专题 ${d.counts?.specials || 0} 篇 · 副刊 ${d.counts?.workshop || 0} 篇`;
+    $('#footerMeta').textContent = `更新于 ${d.built_display || '—'} · 全球早报 ${d.counts?.radar_editions || 0} 期（${d.counts?.radar_events || 0} 条）· 生物期刊 ${d.counts?.bio_papers || 0} 篇 · 专题 ${d.counts?.specials || 0} 篇 · 副刊 ${d.counts?.workshop || 0} 篇`;
 
     $$('.channel-tab').forEach(tab => {
       tab.classList.toggle('active', tab.dataset.tab === state.route.view);
@@ -417,10 +423,11 @@
     const supplementHtml = (latestSp || recentWorkshops.length) ? `
       <section class="supplement-section">
         <div class="supplement-header">
-          <h2>延伸阅读 · 前沿专题与热点副刊</h2>
-          <div style="display:flex;gap:12px;font-size:13px;">
-            <a href="#archive">按地区检索全部 ${state.data.counts?.radar_events || 0} 条全球事件 →</a>
-            <a href="#workshop">进入热点副刊 (${(state.data.workshop || []).length}) →</a>
+          <h2>延伸阅读 · 生物医学、前沿专题与热点副刊</h2>
+          <div style="display:flex;gap:12px;font-size:13px;flex-wrap:wrap;">
+            <a href="#bio">🧬 生物医学期刊 (${state.data.counts?.bio_papers || 0}篇) →</a>
+            <a href="#archive">🗺️ 地区全库 (${state.data.counts?.radar_events || 0}) →</a>
+            <a href="#workshop">热点副刊 (${(state.data.workshop || []).length}) →</a>
           </div>
         </div>
         <div class="supplement-grid">
@@ -600,6 +607,169 @@
           `).join('')}
         </div>
       ` : '<div class="empty-hint">当前筛选条件下暂无匹配事件，试试切换地区或清空关键词吧</div>'}
+    `;
+  }
+
+  /* ==================== 视图 2.5：生物医学期刊（癌症与放疗） ==================== */
+  function renderBio(targetReportId) {
+    const bio = state.data.bio_oncology;
+    document.title = `生物医学期刊 · 癌症与放疗 · ${state.data.site?.title || '极轨速览'}`;
+    if (!bio) return '<div class="empty-hint">暂无生物医学期刊数据</div>';
+
+    const reports = bio.reports || [];
+    const rep = reports.find(r => r.id === targetReportId) || reports[0] || null;
+    const papers = bio.papers || [];
+    const journals = bio.journals || [];
+    const subtopics = bio.subtopics || [];
+
+    // 中文精译速报过滤
+    let reportHtml = '';
+    if (rep) {
+      const allTags = ['全部', ...(rep.tags || [])];
+      if (!allTags.includes(state.bioTag)) state.bioTag = '全部';
+      const filteredHighlights = state.bioTag === '全部'
+        ? (rep.highlights || [])
+        : (rep.highlights || []).filter(h => h.tag === state.bioTag);
+      const bmKey = `bio:${rep.id}`;
+      const bookmarked = isBookmarked(bmKey);
+
+      reportHtml = `
+        <section class="special-summary-box" style="border-top:4px solid var(--crimson);">
+          <div class="hero-kicker">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <span class="badge badge-crimson">🧬 中文顶刊精选精译</span>
+              <span class="badge badge-neutral">${escapeHtml(rep.date)}</span>
+              ${reports.length > 1 ? `<span class="badge badge-neutral">共 ${reports.length} 期速报</span>` : ''}
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm ${bookmarked ? 'btn-bookmarked' : ''}" data-bookmark-bio="${escapeHtml(rep.id)}">
+                ${bookmarked ? '★ 已收藏本期' : '☆ 收藏本期'}
+              </button>
+              <button type="button" class="btn btn-sm" data-copy-link="bio/${escapeHtml(rep.id)}" data-copy-label="${escapeHtml(rep.title)}">
+                🔗 复制链接
+              </button>
+            </div>
+          </div>
+          <h1>${escapeHtml(rep.title)}</h1>
+          ${rep.focus_summary ? `<p style="margin:0;color:var(--text-secondary);font-size:14.5px;">${escapeHtml(rep.focus_summary)}</p>` : ''}
+          ${rep.executive_summary ? `<div class="special-exec" style="border-left-color:var(--crimson);"><strong>本期总览：</strong>${escapeHtml(rep.executive_summary)}</div>` : ''}
+        </section>
+
+        <div class="filter-bar">
+          <div class="filter-chips">
+            ${allTags.map(tag => `
+              <button type="button" class="chip ${state.bioTag === tag ? 'active' : ''}" data-bio-tag="${escapeHtml(tag)}">
+                ${escapeHtml(tag)}
+              </button>
+            `).join('')}
+          </div>
+          <span style="font-size:13px;color:var(--text-muted);">本期精选 ${filteredHighlights.length} 篇中文精译</span>
+        </div>
+
+        <div class="event-list">
+          ${filteredHighlights.map(h => `
+            <article class="event-card">
+              <div class="event-badges">
+                <span class="badge badge-crimson">${escapeHtml(h.tag)}</span>
+                ${h.entity ? `<span class="badge badge-accent">${escapeHtml(h.entity)}</span>` : ''}
+                ${h.stage ? `<span class="badge ${String(h.stage).includes('预印本') ? 'badge-amber' : 'badge-emerald'}">${escapeHtml(h.stage)}</span>` : ''}
+                ${h.published_date ? `<span class="badge badge-neutral">${escapeHtml(h.published_date)}</span>` : ''}
+                ${h.reading_depth ? `<span class="badge badge-neutral">${escapeHtml(h.reading_depth)}</span>` : ''}
+              </div>
+              <h3 class="event-card-title">${escapeHtml(h.title)}</h3>
+              <p class="event-text" style="margin-top:12px;">${renderInlineMd(h.summary)}</p>
+              ${h.significance ? `<div class="event-judgement" style="border-left-color:var(--crimson);"><strong>科研与临床意义：</strong>${renderInlineMd(h.significance)}</div>` : ''}
+              ${renderSourcesRow(h.sources)}
+            </article>
+          `).join('')}
+        </div>
+
+        ${(rep.watchlist || []).length ? `
+          <section class="watchlist-box">
+            <h3>🔬 后续持续关注方向</h3>
+            <ul>
+              ${rep.watchlist.map(w => `<li>${renderInlineMd(w)}</li>`).join('')}
+            </ul>
+          </section>
+        ` : ''}
+      `;
+    }
+
+    // 下半区：14 本顶刊实时原始文献检索库
+    const q = state.bioQuery.trim().toLowerCase();
+    const filteredPapers = papers.filter(p => {
+      if (state.bioSubtopic !== 'all' && p.subtopic !== state.bioSubtopic) return false;
+      if (state.bioJournal !== '全部' && p.journal !== state.bioJournal) return false;
+      if (q) {
+        const hay = `${p.title} ${p.summary} ${p.journal} ${p.subtopic_label}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    return `
+      <div class="bio-disclaimer">
+        <strong>🧬 生物医学与放射肿瘤学前沿追踪</strong>：${escapeHtml(bio.disclaimer || '')}
+        ${bio.fetched_at ? `（实时期刊快照更新于 ${escapeHtml(bio.fetched_at.slice(0, 16).replace('T', ' '))} CST，覆盖 ${journals.length} 本期刊与数据库）` : ''}
+      </div>
+
+      ${reportHtml}
+
+      <div class="section-bar">
+        <h2>📚 14 本顶刊实时最新文献库</h2>
+        <span class="section-bar-sub">红皮 IJROBP · 绿皮 · PRO · Lancet Oncol · JCO · Nature Cancer · Cancer Cell · PubMed · bioRxiv/medRxiv</span>
+      </div>
+
+      <section class="archive-controls">
+        <div class="archive-top-row">
+          <input type="search" id="bioSearchInput" class="archive-search-input" placeholder="检索英文标题、摘要或技术词（如 FLASH、proton、MR-Linac、ADC、SBRT、lung…）" value="${escapeHtml(state.bioQuery)}" />
+          <select id="bioJournalSelect" class="bio-select" aria-label="按期刊筛选">
+            <option value="全部" ${state.bioJournal === '全部' ? 'selected' : ''}>全部期刊（${papers.length} 篇）</option>
+            ${journals.map(j => `<option value="${escapeHtml(j.name)}" ${state.bioJournal === j.name ? 'selected' : ''}>${escapeHtml(j.name)} (${j.count})</option>`).join('')}
+          </select>
+        </div>
+        <div class="filter-chips">
+          <button type="button" class="chip ${state.bioSubtopic === 'all' ? 'active' : ''}" data-bio-subtopic="all">
+            全部方向 (${papers.length})
+          </button>
+          ${subtopics.map(st => {
+            const cnt = papers.filter(p => p.subtopic === st.id).length;
+            return `<button type="button" class="chip ${state.bioSubtopic === st.id ? 'active' : ''}" data-bio-subtopic="${escapeHtml(st.id)}">${escapeHtml(st.label)} (${cnt})</button>`;
+          }).join('')}
+        </div>
+      </section>
+
+      <div style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">
+        当前命中 <strong>${filteredPapers.length}</strong> 篇最新公开文献（点击标题直达原始期刊或 PubMed）
+      </div>
+
+      ${filteredPapers.length ? `
+        <div class="bio-papers-grid">
+          ${filteredPapers.slice(0, 80).map(p => {
+            const href = safeHref(p.url);
+            return `
+              <article class="bio-paper-card">
+                <div>
+                  <div class="event-badges" style="margin-bottom:8px;">
+                    <span class="badge ${p.subtopic === 'preprints' ? 'badge-amber' : p.subtopic === 'radiotherapy' ? 'badge-crimson' : p.subtopic === 'rt_tech' ? 'badge-violet' : 'badge-accent'}">${escapeHtml(p.subtopic_label)}</span>
+                    <span class="badge badge-neutral">${escapeHtml(p.journal)}</span>
+                    ${p.date ? `<span class="badge badge-neutral">${escapeHtml(p.date)}</span>` : ''}
+                  </div>
+                  <h3 class="bio-paper-title">
+                    ${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(p.title)}</a>` : escapeHtml(p.title)}
+                  </h3>
+                  ${p.summary ? `<p class="bio-paper-summary" style="margin-top:8px;">${escapeHtml(p.summary)}</p>` : ''}
+                </div>
+                <div class="bio-paper-foot">
+                  <span>${p.subtopic === 'preprints' ? '未经同行评审预印本' : '公开期刊 / PubMed 索引'}</span>
+                  ${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>` : ''}
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+        ${filteredPapers.length > 80 ? `<div class="empty-hint" style="padding:22px;">当前结果共 ${filteredPapers.length} 篇，已展示最新 80 篇；输入关键词或选择具体期刊可精准定位更多文献。</div>` : ''}
+      ` : '<div class="empty-hint">当前筛选条件下暂无匹配文献，试试更换期刊或清空关键词</div>'}
     `;
   }
 
@@ -822,6 +992,8 @@
       mount.innerHTML = renderGlobalMain(state.route.id);
     } else if (state.route.view === 'archive') {
       mount.innerHTML = renderArchive();
+    } else if (state.route.view === 'bio') {
+      mount.innerHTML = renderBio(state.route.id);
     } else if (state.route.view === 'special') {
       mount.innerHTML = renderSpecial(state.route.id);
     } else if (state.route.view === 'workshop') {
@@ -854,6 +1026,32 @@
       (ed.B || []).forEach(ev => pushEvt('各洲短讯', ev, ev.summary || ''));
       (ed.C || []).forEach(ev => pushEvt('科技与AI', ev, `${ev.whats_new || ''} ${ev.impact || ''}`));
     });
+
+    const bio = d.bio_oncology;
+    if (bio) {
+      (bio.reports || []).forEach(rep => {
+        (rep.highlights || []).forEach(h => {
+          items.push({
+            scope: 'bio',
+            badge: `生物医学精译 · ${h.entity || h.tag}`,
+            title: h.title,
+            text: `${h.title} ${h.entity || ''} ${h.summary || ''} ${h.significance || ''}`,
+            snippet: h.summary || h.significance || '',
+            hash: `bio/${rep.id}`,
+          });
+        });
+      });
+      (bio.papers || []).forEach(p => {
+        items.push({
+          scope: 'bio',
+          badge: `生物顶刊 · ${p.journal}`,
+          title: p.title,
+          text: `${p.title} ${p.journal || ''} ${p.summary || ''} ${p.subtopic_label || ''}`,
+          snippet: p.summary || '',
+          hash: 'bio',
+        });
+      });
+    }
 
     (d.specials || []).forEach(sp => {
       (sp.highlights || []).forEach(h => {
@@ -1060,7 +1258,7 @@
       }
     });
 
-    // 地区全库实时输入框筛选
+    // 地区全库 & 生物医学实时输入框筛选
     $('#appMain')?.addEventListener('input', e => {
       if (e.target.id === 'archiveSearchInput') {
         state.archiveQuery = e.target.value;
@@ -1071,6 +1269,22 @@
           nextInput.focus();
           nextInput.setSelectionRange(pos, pos);
         }
+      } else if (e.target.id === 'bioSearchInput') {
+        state.bioQuery = e.target.value;
+        const pos = e.target.selectionStart || 0;
+        renderApp(true);
+        const nextInput = $('#bioSearchInput');
+        if (nextInput) {
+          nextInput.focus();
+          nextInput.setSelectionRange(pos, pos);
+        }
+      }
+    });
+
+    $('#appMain')?.addEventListener('change', e => {
+      if (e.target.id === 'bioJournalSelect') {
+        state.bioJournal = e.target.value || '全部';
+        renderApp(true);
       }
     });
 
@@ -1120,6 +1334,27 @@
       if (sTag) {
         state.specialTag = sTag.dataset.specialTag;
         renderApp(true);
+        return;
+      }
+      const bioTag = e.target.closest('[data-bio-tag]');
+      if (bioTag) {
+        state.bioTag = bioTag.dataset.bioTag;
+        renderApp(true);
+        return;
+      }
+      const bioSub = e.target.closest('[data-bio-subtopic]');
+      if (bioSub) {
+        state.bioSubtopic = bioSub.dataset.bioSubtopic;
+        renderApp(true);
+        return;
+      }
+      const bmBio = e.target.closest('[data-bookmark-bio]');
+      if (bmBio) {
+        const rep = (state.data.bio_oncology?.reports || []).find(x => x.id === bmBio.dataset.bookmarkBio);
+        if (rep) {
+          toggleBookmark({ key: `bio:${rep.id}`, badge: `生物医学 · ${rep.date}`, title: rep.title, hash: `bio/${rep.id}` });
+          renderApp(true);
+        }
         return;
       }
       const scrollBtn = e.target.closest('[data-scroll-to]');

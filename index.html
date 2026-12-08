@@ -9,7 +9,7 @@
   <meta name="googlebot" content="noindex, nofollow" />
   <meta name="theme-color" content="#faf8f4" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318233a'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='10' fill='none' stroke='%2393c5fd' stroke-width='2.6' transform='rotate(-26 32 32)'/%3E%3Ccircle cx='32' cy='32' r='7.5' fill='%23f8fafc'/%3E%3Ccircle cx='49' cy='23' r='3.6' fill='%23f59e0b'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./styles.css?v=20261208094335" />
+  <link rel="stylesheet" href="./styles.css?v=20261208101916" />
 </head>
 <body>
   <div class="progress-track" aria-hidden="true">
@@ -73,6 +73,9 @@
             <a href="#archive" class="channel-tab" data-tab="archive" role="tab">
               地区全库 <span class="tab-num" id="navCountEvents">0</span>
             </a>
+            <a href="#bio" class="channel-tab" data-tab="bio" role="tab">
+              生物医学 <span class="tab-num" id="navCountBio">0</span>
+            </a>
             <a href="#special" class="channel-tab" data-tab="special" role="tab">
               前沿专题 <span class="tab-num" id="navCountSpecial">0</span>
             </a>
@@ -117,11 +120,12 @@
       <div class="search-filters" id="searchFilters">
         <button type="button" class="chip active" data-scope="all">全部</button>
         <button type="button" class="chip" data-scope="radar">全球大事件</button>
+        <button type="button" class="chip" data-scope="bio">生物医学</button>
         <button type="button" class="chip" data-scope="special">前沿专题</button>
         <button type="button" class="chip" data-scope="workshop">热点副刊</button>
       </div>
       <div class="search-results" id="searchResults">
-        <div class="empty-hint">输入关键词即可跨全球大事件、前沿专题与热点副刊即时检索</div>
+        <div class="empty-hint">输入关键词即可跨全球大事件、生物医学、前沿专题与热点副刊即时检索</div>
       </div>
     </div>
   </div>
@@ -153,7 +157,7 @@
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
   <!-- 支持离线直接打开，也支持在线优先拉取最新 JSON -->
-  <script src="./data/digest.js?v=20261208094335"></script>
-  <script src="./app.js?v=20261208094335"></script>
+  <script src="./data/digest.js?v=20261208101916"></script>
+  <script src="./app.js?v=20261208101916"></script>
 </body>
 </html>
