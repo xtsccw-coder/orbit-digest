@@ -6,18 +6,422 @@
     "tagline": "全球大事件多语种核验早报 · 地区追踪与专题副刊",
     "description": "以全球大事件为核心的多语种事实核验早报、跨期地区追踪与科技热点副刊阅读站，仅供亲友内部阅览。"
   },
-  "built_at_cst": "2026-12-09T13:39:01+08:00",
-  "built_display": "2026-12-09 13:39 CST",
+  "built_at_cst": "2026-12-09T14:05:29+08:00",
+  "built_display": "2026-12-09 14:05 CST",
   "latest_date": "2026-12-09",
   "counts": {
-    "radar_editions": 6,
-    "radar_events": 75,
+    "radar_editions": 7,
+    "radar_events": 93,
     "bio_reports": 1,
     "bio_papers": 160,
     "specials": 1,
     "workshop": 29
   },
   "radar_editions": [
+    {
+      "id": "2026-12-09_morning_brief",
+      "slug": "2026-12-09",
+      "issue_number": 7,
+      "title": "全球信息雷达 · 每日早报（2026-12-09）",
+      "date": "2026-12-09",
+      "date_display": "2026 年 12 月 9 日 · 星期三",
+      "subtitle": "2026 年 12 月 9 日 · 星期三 · 整理于 2026-12-09 14:04 CST",
+      "lead_titles": [
+        "埃塞俄比亚两院通过 1995 年以来首次重大修宪：废除总理职位令阿比于 2027 年转任实权总统，修订分离权并放开土地私有化",
+        "美联邦政府 12 月 11 日停摆大限逼近：特朗普威胁抽调驻亚欧非美军并叫停援乌、直指韩日受波及，民主党借拨款案施压对伊战事",
+        "《禁止核武器条约》（TPNW）纽约首届审议大会闭幕：百余国通过政治宣言批驳“核威慑谬论”，并设立联合国核受害者自愿援助匹配机制"
+      ],
+      "stats": {
+        "total_items": 18,
+        "ai_count": 2,
+        "non_ai_count": 16,
+        "non_ai_pct": 88.9,
+        "languages": "EN / ES / JA / KO",
+        "top_regions": [
+          "全球",
+          "北美",
+          "欧洲",
+          "中东",
+          "中国及东亚",
+          "非洲"
+        ]
+      },
+      "tracking": [
+        {
+          "index": "1",
+          "title": "霍尔木兹海峡与美伊冲突追踪：美军确认 F-16 坠毁系友军误击，古特雷斯多哈罕见提“通航换 3.75% 铀浓缩权”方案",
+          "region": "中东",
+          "evidence": "存在争议",
+          "updates": [
+            "**美军 F-16 友军误击落海**：12 月 4 日一架美军单座 F-16 战机在霍尔木兹海峡附近坠毁，飞行员弹射逃生后由美军 Saronic Corsair 无人水面艇救起；美军中央司令部随后确认系另一架美军战机误锁定导致的友军误击。",
+            "**多哈论坛外交僵局**：12 月 5–7 日多哈论坛期间，即将卸任的联合国秘书长古特雷斯罕见提出以“伊朗重新开放霍尔木兹海峡”换取美方承认伊朗在《不扩散核武器条约》（NPT）下不超过 3.75% 民用铀浓缩权并接受联合国核查；伊朗外长阿拉格齐回应称美方战争目标已失败、愿谈协议但与华盛顿“完全缺乏互信”，卡塔尔首相则警告若无外交突破，海峡日常袭船将成为“新常态”。",
+            "**能源外溢动向**：受海峡遇袭与沙特海米斯穆谢特气站遭无人机袭击担忧影响，路透社 12 月 7 日报布伦特原油期货升至 90.75 美元/桶、美油升至 82.89 美元/桶（仅陈述公开行情，不构成投资建议）。"
+          ],
+          "sources": [
+            {
+              "label": "The Guardian (Dec 5, 2026)",
+              "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+            },
+            {
+              "label": "Al Jazeera (Dec 7, 2026)",
+              "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war"
+            },
+            {
+              "label": "The Hill (Dec 6, 2026)",
+              "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
+            },
+            {
+              "label": "Al Jazeera Live (Dec 7, 2026)",
+              "url": "https://aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "2",
+          "title": "黎巴嫩真主党抗议后续：卡西姆号召“无限期”示威，一周逾 80 名军警受伤，总统奥恩呼吁降温",
+          "region": "中东",
+          "evidence": "多源支持",
+          "updates": [
+            "**街头冲突升级**：继内阁将涉真主党炸药走私案移交最高司法委员会后，真主党总书记纳伊姆·卡西姆 12 月 5 日宣称抗议只是“民众愤怒的开端”，号召展开“无限期”示威“保卫自身存在”。",
+            "**官方伤亡与降温呼吁**：贝鲁特旧机场路等处示威者与黎军爆发燃烧瓶与催泪瓦斯冲突；黎巴嫩总理纳瓦夫·萨拉姆 12 月 5 日披露一周来已有逾 80 名士兵与安全人员受伤，总统约瑟夫·奥恩 12 月 6 日发表声明敦促立即停止升级，强调言论自由不得损害国家安全稳定。"
+          ],
+          "sources": [
+            {
+              "label": "Al Jazeera (Dec 6, 2026)",
+              "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+            },
+            {
+              "label": "Al Jazeera (Dec 2, 2026)",
+              "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "3",
+          "title": "日本国会会期最后 4 天博弈：众院比例削减 31 席案参院尚无日程，消费税减税案或触发 47 年来罕见本会议强推",
+          "region": "中国及东亚",
+          "evidence": "多源支持",
+          "updates": [
+            "**定数削减案卡壳参院**：截至 12 月 9 日距 12 月 12 日国会会期末仅余 4 天，已通过众议院的比例代表削减 31 席法案在参议院仍未敲定审议日程，自民党内认为不延长会期难以令该案与消费税减税案双双成立的声音升高。",
+            "**委员会否决与本会议博弈**：参院特委会 12 月 9 日下午审议消费税减税法案预计满 30 小时，自民党干事长代行萩生田光一表态即便在少数执政党结构的委员会遭否决，仍力争借助部分在野与无党派议员在参院本会议强行表决通过（若发生将系 47 年来首次），立宪民主党党首水冈 9 日早间强烈抨击。"
+          ],
+          "sources": [
+            {
+              "label": "日テレNEWS NNN (2026-12-09 日语全文)",
+              "url": "https://news.ntv.co.jp/category/politics/8080af6932c6401cbb352b56280082e6"
+            },
+            {
+              "label": "共同通信 / 47NEWS (2026-12-01 日语全文)",
+              "url": "https://www.47news.jp/15313581.html"
+            }
+          ],
+          "is_ai": false
+        }
+      ],
+      "A": [
+        {
+          "index": "1",
+          "title": "埃塞俄比亚两院通过 1995 年以来首次重大修宪：废除总理职位令阿比于 2027 年转任实权总统，修订分离权并放开土地私有化",
+          "core_facts": "埃塞俄比亚联邦议会两院联席会议 12 月 3 日以超三分之二多数批准 1995 年现行宪法生效以来的首次重大修正案。修正案保留议会制但合并元首与政府首脑职权为实权“总统”（限两届、每届由 5 年延至 6 年），现任总理阿比将于 2027 年 4 月 9 日转任总统、现议会延任至 2033 年；同时删除或修订最具争议的民族与州“分离权”条款，打破半个世纪国家独家土地所有制允许私人与集体拥地，联邦工作语言扩至 5 种，并增设 100 个仅限全国性政党角逐的比例代表议席。",
+          "judgement": "非洲第二人口大国同步推进土地市场化松绑与联邦中央集权重构，直接改写过去三十年“民族联邦制”的宪政基座。",
+          "region": "非洲",
+          "date": "2026-12-03",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "Xinhua News Agency (English Dispatch)",
+              "url": "https://english.news.cn/africa/20261205/2c34ac8167dd49a2b17f5646c602a576/c.html"
+            },
+            {
+              "label": "The Conversation (Ethiopian Federalism Scholar Analysis)",
+              "url": "https://theconversation.com/ethiopias-new-constitution-puts-abiy-ahmed-in-the-presidency-but-its-quieter-changes-may-matter-more-298400"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "2",
+          "title": "美联邦政府 12 月 11 日停摆大限逼近：特朗普威胁抽调驻亚欧非美军并叫停援乌、直指韩日受波及，民主党借拨款案施压对伊战事",
+          "core_facts": "美国国会临时拨款将于 12 月 11 日到期，在中期选举夺回国会控制权的民主党正借拨款案施压白宫限制对伊朗战事。总统特朗普 12 月 7 日在 Truth Social 发文威胁，若民主党迫使联邦停摆，美方将被迫从亚洲、含北约在内的欧洲、乌克兰与非洲抽调美军并停止一切对外援助，随后受访直接点名“会影响日本与韩国”，同时称对伊战事资金已充分保障受影响较小；路透社称美防长赫格塞思已备妥停摆时停止援乌及撤离驻欧美军的草案备忘录。",
+          "judgement": "美国国内预算僵局罕见被白宫公开捆绑至驻韩日及北约前沿驻军议题，凸显跨党派战争权限博弈正迅速外溢至盟友安全预期。",
+          "region": "北美 / 中国及东亚 / 欧洲",
+          "date": "2026-12-07 至 2026-12-08",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "Al Jazeera (Dec 8, 2026)",
+              "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+            },
+            {
+              "label": "韩联社 (Yonhap News, 2026-12-08 韩语全文)",
+              "url": "https://www.yna.co.kr/view/AKR20261208059751071"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "3",
+          "title": "《禁止核武器条约》（TPNW）纽约首届审议大会闭幕：百余国通过政治宣言批驳“核威慑谬论”，并设立联合国核受害者自愿援助匹配机制",
+          "core_facts": "《禁止核武器条约》（TPNW）首届审议大会 12 月 4 日在纽约联合国总部闭幕，现有 101 个签署或缔约国在南非主持下通过政治宣言，严词批驳核威慑学说为制造不可接受风险的“谬论”，并重申反对任何情况下的核使用威胁。大会同时批准设立由联合国裁军事务厅（UNODA）管理的国际合作与援助自愿匹配数据库，对接历史上遭核武使用或核试验侵害的社区需求与政府及民间捐助资源；九个核武国家及日本均未加入条约，下届缔约国大会定于 2028 年由印尼主持。",
+          "judgement": "在《不扩散核武器条约》审议遇阻背景下，无核国家集团正借助人道救助机制与规范建构持续向核武国家施压。",
+          "region": "全球 / 北美",
+          "date": "2026-12-04",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "ICAN Official Release (Dec 4, 2026)",
+              "url": "https://www.icanw.org/1st_tpnw_review_conference_ends_with_agreement_for_concrete_action_to_support_people_harmed_by_past_nuclear_weapons_testing"
+            },
+            {
+              "label": "时事通信社 (Jiji Press English, Dec 5, 2026)",
+              "url": "https://jen.jiji.com/japan/society/2026120500340/"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "4",
+          "title": "俄罗斯萨罗夫核心核武器研究中心发生爆炸火灾致 5 名员工身亡，俄方称常规弹药火药自燃且无辐射泄漏",
+          "core_facts": "俄罗斯联邦核中心全俄实验物理研究所（RFNC-VNIIEF，位于莫斯科以东约 400 公里下诺夫哥罗德州保密城萨罗夫）12 月 4 日证实，该中心一处常规弹药实验装配场地发生火药装药自燃爆炸并起火，造成 5 名员工死亡。俄紧急情况部与克里姆林宫均称现场不含裂变材料、辐射本底正常且已受控，欧盟委员会称与国际原子能机构（IAEA）协调监测未见辐射升高；由于同夜下诺夫哥罗德州遭乌军无人机袭击且泽连斯基称打击了该州“重要设施”，萨罗夫当局否认事故与无人机有关，成因存在争议。",
+          "judgement": "作为俄战略核弹头核心设计基地的保密设施发生致命爆炸，即便未涉核材料外泄，也再度放大俄乌纵深打击与敏感军工安全的风险神经。",
+          "region": "欧洲",
+          "date": "2026-12-03 至 2026-12-04",
+          "evidence": "存在争议",
+          "sources": [
+            {
+              "label": "Deutsche Welle (DW, Dec 4, 2026)",
+              "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476"
+            },
+            {
+              "label": "Euronews (Dec 4, 2026)",
+              "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "5",
+          "title": "133 国加入约旦死海国际人道法政治倡议，联合国秘书长警告全球正面临对战争法“全面冲击”（美俄以未加入）",
+          "core_facts": "由约旦、巴西、中国、法国、哈萨克斯坦、南非及红十字国际委员会发起的全球国际人道法政治承诺倡议 12 月 7 日在约旦死海举行高级别会议，历经两年逾 160 国磋商后获 133 国正式加入（美国、俄罗斯与以色列未签署）。联合国秘书长古特雷斯在会上痛斥从加沙、乌克兰到苏丹与缅甸的平民伤亡与阻断援助行径，警告全球正遭遇对国际人道法的“全面冲击”，呼吁决不允许“强权法则取代法治力量”；约旦国王阿卜杜拉二世重申应无双重标准地落实既有战争法。",
+          "judgement": "百余国高调重申战争法红线而主要冲突当事大国缺席，折射出多边人道规则共识与战地实际约束力之间的深刻断层。",
+          "region": "中东 / 全球",
+          "date": "2026-12-07",
+          "evidence": "单一来源",
+          "sources": [
+            {
+              "label": "Al Jazeera (Dec 7, 2026)",
+              "url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief"
+            }
+          ],
+          "is_ai": false
+        }
+      ],
+      "B": [
+        {
+          "index": "1",
+          "title": "第 69 届南共市蒙得维的亚元首峰会分裂闭幕：卢拉与米莱就单独对外签自贸协定公开摊牌，阿根廷接任轮值主席国，韩—南共市重启谈判",
+          "summary": "12 月 4 日峰会官方联合公报刻意回避成员国单独对外签署双边协定的核心分歧，正式将轮值主席国移交阿根廷；卢拉斥邻国单签“越过红线”并扬言对等单独谈判及收紧海关查验，米莱强硬拒绝否决权；次日韩国宣布重启搁置五年的韩—南共市贸易谈判（不构成投资建议）。",
+          "region": "拉丁美洲 / 欧洲",
+          "date": "2026-12-03 至 2026-12-05",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "MERCOSUR Official Joint Communiqué",
+              "url": "https://www.mercosur.int/en/joint-communique-of-the-presidents-of-the-states-parties-of-mercosur"
+            },
+            {
+              "label": "elEconomista (西语全文)",
+              "url": "https://www.eleconomista.es/economia/noticias/14034141/12/26/mercosur-cierra-su-cumbre-sin-consenso-sobre-los-acuerdos-individuales.html"
+            },
+            {
+              "label": "AP Español",
+              "url": "https://apnews.com/article/ue-mercosur-acuerdo-comercial-uruguay-tratado-398c39ee91797593c0ea19db64ff728b"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "2",
+          "title": "世界银行集团与非盟发展署启动 6.7 亿美元「Africa RISE」东南部非洲韧性灌溉计划，首期落地埃塞俄比亚与赞比亚",
+          "summary": "世界银行 12 月 8 日在阿布扎比发布东南部非洲区域灌溉计划，首期动用 IDA 6.7 亿美元融资额度并撬动私营资本，目标令当地灌溉覆盖率翻倍、农业产出增至三倍并惠及至少 4,000 万人，肯尼亚、布隆迪与马拉维预计未来一年加入（不构成投资建议）。",
+          "region": "非洲",
+          "date": "2026-12-08",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "World Bank Group Official Press Release",
+              "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/africa-rise-world-bank-group-expands-irrigation-in-eastern-and-southern-africa"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "3",
+          "title": "韩国召开第 278 次对外经济长官会议：拟修关税法强化转运货物查验与原产地资料留存，严打非法转口“洗产地”",
+          "summary": "韩国经济副总理李亨日 12 月 9 日宣布修订关税法等制度，明确对韩国港口换装转运货物涉原产地虚报、侵权及毒品货物的查验依据并加强原产地资料留存，防范非法绕道转口损害“韩国制造”信誉并应对美 301 调查风险（不构成投资建议）。",
+          "region": "中国及东亚",
+          "date": "2026-12-09",
+          "evidence": "单一来源",
+          "sources": [
+            {
+              "label": "eToday (韩语全文)",
+              "url": "https://www.etoday.co.kr/news/view/2658558"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "4",
+          "title": "亚开行上调印度 2026 财年增长预期至 7.1%，同时警示 AI 投资放缓、柴油涨价 66% 与强厄尔尼诺构成亚太下行风险",
+          "summary": "亚开行 12 月 9 日最新《亚洲发展展望》上调印度本财年增速预期至 7.1%（印度 10 月零售通胀升至 6.09%，央行 12 月加息 50 基点至 6%），维持发展中亚太今明两年 5% 增速预测，但警示若 AI 投资超预期放缓或拖累亚太明年增速约 1 个百分点，且柴油基准价较年初涨 66% 叠加极强厄尔尼诺正延缓通胀回落（不构成投资建议）。",
+          "region": "东南亚与南亚 / 大洋洲",
+          "date": "2026-12-09",
+          "evidence": "单一来源",
+          "sources": [
+            {
+              "label": "ANI News",
+              "url": "https://aninews.in/news/business/adb-raises-indias-growth-forecast-to-71-on-household-spending-infrastructure-investment20261209104646/"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "5",
+          "title": "伊利诺伊大学团队宣布攻克 56 年天体力学难题“萨里四体猜想”平面正质量情形",
+          "summary": "UIUC 国家超算应用中心学者 Ayan Mitra 与 Phuong M. Cao 通过项目主页及 `arXiv:2612.01111` 提出 1969 年“萨里猜想”平面四体全正质量证明，将人工分解与 AI 证明搜索及机器验证结合，主张恒定极转动惯量的无碰撞四体运动必作刚体旋转；该证明尚属预印本，待学界独立同行评议核验。",
+          "region": "北美 / 学术",
+          "date": "2026-12-06",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "UIUC NCSA Saari Project",
+              "url": "https://saariproject.web.illinois.edu/"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "6",
+          "title": "军事模拟游戏《战争雷霆》宣布关闭运营多年的官方论坛并清空全部历史帖文，全面迁往 Discord 引发多国玩家反弹",
+          "summary": "Gaijin 12 月 7 日公告曾因玩家争辩载具参数屡曝机密手册而闻名的官方论坛将于 12 月 28 日转为只读、明年 2 月 8 日永久删除全部帖子与评论并迁至 Discord，向老玩家发放“Forum Survivor”纪念贴花；大量高赞回帖批评 Discord 不利沉淀且将中俄等无法直连地区玩家拒之门外。",
+          "region": "全球 / 欧洲",
+          "date": "2026-12-07",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "War Thunder Official Forum",
+              "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315"
+            }
+          ],
+          "is_ai": false
+        }
+      ],
+      "C": [
+        {
+          "index": "1",
+          "title": "Google 发布图像模型 Nano Banana 3：支持像素级对象隔离、平图自动拆层、透明背景与可编辑 SVG 输出",
+          "whats_new": "Google 于 12 月 8 日发布新一代图像生成与编辑模型 Nano Banana 3，引入像素级空间理解隔离单对象、一键将静态平图拆分为背景/物体/文字独立图层并补全遮挡区、精准十六进制色值与字体控制以及透明背景直出；在 API 与 Google Flow 中还支持导出含可实时编辑文字与曲面自适应光影的 SVG 矢量文件。",
+          "impact": "将 AI 图像生成从“抽卡式扁平出图”推向接近专业设计软件的图层化局部精修工作流，直接压缩海报排版、电商物料与图标资产的二次返工成本。",
+          "limits": "**厂商演示与实测边界**：上述拆层质量、复杂场景遮挡补全准确度及 SVG 矢量结构规范性均属 Google 官方博客宣称，具体产品端开放功能子集与复杂工程可用度尚待开发者独立实测检验。阅读深度：**已读 Google 官方发布博客正文前段，未实测 API 拆层与 SVG 输出**。",
+          "region": "北美 / 全球",
+          "evidence": "有原始依据",
+          "heat": "HN 953 分 / 476 评论",
+          "sources": [
+            {
+              "label": "Google Official Blog: Nano Banana 3",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "2",
+          "title": "HashiCorp 披露 CI 系统遭恶意入侵安全通告（HCSEC-2026-64）：暂未发现发布包或签名密钥遭篡改，Terraform Provider 仍在核查",
+          "whats_new": "HashiCorp 于 12 月 7 日披露并经 12 月 8 日更新称，12 月 5 日发现其持续集成（CI）系统存在未授权恶意活动；截至 12 月 8 日阶段性取证确认 Signore1 签名密钥未泄露、12 月 4–8 日无未授权成功签名记录，且受查仓库主分支与 Vault 社区/企业版二进制包完整性未见异常。",
+          "impact": "Terraform 与 Vault 广泛嵌入全球云基础设施与密钥管理链路，此次 CI 侧入侵再度敲响头部 DevOps 供应链构建环境防护警钟，促使企业加速落实依赖锁文件与构建物校验。",
+          "limits": "**官方明确边界**：HashiCorp 强调已完成的部分取证不代表整体调查结束，目前正优先核查官方维护的 Terraform Providers 与 Vault 凭据引擎，入侵初始入口、停留时间及其他凭据影响范围尚未完全公开。阅读深度：**已读 HashiCorp 官方安全通告 HCSEC-2026-64 12-08 更新全文**。",
+          "region": "北美 / 全球",
+          "evidence": "有原始依据",
+          "heat": "HN 771 分 / 331 评论",
+          "sources": [
+            {
+              "label": "HashiCorp Security Bulletin HCSEC-2026-64",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "3",
+          "title": "Anthropic 更新使用政策限制前沿模型用于密码分析，引发密歇根大学等密码学者公开抗议",
+          "whats_new": "承接 12 月 2 日美白宫、NSA 与 CISA 联合预警前沿模型发现现行密码安全数学进展，Anthropic 更新使用政策（AUP）并在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线密码分析护栏，禁止使用模型开发破解广泛部署密码或求解其底层数学难题的新方法（覆盖全部客户含网络验证计划成员，官方预计影响 Opus 不足 0.006% 会话）；同日密歇根大学学者 Paul Grubbs 发表长文抨击广泛限制恐令公开学术密码研究窒息。",
+          "impact": "前沿模型的数学与密码分析能力首次触发“国家安全保密限制 vs 公开学术防卫研究”的正面政策冲突，或重塑密码学界、政府情报机构与大模型实验室之间的协作与审查边界。",
+          "limits": "**事实与观点区分**：Anthropic 官方承认护栏可能误伤新型密码设计、数论与计算复杂性理论等合法研究；Paul Grubbs 关于“NSA 可借 AI 安全之名打赢新一轮密码战”属学者个人分析与警示，其援引金融时报称 NSA 要求前沿实验室收拢密码探索的细节亦未独立核验 FT 原文。阅读深度：**已读 Anthropic 官方变更日志全文及 Paul Grubbs 长文导论与时间线节**。",
+          "region": "北美 / 全球",
+          "evidence": "有原始依据",
+          "heat": "HN 学者抗议文 288 分 / 105 评论；Anthropic 政策更新 140 分 / 92 评论",
+          "sources": [
+            {
+              "label": "Anthropic Official Changelog",
+              "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+            },
+            {
+              "label": "Paul Grubbs (University of Michigan EECS)",
+              "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "4",
+          "title": "Google 以 Apache 2.0 开源实验性 Rust 形式化验证器 Anneal：借 Lean 4 为 unsafe Rust 代码机器证明无未定义行为",
+          "whats_new": "Google 开源基于定理证明器 Lean 4 的实验性 Rust 形式化验证器 Anneal，目标将 Rust 编译期内存安全保证扩展至 `unsafe` 代码块与开发者显式合约，使机器证明能直接融入 `cargo check` 与 CI 流水线，提前堵住像除零或整除前提违背等类型系统无法捕获的未定义行为。",
+          "impact": "若后续扩展至指针别名与并发内存模型，有望大幅降低操作系统内核、加密库与底层运行时中关键 `unsafe` Rust 模块的形式化验证门槛。",
+          "limits": "**官方 Alpha 边界**：项目明确警示当前尚未经过独立安全审计，默认配置仅验证 x86-64 Linux 下的无指针标量 Rust 子集，实验性配置虽加入借用切片与裸指针但仍缺指针别名模型，暂不可用于生产环境健全性保证。阅读深度：**已核查 GitHub 仓库主页与 README 说明，未编译实测代码**。",
+          "region": "北美 / 全球",
+          "evidence": "有原始依据",
+          "heat": "HN 144 分 / 49 评论",
+          "sources": [
+            {
+              "label": "GitHub: google/anneal",
+              "url": "https://github.com/google/anneal"
+            }
+          ],
+          "is_ai": true
+        }
+      ],
+      "D": [
+        {
+          "index": "1",
+          "title": "埃塞俄比亚三十年来首次重大修宪：实权总统、废除分离权与土地私有化的双向重塑",
+          "evidence": "多源支持",
+          "background": "埃塞俄比亚 1995 年宪法确立了以民族划界的联邦议会制，赋予 70 余个民族与州“无条件自决乃至分离权”，并延续半个世纪由国家独家掌握土地所有权的体制；近年来国内多地武装冲突频发，阿比政府借持续四年的“全国对话”推动顶层宪制改写。",
+          "known_facts": "12 月 3 日联邦议会两院联席批准修正案，核心呈现“经济松绑、政治集权”双向特征：一方面首次打破国有土地垄断，允许私人、集体与国家并存拥有土地并将联邦工作语言由 1 种扩至 5 种；另一方面废除总理职务令阿比在 2027 年 4 月转任实权总统，将议会和总统任期由 5 年延至 6 年（现议会延至 2033 年，阿比最长可执政至 2039 年），删除或修订分离权条款，并增设 100 个仅限全国性政党参选的比例议席与可被议会 30 日内推翻裁决的新宪法法院。",
+          "disputes": "官方与新华社通稿强调修正案经各州议会超三分之二批准且保留议会问责制；联邦制研究学者则警告此举压缩单一民族地方政党空间、进一步集中权力。本轮尚未直接核验阿姆哈拉语官方公报原文及提格雷、奥罗米亚、阿姆哈拉等关键地区武装与反对派的后续表态。",
+          "watch_next": "2027 年 4 月总统交接过渡期国内地方政治与安全反应、土地私有化配套细则如何落地，以及与世界银行新启动的东南部非洲灌溉项目和 10 亿美元欧债重组（12 月 11 日截止）的叠加影响。"
+        },
+        {
+          "index": "2",
+          "title": "美国 12 月 11 日停摆大限外溢至亚欧盟友：预算边缘博弈与对伊战争权限角力",
+          "evidence": "多源支持",
+          "background": "美国联邦临时拨款将于 12 月 11 日到期，去年秋季特朗普第二任期曾出现创纪录的 43 天政府停摆；随着民主党在 11 月中期选举赢下两院多数（将于明年 1 月就职），民主党人正试图借此次年底拨款门槛倒逼白宫给持续九个月的美伊战争设定停战与资金红线。",
+          "known_facts": "12 月 7 日，特朗普在 Truth Social 与肯尼迪中心受访时双线施压，扬言若民主党导致停摆，美国将不得不撤回驻亚洲、含北约在内的欧洲、乌克兰与非洲美军并停止所有对外援助，并罕见点名“影响韩国与日本”；同时声称对伊军事行动资金已相当充裕不受大碍。路透社亦披露防长赫格塞思已拟就停摆时停止援乌及撤离驻欧美军的草案备忘录。",
+          "disputes": "包括 IISS 在内的防务学者普遍认为白宫言论本质上是借盟友与援乌议题反制民主党的国内谈判筹码，特朗普本人也未说明对驻韩 2.85 万美军与驻日美军具体如何操作；但分析同时警告，高烈度边缘博弈一旦失控可能产生难以收回的信任损耗。",
+          "watch_next": "12 月 11 日午夜前国会参众两院能否达成短期延续拨款妥协、民主党是否在最终案文中保留对伊战事限资条款，以及东京、首尔与北约欧洲盟友的官方安全评估回应。"
+        },
+        {
+          "index": "3",
+          "title": "Anthropic 限制前沿模型用于密码分析：国家安全护栏与公开学术研究的新一轮“密码战”",
+          "evidence": "有原始依据",
+          "background": "上周 12 月 2 日美白宫网安办、NSA 与 CISA 罕见联手预警，称前沿模型实验室私下通报了涉及现行在用密码安全性的数学进展，引发 Cloudflare 等基础设施商将全面后量子化目标由 2029 年骤提前至 2027 年。",
+          "known_facts": "在安全界尚未看清底层数学突破全貌之际，政策风向已迅速从“加速迁移”延展至“使用限制”：Anthropic 12 月 8 日修订使用政策，在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 全面启用密码分析护栏，禁止将其用于破解广泛部署密码或攻克其底层数学难题，并坦言护栏可能误拦合法的密码设计与数论研究。同日密歇根大学安全学者 Paul Grubbs 发文披露多名同行已在常规公开密码研究中遭模型拒答，警告此举可能变相让情报机构在“AI 安全”名义下窒息独立公开密码研究。",
+          "disputes": "支持收紧的一方担心前沿模型降低发现现网核心密码零日弱点的门槛，在全网完成 PQC 迁移前带来系统性风险；学界批评者则主张公开防守研究同样依赖最先进数学工具，单边限用反而削弱防御透明度。当前各家前沿实验室的跨平台规则差异、实际误报率及监管机构介入程度均尚不明朗。",
+          "watch_next": "OpenAI 与 Google DeepMind 是否同步发布类似密码分析使用限制、学术界与 NIST 是否推动建立经认证的科研白名单通道，以及受影响密码学基础问题的负责任披露时间表。"
+        }
+      ]
+    },
     {
       "id": "2026-12-07_morning_brief",
       "slug": "2026-12-07",
