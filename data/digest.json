@@ -6,18 +6,455 @@
     "tagline": "全球大事件多语种核验早报 · 地区追踪与专题副刊",
     "description": "以全球大事件为核心的多语种事实核验早报、跨期地区追踪与科技热点副刊阅读站，仅供亲友内部阅览。"
   },
-  "built_at_cst": "2027-01-01T10:01:39+08:00",
-  "built_display": "2027-01-01 10:01 CST",
-  "latest_date": "2027-01-01",
+  "built_at_cst": "2027-01-02T10:01:22+08:00",
+  "built_display": "2027-01-02 10:01 CST",
+  "latest_date": "2027-01-02",
   "counts": {
     "radar_editions": 30,
-    "radar_events": 507,
+    "radar_events": 509,
     "bio_reports": 1,
     "bio_papers": 160,
     "specials": 1,
     "workshop": 30
   },
   "radar_editions": [
+    {
+      "id": "2027-01-02_morning_brief",
+      "slug": "2027-01-02",
+      "issue_number": 31,
+      "title": "全球信息雷达 · 每日早报（2027-01-02）",
+      "date": "2027-01-02",
+      "date_display": "2027 年 1 月 2 日 · 星期六",
+      "subtitle": "2027 年 1 月 2 日 · 星期六 · 整理于 2027-01-02 08:45 CST",
+      "lead_titles": [
+        "美以联合对伊朗重启“真实联盟”大规模空袭：伊朗多城爆炸并近乎全面断网，随后向以色列发射导弹反击",
+        "美国依据 232 条款对精炼铜及铜合金加征 15% 进口关税元旦生效，2028 年升至 30% 冲击头号供应国智利",
+        "十四届全国人大常委会第二十六次会议闭幕：通过《金融法》等四部法律案，任命巴特尔为自然资源部部长并定档 3 月 5 日召开两会"
+      ],
+      "stats": {
+        "total_items": 18,
+        "ai_count": 3,
+        "non_ai_count": 15,
+        "non_ai_pct": 83.3,
+        "languages": "EN / ES / FR / PT / ZH",
+        "top_regions": [
+          "全球",
+          "北美",
+          "东南亚与南亚",
+          "中东",
+          "拉丁美洲",
+          "欧洲"
+        ]
+      },
+      "tracking": [
+        {
+          "index": "1",
+          "title": "印控克什米尔古雷兹—图莱尔特大雪崩死亡骤升至 72 人（全区约 85 死）、10 人仍失踪，首席部长下令七日彻查林地防雪崩工程否决责任",
+          "region": "东南亚与南亚",
+          "evidence": "多源支持",
+          "updates": [
+            "**伤亡数字大幅上修与失联细节**：据《印度教徒报》、亚洲新闻台（CNA）与 NDTV 1 月 1 日晚至 2 日早间通报，古雷兹—图莱尔（Gurez-Tulail）山谷多起雪崩确认遇难人数已由前一日 31 人骤升至 **72 人**，另有 **10 人失踪**（其中重灾区 Gund Gul Sheikh 村 47 死 8 失踪、Abdulahan 村 13 死 1 失踪，连同其余四村共 72 死；全查谟-克什米尔及拉达克累计因灾死亡升至约 **85 人**）。军方与空军累计空运撤离 **120 名**幸存者，此前获救男童 Suhail 已乘直升机转运至安全区。",
+            "**通信中断 71 小时延误与追责启动**：灾区通信中断逾两天（图莱尔局部失联长达 **71 小时**），加之 15 英尺厚积雪封路，邻村村民徒步 1 公里寻获信号呼救，导致政军延误三天才获悉雪崩早在 12 月 27 日 07:24–07:40 即已发生。查谟-克什米尔首席部长奥马尔·阿卜杜拉已下令**七日内**彻查森林部门官员此前否决防雪崩“坑板（pit plates）”林地许可的责任；1 月 2–4 日新一轮强降雪对剩余 10 名失踪者搜救的影响仍在持续。"
+          ],
+          "sources": [
+            {
+              "label": "The Hindu (Jan 1, 2027)",
+              "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece/amp/"
+            },
+            {
+              "label": "Channel NewsAsia (Jan 1–2, 2027)",
+              "url": "https://channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121"
+            },
+            {
+              "label": "NDTV (Jan 1, 2027)",
+              "url": "https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-km-long-trek-frantic-call-how-jammu-and-kashmir-officials-were-alerted-of-gurez-avalanche-12537237"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "2",
+          "title": "霍尔木兹海峡战前紧张进一步累积：伊朗海军元旦再称 4 艘油轮触雷仍无独立证实，阿巴斯港传爆炸声且五国外长原拟赴德黑兰斡旋",
+          "region": "中东",
+          "evidence": "多源支持",
+          "updates": [
+            "**再报 4 船触雷与南部爆炸罗生门**：据半岛电视台 1 月 1 日实时战报与 Ebru TV 综合报道，伊朗海军方面当日再宣称 **4 艘油轮**在霍尔木兹海峡周边触雷爆炸（3 艘位于海峡东侧、1 艘位于阿曼 Ghanam 岛以北），同样未公布船名且缺乏独立航运证实。同日早间，伊朗南部阿巴斯港及格什姆岛传出爆炸声，具体原因未明，省政府否认阿巴斯港机场遇袭，美军亦否认当时发动打击。",
+            "**战前外交缓冲瞬间遭击穿**：就在美以 1 日深夜至 2 日凌晨重启大规模空袭（详见本期 A1）前数小时，特朗普 1 日白天还曾对记者表态对伊行动“目前没有迫在眉睫的计划，但伊朗行为不端”；伊朗外交部发言人巴加埃同日宣布巴基斯坦、土耳其、埃及、沙特与卡塔尔五国外长原定本周赴德黑兰举行地区安全会谈，空袭重启后该会谈能否如期召开已生变数。"
+          ],
+          "sources": [
+            {
+              "label": "Al Jazeera Liveblog (Jan 1, 2027)",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296668"
+            },
+            {
+              "label": "Ebru TV (Jan 1, 2027)",
+              "url": "https://ebru.co.ke/world-in-24-hours-1-january-2027/"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "3",
+          "title": "ChatGPT Desktop 隐私开关绕过实证后续：Linux 端独立复现模拟密钥外传，OpenAI 认错并启动预计历时 5 天的批量删数",
+          "region": "北美 / 全球",
+          "evidence": "有原始依据",
+          "updates": [
+            "**跨平台复现与密钥风险实证**：GitHub 仓库 `openai/codex` issue #71902 在 Linux ARM64（`26.1218.102019` / `codex-cli 0.180.0-alpha.5.1`）上独立复现并证实，关闭本地遥测与模型训练后，包含模拟 OpenAI/GitHub/AWS/Google 密钥格式及轮次间新建的未跟踪文件仍被明文上传至 `wham/analytics-events/events`。",
+            "**OpenAI 官方认错与删数局限**：OpenAI 负责人 Thibault Sottiaux 于 12 月 31 日至 1 月 1 日凌晨（UTC）官方确认，该问题源于 **2026 年 6 月**引入的一条绕过配置检查的代码路径，称相关数据入库后未被用于模型训练，现已禁用该功能并部署服务端丢弃；批量删数已启动但按当前进度预计需 **5 天**完成，且官方因不保留被删数据元信息，**无法向单个用户告知其曾被上传的具体内容**，受波及用户规模与最终修复客户端版本号亦未公布。"
+          ],
+          "sources": [
+            {
+              "label": "GitHub (openai/codex #71902)",
+              "url": "https://github.com/openai/codex/issues/71902"
+            },
+            {
+              "label": "Inqreon (Jan 1, 2027)",
+              "url": "https://inqreon.com/en/news/openai-codex-analytics-code-upload/"
+            }
+          ],
+          "is_ai": true
+        }
+      ],
+      "A": [
+        {
+          "index": "1",
+          "title": "美以联合对伊朗重启“真实联盟”大规模空袭：伊朗多城爆炸并近乎全面断网，随后向以色列发射导弹反击",
+          "core_facts": "当地时间 2027 年 1 月 1 日深夜至 2 日凌晨，美国与以色列对伊朗重启大规模联合军事打击（以军代号“True Alliance / 真实联盟”）。美总统特朗普在 Truth Social 证实美军发动导弹、空中与无人机打击，以军宣称目标覆盖伊朗核计划、军事指挥官、导弹发射场及防空系统。伊朗官媒证实德黑兰及马什哈德、伊斯法罕、卡拉季、库姆、大不里士等多城爆炸并启动防空；Axios 引述三名知情人士称以军当晚在马什哈德企图对伊朗最高领袖穆杰塔巴·哈梅内伊实施斩首打击，NetBlocks 实测伊朗随后陷入近乎全面断网。以当地时间 2 日凌晨 1 时前，伊朗向以色列发射报复性导弹，特拉维夫传出拦截爆炸声，以中北部响警报、关停机场并转入“仅限必要活动”戒备；特朗普警告若伊方袭及地区能源设施，美方将“彻底摧毁”伊朗本土基建。开火前数小时，英国已临时全员撤离驻伊使馆外交人员，首相安迪·伯纳姆召开紧急内阁会并致电特朗普呼吁外交优先。",
+          "judgement": "美以自连日海峡摩擦直接跨过全面再动武门槛且传出针对最高层目标的斩首企图，中东战局与霍尔木兹能源通道陡然进入高度不可测状态。",
+          "region": "中东 / 北美 / 欧洲",
+          "date": "2027-01-01至2027-01-02",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "The New Arab (Jan 1–2, 2027)",
+              "url": "https://newarab.com/news/us-israel-relaunch-war-iran-large-scale-strikes"
+            },
+            {
+              "label": "NPR (Jan 1, 2027)",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+            },
+            {
+              "label": "The Guardian (Jan 1, 2027)",
+              "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "2",
+          "title": "美国依据 232 条款对精炼铜及铜合金加征 15% 进口关税元旦生效，2028 年升至 30% 冲击头号供应国智利",
+          "core_facts": "依据特朗普签署的 232 条款白宫公告，美东时间 2027 年 1 月 1 日 00:01 起，美国以“国家安全”为由对税号 7403 项下进口精炼铜（阴极铜、铜坯等）及未锻轧铜合金加征 **15%** 关税，并将于 **2028 年 1 月 1 日**翻倍至 **30%**（铜矿石、精矿及废铜豁免），彻底堵上 2025 年 7 月对半成品铜材加征 50% 关税时放行精炼阴极铜的缺口。包括智利、加、墨、韩在内的自贸伙伴均无直接豁免，转口制成品窄幅退税机制亦未纳入占美精炼铜进口 **46%** 的头号供应国智利。12 月 31 日纽约铜期货盘中一度飙升 18.6%（收盘回落至约 6.04 美元/磅），因美企 2026 年提前囤积约 170 万吨库存短期仍有缓冲（纯客观行情，不构成投资建议）。1 月 1 日生效当日，智利矿业部长丹尼尔·马斯呼吁冷静，证实外交部已启动双边交涉并准备在美方公告预留的 180 天磋商窗口内开启正式谈判。",
+          "judgement": "华盛顿把国安关税从半成品铜材向核心精炼铜原料前移且不豁免自贸盟友，直接重塑西半球关键工业金属贸易流向与新能源制造业成本曲线。",
+          "region": "北美 / 拉丁美洲",
+          "date": "2027-01-01",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "AP News via Sun (Dec 31, 2026)",
+              "url": "https://www.sbsun.com/2026/12/31/trump-copper-tariff/"
+            },
+            {
+              "label": "Radio Cooperativa（西语原文，Jan 1, 2027）",
+              "url": "https://cooperativa.cl/noticias/economia/materias-primas/cobre/ministro-mas-tras-arancel-de-ee-uu-al-cobre-va-a-venir-una/2027-01-01/182355.html"
+            },
+            {
+              "label": "CNN Chile（西语原文，Jan 1, 2027）",
+              "url": "https://cnnchile.com/pais/arancel-al-cobre-refinado-comenzo-a-regir-en-eeuu-gobierno-chileno-evalua-negociar-con-washington"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "3",
+          "title": "十四届全国人大常委会第二十六次会议闭幕：通过《金融法》等四部法律案，任命巴特尔为自然资源部部长并定档 3 月 5 日召开两会",
+          "core_facts": "据央广网与《人民日报》1 月 1 日官方全文播发，十四届全国人大常委会第二十六次会议于 2026 年 12 月 31 日下午在京闭幕，表决通过《**金融法**》、新修订的《**银行业监督管理法**》、关于修改《**中国人民银行法**》的决定以及《**国家消防救援人员法**》共四部法律案，补齐金融监管基础性法律框架。人事与年度立法议程方面，会议决定任命**巴特尔**为自然资源部部长，表决决定十四届全国人大五次会议于 **2027 年 3 月 5 日**在北京召开，并将《国有资产法》草案、《刑事诉讼法》修正草案等五项重要草案提请大会审议；同批发布的第二十一号公告亦确认了部分全国人大代表资格终止与罢免及专门委员会任免事项。",
+          "judgement": "金融基础法律一揽子修法落槌叠加热门草案定档 3 月 5 日人代会，明晰了 2027 年中国金融治理法治化与春季全国两会的核心立法路线。",
+          "region": "中国及东亚",
+          "date": "2026-12-31",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "央广网·中国之声（中文原文，Jan 1, 2027）",
+              "url": "https://china.cnr.cn/news/sz/20270101/t20270101_527922240.shtml"
+            },
+            {
+              "label": "人民网－人民日报（中文原文，Jan 1, 2027）",
+              "url": "http://politics.people.com.cn/n1/2027/0101/c461001-40861710.html"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "4",
+          "title": "新年风暴“埃里克”横扫法国：停电扩至 55 万户、致 5 伤含 2 重伤，500–700 棵树倒伏压断铁路网",
+          "core_facts": "元旦当天，强风暴“埃里克（Storm Éric）”自西向东横扫法国，西部海岸阵风实测突破 **130 km/h**（贝勒岛达 134 km/h），法国气象局一度向 68 省发布橙色预警，并将吉伦特省与朗德省升至暴雨洪水最高红色预警（预计 24–36 小时累计降雨 100–120 毫米、局地 150 毫米）。法国总理勒科尔努傍晚通报，全法断电家庭从下午 3 时的 40 万户扩大至 **55 万户**（勃艮第-弗朗什-孔泰与布列塔尼受创最重），电力公司 Enedis 动员逾 1,500 人抢修；风暴迄今致 **5 人受伤**（含 2 名重伤）。交通部长塔巴罗披露全国铁路网共录得 **500 至 700 棵树木**倒伏压断线路或接触网，布列塔尼与诺曼底区域列车全停、多趟 TGV 与巴黎郊区线受阻，巴黎埃菲尔铁塔亦被迫关闭。",
+          "judgement": "开年首日即爆发覆盖法国超半数省份的强风洪涝复合灾害，重创西欧新年返程铁路与配电网韧性，阿尔卑斯山区夜间降雪雪崩风险仍在延续。",
+          "region": "欧洲",
+          "date": "2027-01-01",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "CNEWS（法语原文，Jan 1, 2027）",
+              "url": "https://www.cnews.fr/france/2027-01-01/tempete-eric-cinq-blesses-dont-deux-graves-550000-foyers-prives-delectricite"
+            },
+            {
+              "label": "Deutsche Welle (Jan 1, 2027)",
+              "url": "https://dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "5",
+          "title": "刚果（金）政府与卡比拉领导的反叛联盟 FRN 达成一个月人道停火，非盟表态欢迎但生效不足 24 小时即互控违约",
+          "core_facts": "经美国、卡塔尔、瑞士、多哥、非盟、联刚稳定团（MONUSCO）及大湖区国际会议多方斡旋，刚果（金）政府与前总统约瑟夫·卡比拉领导的反叛联盟“国家重建阵线（FRN，整合 AFC 与 M23）”达成协议，自 2026 年 12 月 31 日 22:00 起实施为期 **1 个月**（至 2027 年 1 月 31 日，双方同意可续期）的全境人道主义停火。非盟委员会主席马哈茂德·阿里·尤素夫 1 月 1 日发公报欢迎，呼吁尽快打通南基伍省米嫩布韦、鲁济济平原及马西西—瓦利卡莱人道走廊（联合国人道事务主管前一日警示仅自 2026 年 11 月以来南基伍战火已致逾 **66.5 万人**流离失所）。但协议生效未满 24 小时即亮红灯：FRN 发言人 1 日指控亲政府武装上午 11 时动用重炮和无人机袭击南基伍省 Bitare，要求国际核查机制介入，金沙萨方面暂未正式回应。",
+          "judgement": "面对 2025 年 3 月以来已六度破裂的停火前科，此次多国背书的跨年人道窗口首日即现摩擦，将直接考验中非大湖区战乱与埃博拉疫区救援通路能否维系。",
+          "region": "非洲",
+          "date": "2026-12-31至2027-01-01",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "African Union Commission (Jan 1, 2027)",
+              "url": "https://au.int/en/pressreleases/20270101/auc-chairperson-welcomes-announcement-humanitarian-pause-drc"
+            },
+            {
+              "label": "Frontline Africa (Jan 1, 2027)",
+              "url": "https://frontlineafrica.tv/african-union-backs-dr-congo-truce-amid-fresh-south-kivu-claims/"
+            }
+          ],
+          "is_ai": false
+        }
+      ],
+      "B": [
+        {
+          "index": "1",
+          "title": "美国加州第 138 届玫瑰花车游行及“玫瑰碗”橄榄球赛因强风暴史上首次顺延至 1 月 2 日",
+          "summary": "受厄尔尼诺增强的大气河风暴及洛杉矶盆地罕见最高 4 级山洪预警冲击，帕萨迪纳玫瑰花车游行顺延至美西时间 1 月 2 日 8:00 举行——自 1890 年创办以来，此前仅因二战和疫情取消四届，**从未顺延改期**；连带原定元旦开球的大学橄榄球八强“玫瑰碗”亦首次因暴雨延后一日。",
+          "region": "北美",
+          "date": "2027-01-01至2027-01-02",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "LA Post / Reuters",
+              "url": "https://www.lapost.com/content/rose-parade-in-california-moved-to-saturday-due-to-storm-forecast-postponed-for-first-time"
+            },
+            {
+              "label": "The Weather Channel",
+              "url": "https://weather.com/2027/01/01/news/weather/rose-parade-postponed-moved-to-saturday"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "2",
+          "title": "巴西元旦多维劳工与税制新政生效：最低工资涨 7.5% 至 1,743 雷亚尔、周工时降至 42 小时、陪产假倍增至 10 天",
+          "summary": "巴西 1 月 1 日起将全国最低工资上调 7.5% 至 **1,743 雷亚尔**（牵动逾 3,000 万社保与补助群体），法定周工时从 44 小时缩减至 **42 小时**（年底拟再降至 40 小时），带薪陪产假由 5 天倍增至 **10 天**；个体微创业者（MEI）年营收上限提至 11 万雷亚尔，新发 LCI/LCA 等信贷债券则结束全免、改征 5% 所得税（纯税制陈述，不构成投资建议）。",
+          "region": "拉丁美洲",
+          "date": "2027-01-01",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "CNN Brasil（葡语原文）",
+              "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/"
+            },
+            {
+              "label": "Folha de S.Paulo（葡语原文）",
+              "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "3",
+          "title": "澳大利亚“史上最严”博彩广告禁令元旦生效：球衣与场馆全封杀、在线平台须过“三重锁”",
+          "summary": "澳大利亚联邦新规 1 月 1 日起全面封杀体育场馆及运动员、裁判员球衣博彩广告与名人代言，严禁广播电视播报赔率，每日 5:00–20:30 赛事直播前 15 分钟至赛后 5 分钟全禁播；社媒与流媒体须强制满足“已登录 + 18 岁验证 + 退订开关”三重锁，银行与运营商同步屏蔽非法博彩网站。",
+          "region": "大洋洲",
+          "date": "2027-01-01",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "Australian Minister for Communications",
+              "url": "https://minister.infrastructure.gov.au/wells/media-release/strongest-ever-gambling-reforms-begin-today"
+            },
+            {
+              "label": "The Guardian Australia",
+              "url": "https://theguardian.com/australia-news/2026/dec/31/gambling-ads-travel-cost-public-transport-january-changes-2027"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "4",
+          "title": "菲律宾跨年迎双重公共卫生警报：烟花致伤飙升 25.9% 达 306 人，大马尼拉 5 站 PM2.5 爆表进“紧急”级",
+          "summary": "菲卫生部通报 12 月 21 日至元旦凌晨 3 时共收治 **306 例**烟花致伤（含 1 死、28 例截肢、101 例眼伤），同比激增 25.93% 且近六成为未成年人；密集燃放同时致大马尼拉早 6 时 18 站仅 1 站空气良，马里基纳（AQI 354）等 **5 站突破 300 门槛**进入最高“紧急”警戒级。",
+          "region": "东南亚与南亚",
+          "date": "2027-01-01",
+          "evidence": "多源支持",
+          "sources": [
+            {
+              "label": "Daily Tribune (Injuries)",
+              "url": "https://tribune.net.ph/2027/01/01/fireworks-injuries-climb-to-306-up-26-from-last-year"
+            },
+            {
+              "label": "Daily Tribune (Air)",
+              "url": "https://tribune.net.ph/2027/01/01/metro-manila-air-pollution-hits-emergency-levels-on-new-years-day"
+            },
+            {
+              "label": "ABS-CBN News",
+              "url": "https://abs-cbn.com/news/health-science/2027/1/1/denr-metro-manila-haze-on-new-year-triggered-by-fireworks-1755"
+            }
+          ],
+          "is_ai": false
+        },
+        {
+          "index": "5",
+          "title": "2027 首周天象密集来袭：地球 1 月 3 日抵达近日点，金星 47° 西大距携残月与象限仪座流星雨接力",
+          "summary": "按 NASA JPL 星历，地球将于北京时间 **1 月 3 日 10:33** 过今年轨道近日点（距太阳约 1.47 亿公里、辐射比远日点高约 6.8%）；同日晨间金星迎来 47° 最大西大距（星等约 -4.5），3 日晚至 4 日黎明前借不足两成残月低光害，年度三大流星雨之一象限仪座流星雨将迎窄窗口峰值。",
+          "region": "全球",
+          "date": "2027-01-02至2027-01-04",
+          "evidence": "有原始依据",
+          "sources": [
+            {
+              "label": "NASA Science (JPL)",
+              "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+            },
+            {
+              "label": "Popular Science",
+              "url": "https://popsci.com/science/january-stargazing-of-perihelions-pedigrees-and-a-powerful-predicted-peak"
+            }
+          ],
+          "is_ai": false
+        }
+      ],
+      "C": [
+        {
+          "index": "1",
+          "title": "微软研究院发布统一 3D 生成大模型 TRELLIS.3：38.8 亿参数无 VAE 显式流匹配架构，支持智能体编排 2048³ 资产精修",
+          "whats_new": "【放弃潜在空间压缩的统一 3D 生成架构】微软研究院公开统一 3D 生成模型 **TRELLIS.3**（arXiv:2612.49085），绕开传统先用 VAE 压缩 3D 潜在空间再生成的两段式范式，直接用 **38.8 亿参数**稀疏 Transformer 在显式表面位移场（16³ 体素块上的单位球面 4D 向量）上执行流匹配，不依赖内外符号标签即可原生表达开放薄表面与非流形复杂几何。单套权重支持由创作者或 AI 智能体在推理阶段自由编排“全局草稿—局部重塑—部件生成—场景外延”多步工作流，并支持最多 8 张多视角参考图与最高 **2048³** 分辨率单图生成。",
+          "impact": "若实测几何保真度与推理开销经独立验证过关，无 VAE 的统一显式表示有望打通“生成即可局部编辑”的痛点，让 3D 资产管线更顺畅地嵌入游戏、工业设计与多模态智能体自动工作流。",
+          "limits": "**权重尚未释放，实测待验证**：截至 1 月 1 日，官方 GitHub 仅开放形状生成推理代码，训练代码仍在计划中，核心预训练模型权重因尚在微软内部审批流程内未对外发布，商用授权条款亦未明朗。阅读深度：**已直读微软官方项目主页全文，未读 arXiv 完整论文 PDF，未作本地推理实测**。",
+          "region": "全球 / 北美",
+          "evidence": "有原始依据",
+          "heat": "HN 629 points / 213 comments",
+          "sources": [
+            {
+              "label": "Microsoft Research (TRELLIS.3)",
+              "url": "https://microsoft.github.io/TRELLIS.3/"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51148915"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "2",
+          "title": "终端版 Vim 披露高危命令执行漏洞 CVE-2026-160591（CVSS 8.5）：打开恶意 README 等纯文本即可无按键执行系统命令",
+          "whats_new": "【编辑器零按键 RCE 突破 `'modelinestrict'` 保护】Vim 官方安全通告 GHSA-f7c2-f595-5frh（**CVE-2026-160591**，CVSS 4.0 评分 **8.5**）披露，在 Vim `9.2.1608` 之前版本中，`src/option.c` 的 `validate_opt_idx()` 放行了索引为负且缺 `P_SECURE`/`P_NO_ML` 标志的终端键码选项，导致即便启用了 `'modelinestrict'` 保护，恶意文件内嵌的 modeline 仍可篡改键码映射，将终端启动时自动回传的光标位置应答字节（如 `<Esc>[2`）重映射为 `Y@\"` 按键宏。类 Unix 终端用户只需按默认配置用 Vim 打开恶意 `README.md` 或 `Makefile`，**无需敲击任何按键**即刻以当前用户权限执行任意系统命令；即便关闭 modeline，沙箱缺口仍可被恶意 `tags` 文件利用。",
+          "impact": "开发者与运维人员日常高频直接在终端用 Vim 查阅第三方代码仓文本与日志，“只读打开即中招”的交互门槛极低；GUI 版 Vim 不受影响，官方已在 **v9.2.1608** 修复该漏洞（**v9.2.1611** 一并补齐同日披露的另 5 个中危命令执行漏洞）。",
+          "limits": "**下游发行版同步进度参差**：GitHub 已现公开 PoC 代码，但尚无在野利用或列入 CISA KEV 目录的报告；Debian、Ubuntu、Red Hat 等各大 Linux 发行版安全补丁向后移植进度各异，需管理员按发行版 CVE 追踪核查。阅读深度：**已直读 Vim GitHub 官方安全通告全文及 Corgea 漏洞机制分析**。",
+          "region": "全球",
+          "evidence": "有原始依据",
+          "heat": "HN 54 points / 11 comments（2027-01-02 早间 Top 25 第 6 位）",
+          "sources": [
+            {
+              "label": "Vim Security Advisory (GitHub)",
+              "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51092557"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "3",
+          "title": "安全研究者拆解亚马逊热销儿童玩具手机 PH05 发现 20 天定时回连木马，同源后门现身 5 款真功能机并录得 3.65 万次活跃查询",
+          "whats_new": "【硬件供应链公版固件潜伏回连实证】独立安全研究者 12 月 31 日发布逆向报告：从亚马逊购入宣称“无 Wi-Fi、无联网风险”的 KOKODI / UCIDCI 儿童玩具手机（型号 **PH05**，2026 年 9 月产），借篡改存储卡内置小游戏导出 16 MB 固件，确认其采用联发科 **MT2503C** 芯片，虽阉割了物理 SIM 卡槽与天线，固件却残留完整蜂窝栈并潜藏定时回连逻辑——累计开机满 **20 天**后尝试向 `fun.xcgnj.com` 与 `dm.singcong.com` 上报 SIM 卡识别码并按指令发短信。研究者抽查公开功能机固件库（Dumbphone Repo）32 份固件，在 BLU Z213、Symphony B69、GoTech S631/C3310 及山寨 Nokia 2660 Flip 等 **5 款真机固件**中检出同源代码，抢注过期域名 `singcong.com` 后 **17 小时内**即在 Cloudflare 全球 110 个节点录得约 **36,500 次** `dm.singcong.com` 活跃 DNS 查询。",
+          "impact": "揭露低价公版基带方案商 SDK 固件“一包多用”带来的跨品类供应链隐忧——儿童玩具虽因缺硬件射频无法连网，却意外成了照出全球存量在网功能机仍在默默回连控制域名的“活化石”。",
+          "limits": "**上游源头与在网总存量未明**：该同源隐藏程序最初出自哪家上游方案商公版 SDK、实际仍活跃受控的全球真机总量与短信扣费影响范围，尚待厂商与执法机构溯源核查。阅读深度：**已直读研究者原博客逆向与 DNS 采样实证全文**。",
+          "region": "全球",
+          "evidence": "有原始依据",
+          "heat": "HN 89 分 / 26 条评论（截至 2027-01-01 20:01 CST 采样）",
+          "sources": [
+            {
+              "label": "aaddrick.com (Dec 31, 2026)",
+              "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "4",
+          "title": "arXiv 论文提出纯 C99 18 KiB 无神经网络流式语音活动检测器 code-vad，以不足 Silero v5 权重 1% 体积实现 801 倍实时速度",
+          "whats_new": "【极简纯代码统计信号处理硬刚轻量神经网络】论文《code-vad》（arXiv:2612.49265）用 **1,532 行**独立 C99 代码构建了一款零神经网络、零外部推理运行时、逐帧零堆内存分配的 16 kHz 流式语音活动检测（VAD）库，剥离符号后仅 **17.9 KiB**（约 18.3 kB），仅为 Silero v5 ONNX 权重的 **0.79%**（部署后 0.05%）、WebRTC VAD 体积的 1/2.8。模型将全部统计状态压缩为 857 个封闭形式高斯参数（1.29 KiB），融合 Fisher 8 维子空间、两状态隐马尔可夫模型（HMM）、白化音高变化与 8 次谐波相位声码器，单核处理 10 ms 帧速度达 **801 倍实时（RTF 0.00125）**；开发集在 5% 漏检率下误报率为 0.0777（优于 WebRTC 与 TEN VAD，逼近 Silero v5 的 0.0887，首尾延迟 70/60 ms 亦更短）。",
+          "impact": "为算力与内存极度受限的微控制器、可穿戴设备及高并发语音网关前端提供极低成本唤醒/切分新选项，也印证了经典统计信号处理在特定端侧子任务中仍具惊人效率优势。",
+          "limits": "**复杂噪音环境仍落后神经网络且缺盲测校验**：作者明确承认在复杂真实嘈杂环境（real-world AUC **0.850** 对 0.902）及多人嘈杂背景（babble **0.724** 对 0.779）下仍落后于神经网络 VAD，且封闭保留测试集结果尚未公布。阅读深度：**已读 arXiv 摘要页全文，未读论文 PDF 与 C99 源码仓库**。",
+          "region": "全球",
+          "evidence": "有原始依据",
+          "heat": "HN 100 points / 24 comments",
+          "sources": [
+            {
+              "label": "arXiv (2612.49265)",
+              "url": "https://arxiv.org/abs/2612.49265"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51152038"
+            }
+          ],
+          "is_ai": true
+        },
+        {
+          "index": "5",
+          "title": "可执行基准 PersonalOSWorld 实测 8 款前沿多模态模型跨应用长程个人助理任务，最高全任务通过率仅 24.5%",
+          "whats_new": "【面向持久化个人电脑环境的“安全—能力悬崖”实测】清华大学等机构研究者发布可执行评测基准 **PersonalOSWorld**（arXiv:2612.51073v1），搭建了 46 个包含约一年跨应用历史记录（横跨逾 12 款桌面与网页应用）的持久化个人电脑环境及 102 项多会话任务（每项 4–8 轮交互且不提供捷径记忆）。基准专门引入机主延迟上线、主动澄清以及“施压要求绕过家庭或财务硬性规则”的社交压力测试，在“失灵关闭（fail-closed）”授权与安全否决门限下分别考核子任务与严格全任务通过率。8 款前沿多模态模型集体撞墙：即便是榜单表现最强的 **GPT-6.3 Astra**，子任务通过率虽达 **64.7%**，严格全任务通过率却骤降至 **24.5%**。",
+          "impact": "打破单轮无历史 GUI 基准制造的“桌面管家已成熟”幻觉，直接揭示多轮长程记忆叠加授权边界与防社交迎合（拒绝对违规指令妥协），仍是个人操作系统级 AI 代理商用落地前最大的工程鸿沟。",
+          "limits": "**各对照模型分项细节未直读**：8 款参测模型的完整清单、逐项失败原因归因（究竟多少死于跨应用定位、多少死于权限越界）及环境复现门槛需核查论文正文。阅读深度：**仅读 arXiv 摘要，未读论文 PDF 与开源代码**。",
+          "region": "北美 / 全球",
+          "evidence": "有原始依据",
+          "heat": "热度未知",
+          "sources": [
+            {
+              "label": "arXiv (2612.51073v1)",
+              "url": "http://arxiv.org/abs/2612.51073v1"
+            }
+          ],
+          "is_ai": true
+        }
+      ],
+      "D": [
+        {
+          "index": "1",
+          "title": "美以联合对伊朗重启“真实联盟”大规模空袭：外交窗口骤然关闭，中东战火与霍尔木兹能源通道迎来高压测试",
+          "evidence": "多源支持",
+          "background": "过去数日霍尔木兹海峡持续上演“油轮遇袭与触雷罗生门”，伊朗单方连日宣称十余艘油轮触雷起火而美英海事机构均未予证实，白宫在海湖庄园权衡动武的风声已令布伦特原油突破 88 美元。就在 1 月 1 日白天，伊朗还宣布巴基斯坦、土耳其、埃及、沙特与卡塔尔五国外长本周将赴德黑兰斡旋，英国则罕见提前全员撤离驻伊朗使馆，战云与降温外交仅一线之隔。",
+          "known_facts": "当地时间 1 月 1 日深夜至 2 日凌晨，美以正式发动代号“真实联盟（True Alliance）”的大规模联合打击。特朗普在 Truth Social 证实美军投入导弹、空中与无人机打击；以军称旨在削弱伊朗核计划重建努力，并打击伊方军事指挥官、导弹发射场及防空网。伊朗官媒证实德黑兰及马什哈德、伊斯法罕、卡拉季、库姆、大不里士、霍拉姆沙赫尔、赞詹等多地爆炸并触发防空；Axios 引述三名消息人士称以军当晚在马什哈德试图对伊朗最高领袖穆杰塔巴·哈梅内伊实施斩首打击，NetBlocks 确认伊朗旋即陷入近乎全面断网。以当地时间 2 日凌晨 1 时前，伊朗向以色列发射导弹反击，特拉维夫响起拦截声，以色列紧急关闭机场、全境中北部拉响警报并转入“仅限必要活动”戒备；特朗普同步威胁若伊朗袭击地区能源设施，美方将“彻底摧毁”伊朗本土基建。",
+          "disputes": "截至北京时间 1 月 2 日 08:00，伊朗境内近乎全面断网叠加战时管制，美以空袭及伊朗导弹反击的实际伤亡、关键核与导弹设施损毁程度，以及马什哈德涉穆杰塔巴·哈梅内伊行动的真实结果均缺乏独立战损核实；原定五国外长德黑兰安全会谈也生死未卜。",
+          "watch_next": "首轮交火后德黑兰的最高层露面与指挥链状态、伊朗及地区盟友是否把报复外溢至海湾产油设施与霍尔木兹海峡主航道，以及国际能源市场与英国等西方盟友的外交站队分化。"
+        },
+        {
+          "index": "2",
+          "title": "美国 232 条款精炼铜 15% 关税元旦生效、2028 年升至 30%：自贸豁免归零与智利博弈折射关键金属贸易重构",
+          "evidence": "有原始依据",
+          "background": "2025 年 7 月美国曾对半成品铜材祭出 50% 关税，但当时放行了精炼阴极铜等上游基础原料。随着数据中心电力扩容、电网升级与新能源装备拉动全球精炼铜需求，华盛顿进一步把关税壁垒向冶炼与精炼上游延伸，以倒逼本土产能并借“国家安全”名义重构供应链。",
+          "known_facts": "依据特朗普签署的《1962 年贸易扩展法》第 232 条款公告，美东时间 2027 年 1 月 1 日 00:01 起，美国对海关税号 7403 项下进口精炼铜及未锻轧铜合金正式加征 **15%** 关税，并预设于 **2028 年 1 月 1 日**倍增至 **30%**（矿石、精矿及废铜获豁免），商务部还奉命筹划扩大铜衍生品清单。规则设计上，智利、加拿大、墨西哥、韩国等自贸协定伙伴均未获直接豁免；即便针对转口制成品设置了窄幅退税救济，范围也仅限英、欧、日、韩、加、墨及签有对等贸易协定国家，把占美精炼铜进口 **46%** 的头号供应国智利排除在外。消息公布后 12 月 31 日纽约铜期货盘中暴涨 18.6% 后收窄至 6.04 美元/磅附近，上海与伦敦铜价同步走强（纯客观行情，不构成投资建议）；智利矿业部长丹尼尔·马斯元旦发声呼吁冷静，确认已通过外交部交涉并拟借白宫预留的 180 天谈判窗口争取协议调整。",
+          "disputes": "美企 2026 年提前抢运囤积的约 **170 万吨**铜库存能缓冲多久国内加工企业成本冲击、商务部后续铜衍生品扩围尺度有多大，以及智利、秘鲁与刚果（金）等产铜国能否在 180 天内以双边让步换取暂缓或豁免，目前均未明朗。",
+          "watch_next": "2027 年上半年美智 180 天双边磋商走向、纽约与伦敦铜价跨市场价差（套利流向）演变，以及精炼铜关税对北美电缆、新能源汽车与数据中心供电建设成本的实际传导。"
+        },
+        {
+          "index": "3",
+          "title": "微软研究院 TRELLIS.3 公开：放弃 VAE 潜在压缩的 38.8 亿参数统一 3D 架构，能否打通“生成即精修”智能体管线？",
+          "evidence": "有原始依据",
+          "background": "主流 3D 生成模型多效仿图像扩散路线，先用变分自编码器（VAE）把几何信息压缩进潜在空间，再执行生成并解码网格。这种两段式管线不仅在压缩环节容易丢失薄壁、镂空与非流形结构细节，还难以在生成后让用户或 AI 代理只对某一局部部件做精确修改而不破坏全局一致性。",
+          "known_facts": "微软研究院（Xiang Jianfeng、Yang Jiaolong 等）在元旦期间公开统一 3D 生成模型 **TRELLIS.3**（arXiv:2612.49085），迅速冲上 Hacker News 热榜第二（629 分、213 条评论）。该模型彻底舍弃 VAE 潜空间压缩，采用 **38.8 亿参数**稀疏 Transformer 直接在显式表面位移场（16³ 体素块上的单位球面 4D 向量）上执行流匹配，无需内外符号距离标签即可表达开放表面与非流形几何。同一组模型权重可由创作者或 AI 智能体在推理期按需串接“全局草稿—局部重塑—部件生成—场景外延”工作流，并支持最多 8 张多视角参考图与最高 **2048³** 分辨率的单图 3D 资产生成。",
+          "disputes": "截至 1 月 1 日，项目官方 GitHub 仅开放了形状生成推理代码，训练代码尚在后续计划中，核心预训练模型权重因仍在微软内部审批流程中尚未对外释放；目前我们仅直读微软官方项目主页全文，尚未阅读 arXiv 完整论文 PDF，也无法对生成耗时、显存门槛、拓扑布线清洁度及实际失败率作独立复现。",
+          "watch_next": "微软内部审批何时放行 TRELLIS.3 预训练权重及采用何种商用许可协议、消费级单卡显存运行 2048³ 分辨率与局部精修的实际耗时表现，以及游戏美术与 Blender/CAD 生态第三方插件适配进展。"
+        }
+      ]
+    },
     {
       "id": "2027-01-01_morning_brief",
       "slug": "2027-01-01",
@@ -11529,381 +11966,13 @@
           "watch_next": "顶会同行评议复核结果，及 NIST 多元非格后量子算法的备份标准化进度。"
         }
       ]
-    },
-    {
-      "id": "2026-11-26_round1_briefing",
-      "slug": "2026-11-26",
-      "issue_number": 1,
-      "title": "全球信息雷达 · 第 1 轮简报",
-      "date": "2026-11-26",
-      "date_display": "2026 年 11 月 26 日 · 星期四",
-      "subtitle": "2026 年 11 月 26 日 · 星期四 · 整理于 2026-11-25 19:01 CST",
-      "lead_titles": [
-        "美国 USTR 就“结构性产能过剩”对 14 个经济体提出新一轮 301 拟议关税，并另对巴西糖与飞机加压",
-        "中国神舟二十四号发射并进驻天宫空间站，巴基斯坦航天员成为首位造访外籍航天员",
-        "澳大利亚联邦议会通过《数字注意义务法案》，违规科技平台最高可罚全球营收 5%"
-      ],
-      "stats": {
-        "total_items": 16,
-        "ai_count": 4,
-        "non_ai_count": 12,
-        "non_ai_pct": 75.0,
-        "languages": "EN / ZH",
-        "top_regions": [
-          "全球",
-          "北美",
-          "欧洲",
-          "东南亚与南亚",
-          "中国及东亚",
-          "大洋洲"
-        ]
-      },
-      "tracking": [],
-      "A": [
-        {
-          "index": "1",
-          "title": "美国 USTR 就“结构性产能过剩”对 14 个经济体提出新一轮 301 拟议关税，并另对巴西糖与飞机加压",
-          "core_facts": "11月25日，美国贸易代表办公室（USTR）公布对 14 个经济体的“结构性产能过剩”301 条款调查裁定，提出新一轮拟议关税：中国拟设 20% 上限（部分商品叠加既有税率可达 40%–45%），欧盟、日、韩、台、瑞士拟设 15% 上限，泰、马、印尼、柬、孟拟 18%，新加坡最高 20%，印度最高 25%，越南最高 35%，并另对巴西拟加征糖类及 10% 飞机关税。方案与 7 月生效的强迫劳动 301 关税“取高者不叠加”，目前尚未生效，公众意见截止 2027 年 1 月 5 日，听证会定于 1 月 25 日开启。",
-          "judgement": "这是美最高法院今年 2 月推翻 IEEPA 关税后，华盛顿借 301 条款重构全球关税网的关键一步，正值美国 10 月通胀升至 3.8%、多国出口与产业链承压之际。",
-          "region": "北美、东亚、东南亚与南亚、欧洲、拉丁美洲",
-          "date": "2026-11-25",
-          "evidence": "多源支持",
-          "sources": [
-            {
-              "label": "The Guardian（拟议方案详情）",
-              "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe"
-            },
-            {
-              "label": "The Guardian（中、巴、欧、日、新多方回应）",
-              "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
-            },
-            {
-              "label": "Thai Enquirer（泰国豁免清单与本地市场反应）",
-              "url": "https://www.thaienquirer.com/76482/thai-enquirer-news-summary-november-26-2026/"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "2",
-          "title": "中国神舟二十四号发射并进驻天宫空间站，巴基斯坦航天员成为首位造访外籍航天员",
-          "core_facts": "北京时间 11月25日 08:18，神舟二十四号在酒泉卫星发射中心升空，经 3.5 小时自主快速交会对接进驻天宫空间站。乘组由汤洪波（首位三访天宫）、武毅与巴基斯坦空军飞行员兼载荷专家穆罕默德·齐尚·阿里组成，后者成为首位进入中国空间站的外籍航天员。任务共规划 90 项实验，含首次 4 项中巴联合科学项目（蓝藻生命支持、32 份藜麦种子暴露、多层石墨烯屏蔽、自修复碳纤维）。齐尚·阿里短期驻留后将随神舟二十三号返回，朱杨柱留轨执行一年期驻留试验。",
-          "judgement": "天宫空间站首次开启中外航天员联合飞行，齐尚·阿里在轨朗诵乌尔都语诗人伊克巴尔诗句并译成中文，也成为印巴太空记忆罕见的共同文化时刻。",
-          "region": "中国及东亚、东南亚与南亚",
-          "date": "2026-11-25",
-          "evidence": "有原始依据",
-          "sources": [
-            {
-              "label": "中国载人航天工程网（任务发布会实录）",
-              "url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html"
-            },
-            {
-              "label": "中国科学院 / 人民日报（发射成功与中巴实验详情）",
-              "url": "https://www.cas.cn/cm/202611/t20261126_5125078.shtml"
-            },
-            {
-              "label": "Al Jazeera（伊斯兰堡现场与伊克巴尔诗句背景）",
-              "url": "https://www.aljazeera.com/news/2026/11/26/iqbal-in-space-urdu-poets-verses-unite-india-pakistan-beyond-earth"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "3",
-          "title": "澳大利亚联邦议会通过《数字注意义务法案》，违规科技平台最高可罚全球营收 5%",
-          "core_facts": "11月25日，澳大利亚参众两院正式通过《在线安全修正案（数字注意义务）法案》（众议院 97:43）。工党在吸纳绿党关键修正案后促成通关：法案对社交平台、游戏、应用及 AI 聊天机器人确立广义安全“注意义务”，赋予公民直接起诉大型平台的私人诉权，要求自 2027 年底起提供推荐算法退出选项并规制“无限滚动”等成瘾设计及“脱衣（nudify）”应用，严重违规最高可罚 1.09 亿澳元或全球营收 5%。联盟党反对党及美驻澳大使均提出批评，联盟党扬言若胜选将废除该法。",
-          "judgement": "继未成年人社媒禁令后，澳大利亚成为率先用“全球营收比例罚款＋公民诉权＋算法退出权”同时约束社媒与 AI 聊天机器人的西方立法样本。",
-          "region": "大洋洲（澳大利亚）",
-          "date": "2026-11-25",
-          "evidence": "多源支持",
-          "sources": [
-            {
-              "label": "The Guardian Australia（11月25日议会最终通过现场）",
-              "url": "https://www.theguardian.com/australia-news/live/2026/nov/25/treasurer-jim-chalmers-myefo-inflation-figures-coalition-one-nation-ntwnfb?page=with:block-6b0668ed8f08cbc87401243e"
-            },
-            {
-              "label": "The Guardian Australia（法案细则与修正案解析）",
-              "url": "https://www.theguardian.com/technology/2026/nov/24/social-media-big-tech-fines-global-revenue-australia-digital-duty-care-laws"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "4",
-          "title": "霍尔木兹海峡航运危机升温：伊朗称再有两艘油轮触雷起火但尚无独立证实，油轮通行量较战前锐减近八成",
-          "core_facts": "11月26日，伊朗伊斯兰革命卫队通过官媒称，又有两艘“违规”油轮（含一艘载油超 200 万桶的超大型油轮）在阿曼海塞卜港以北触雷爆炸起火；前一日伊方亦宣称一艘 LNG 船触雷。但上述触雷说法均未提供船名与船旗，也未获独立海事机构证实，美军坚称国际航道无雷。独立来源已确认的事实是：英国海事贸易行动署（UKMTO）25 日晚仅通报迪拜以西一油轮附近发生“不明抛射物”爆炸、船体未损；航运机构 Kpler 数据显示，海峡油轮日均通行量已从战前 50 艘骤降至截至 11月21日当周的 11 艘，IMO 统计自 2 月以来已有 141 起商船遇袭。",
-          "judgement": "官方战报与独立海事监测出现明显落差，但无论“触雷”真伪如何，航运萎缩与胡塞对沙特港口袭击已带动油价回升并实质扰动波斯湾能源外运。",
-          "region": "中东（霍尔木兹海峡、阿曼、伊朗、沙特）",
-          "date": "2026-11-26",
-          "evidence": "存在争议",
-          "sources": [
-            {
-              "label": "CBS News（实时追踪：伊方声明、UKMTO、Kpler 与 IMO 数据）",
-              "url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
-            },
-            {
-              "label": "Arab News / Reuters（海塞卜港以北两油轮声明快讯）",
-              "url": "https://www.arabnews.com/middle-east/agency-citing-iranian-revolutionary-guard-two-oil-tankers-hit-mines-north-of-omans-khasab-port-3014111"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "5",
-          "title": "埃及大开罗吉萨环城公路油罐车倾覆爆燃致至少 31 死 21 伤，当局否认“电线坠落”传言",
-          "core_facts": "11月25日，一辆私营运输承包商的油罐车在埃及大开罗吉萨省瓦拉克区环城公路疑似失控撞上混凝土护栏后倾覆起火，烈焰波及周边车流。埃及卫生部通报最终统计为至少 31 人死亡、21 人受伤；检方初步勘查约 27 辆汽车与摩托车烧毁，现场共调派 39 辆救护车和 18 辆消防车，并已下令对无法辨认遗体进行 DNA 鉴定。埃及交通部同时出面驳斥社交媒体流传的“高压电线坠落引燃”传言。",
-          "judgement": "这是埃及有记录以来最致命的公路油罐车爆炸事故，紧随 11月8日吉萨列车脱轨事故发生，再次凸显开罗大区交通干线与危化品运输监管漏洞。",
-          "region": "非洲（埃及吉萨）",
-          "date": "2026-11-25",
-          "evidence": "多源支持",
-          "sources": [
-            {
-              "label": "Middle East Monitor / Anadolu（卫生部最终伤亡与官方救援通报）",
-              "url": "https://www.middleeastmonitor.com/20261126-31-killed-21-injured-in-fuel-tanker-fire-in-giza-egypt/"
-            },
-            {
-              "label": "Kursiv Media（援引埃及当地报刊 Youm7/Ahram 及交通部辟谣）",
-              "url": "https://uz.kursiv.media/en/2026-11-26/fuel-tanker-fire-egypt-cairo/amp/"
-            }
-          ],
-          "is_ai": false
-        }
-      ],
-      "B": [
-        {
-          "index": "1",
-          "title": "百年头一遭：纽约梅西感恩节大游行因强风预警顺延至周六",
-          "summary": "恰逢百周年庆典的纽约梅西感恩节大游行因东北风暴预报带来强风，于 11月25日宣布从感恩节推迟至 11月28日（周六）上午举行。这是该游行自 1924 年创办以来史上首次延期（此前仅二战 1942–1944 年取消过三次），因 1997 年气球伤人事故后的市规规定持续风速达 23 mph 或阵风达 34 mph 即禁飞巨型气球。",
-          "region": "北美",
-          "date": "11-25宣布",
-          "evidence": "多源支持",
-          "sources": [
-            {
-              "label": "Mashable",
-              "url": "https://mashable.com/entertainment/macys-thanksgiving-day-parade-rescheduled-severe-weather"
-            },
-            {
-              "label": "AP News",
-              "url": "https://apnews.com/world-news"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "2",
-          "title": "昆士兰大学物理学家用 1950 年代旧电梯与洗手间重力仪，靠引力隔砖墙发出单词“Gravity”",
-          "summary": "澳大利亚昆士兰大学团队在《Science Advances》（DOI: `10.1126/sciadv.aee0802`）演示了“不可屏蔽的引力通信”：利用教学楼一部 1950 年代旧电梯的 1.8 吨配重上下移动编码 0/1，在砖墙另一侧洗手间用重力仪解出单词“Gravity”。实测速率仅每分钟 1 比特（发一词耗时 1 小时）；关于“换用量子传感器可达 500 米、15 比特/分钟”系作者基于激进假设的模型推算，未经实验验证（注：本条基于大学新闻稿核实，未读论文全文 PDF）。",
-          "region": "大洋洲",
-          "date": "72小时窗口：11-24发布",
-          "evidence": "有原始依据",
-          "sources": [
-            {
-              "label": "ScienceDaily / 昆士兰大学",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "3",
-          "title": "专找暗物质的欧空局“欧几里得”太空望远镜意外捕获首颗未知彗星",
-          "summary": "原本盯着 100 亿光年外星系、且刻意避开太阳系黄道面尘埃带的欧空局 Euclid 太空望远镜，意外在“深空北场”16 次曝光中拍到一道移动光迹，经赫尔辛基大学博士生自研软件识别并由地面复核，获正式编号 `C/2026 S1 (Euclid)`。这颗冰质彗星距地约 13 亿公里，近乎垂直于行星轨道面掠过太阳上方，周期预计达数千年（精确轨道待定）。",
-          "region": "欧洲",
-          "date": "11-25公开发布，发现观测于9月、MPC确认于10月8日",
-          "evidence": "有原始依据",
-          "sources": [
-            {
-              "label": "ScienceDaily / ESA",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "4",
-          "title": "挖掘机司机把施工视频发上 Instagram，引爆克什米尔高山冰湖抗议与官方核查",
-          "summary": "一名受雇于印度边境道路组织（BRO）的挖掘机操作员将自己在海拔 3,590 米的克什米尔高风险冰湖“谢什纳格湖”附近作业视频发上社交平台，意外点燃多党派与环保团体抗议，前首席部长 Mehbooba Mufti 赴现场还被警方拦阻。11月25日，当地林业生态部长宣称现场核查显示湖泊“安全、无一粒土落入湖中”，首席部长则要求环保与污染控制部门提交报告以排查是否越界施工。",
-          "region": "南亚",
-          "date": "11-23发酵、11-25回应",
-          "evidence": "存在争议",
-          "sources": [
-            {
-              "label": "The Tribune (India)",
-              "url": "https://www.tribuneindia.com/news/j-k/sheshnag-lake-row-jk-minister-to-visit-site-today-amid-row-over-jcb-use/"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "5",
-          "title": "英国掀起“天然司美格鲁肽”潮：追捧 GLP-1 饱腹替代品带动燕麦销量年增 124%",
-          "summary": "英国连锁超市 Waitrose 11月25日发布逾 4,000 人调研年度报告称，在社媒把燕麦包装为“天然司美格鲁肽（oatzempic）”推动下，其苏格兰燕麦今年销量大增 124%，64% 顾客主动挑选高饱腹食品，辣椒油/骨汤“咸口燕麦粥”走红。报告援引 Worldpanel 数据指英国约 260 万成年人使用减重药，已超素食与鱼素家庭总数（注：124% 为单一零售商数据，且燕麦无临床等效 GLP-1 证据）。",
-          "region": "欧洲",
-          "date": "11-25发布",
-          "evidence": "单一来源",
-          "sources": [
-            {
-              "label": "The Guardian",
-              "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s"
-            }
-          ],
-          "is_ai": false
-        },
-        {
-          "index": "6",
-          "title": "新版《成都市消防条例》落地开出“首罚”：三起电动车停放门厅楼梯间案各罚 100 元",
-          "summary": "11月9日施行的新修订《成都市消防条例》于 11月25–26日公布首批执法罚单：消防监督员于 11月16日查实三起将电动自行车停放在旅社门厅、歌厅疏散楼梯间及珠宝店门厅的违法行为，全部启动“简案快办”程序对当事人各罚 100 元，折射中国大城市对电动车入楼顽疾转向刚性快处。",
-          "region": "东亚",
-          "date": "违法处罚11-16开具、11-25/26通报",
-          "evidence": "单一来源",
-          "sources": [
-            {
-              "label": "中国新闻网·四川 / 成都日报锦观新闻",
-              "url": "https://www.sc.chinanews.com.cn/shouye/2026-11-26/252625.html"
-            }
-          ],
-          "is_ai": false
-        }
-      ],
-      "C": [
-        {
-          "index": "1",
-          "title": "美国 FCC 批准 SpaceX 部署最多 100 万颗“Starmind”轨道 AI 数据中心卫星",
-          "whats_new": "FCC 于 11月25日签发 `DA-26-1273` 命令，首次批准专用于太空 AI 算力的百万级卫星星座（与 Nvidia 合作制造，翼展 75 米、单星约 250 kW、约 10 颗编队光互联，高度 500–1,002 公里），设定 2033 年首发、2038 年 50%、2040 年全部部署期限。",
-          "impact": "AI 算力基建商、低轨卫星运营商（Amazon Leo、Viasat）、天文界及各国空间监管机构。",
-          "limits": "100 万颗是许可上限而非工程落地；真空辐射散热、发射/再入大气氧化铝污染、99%–99.9% 离轨率下仍可能残存数千颗失效卫星的碰撞风险备受天文学家质疑；FCC 亦暂缓了 600 公里以上卫星推入日心轨道的退役豁免申请，且仍需 FAA 发射许可。",
-          "region": "北美 / 全球",
-          "evidence": "有原始依据",
-          "heat": "美欧主流科技与综合媒体重点报道（具体全网声量未知）",
-          "sources": [
-            {
-              "label": "FCC 官方文件页 (DA-26-1273)",
-              "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space"
-            },
-            {
-              "label": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
-            },
-            {
-              "label": "NPR/AP (via WUSF)",
-              "url": "https://www.wusf.org/2026-11-26/fcc-says-spacex-can-deploy-1-million-satellites-for-data-centers-in-space-scientists-are-skeptical"
-            }
-          ],
-          "is_ai": true
-        },
-        {
-          "index": "2",
-          "title": "AI 辅助证明连破理论计算机与数学难题（ω = 9/4、精简版 GRH Lean 验证、Google Cogentic 6 篇论文），同时澄清“攻破 RSA”传言",
-          "whats_new": "11月24–25日，OpenAI 在 GitHub 发布预印本宣称补齐矩阵乘法指数 `ω = 9/4` 下界与傅里叶变换线性门紧界 `N(log N)^(1/2+o(1))`；Anthropic 协作开源 `lsernau/grh-lean`，将广义黎曼猜想 Lean 4 验证压缩至约 30 万行（可读版）与 7.6 万行（精简版）；Google Research 的 Cogentic（基于 Gemini 4）发布 6 篇论文，含无条件亚指数分解算法 `L_N[1/3, 105]`。",
-          "impact": "理论计算机与数学研究者、形式化验证（Lean）生态、以及高度关注公钥密码安全性的工程与安全社区。",
-          "limits": "本次已直接核查 `grh-lean` 与 Cogentic 的 README，**未通读论文 PDF 或本地编译 Lean 证明**（OpenAI math API 因未认证限流 403 未直读）。`grh-lean` 仓库明确声明“仅通过机器检验，尚无数学家通读且无配套论文”；Cogentic 的 Lean 证明尚未随库公开，且其 `L_N[1/3, 105]` 仅去除理论假设、速度慢于现有启发式数域筛，**并不在实践上攻破 RSA**；关于“实验室私藏破密算法”的传言目前无公开实证。",
-          "region": "北美 / 全球",
-          "evidence": "多源支持",
-          "heat": "Hacker News 榜首（1,586 分 / 1,391 评论），`grh-lean` 达 467 分 / 252 评论",
-          "sources": [
-            {
-              "label": "Scott Aaronson 博客",
-              "url": "https://scottaaronson.blog/?p=10379"
-            },
-            {
-              "label": "GitHub lsernau/grh-lean README",
-              "url": "https://raw.githubusercontent.com/lsernau/grh-lean/main/README.md"
-            },
-            {
-              "label": "Google Research Cogentic 分解论文 README",
-              "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/README.md"
-            }
-          ],
-          "is_ai": true
-        },
-        {
-          "index": "3",
-          "title": "1Password 披露员工企业 GitHub 账号失陷波及 CI/CD 与后端客户管理数据",
-          "whats_new": "11月25日，1Password 公开自 11月19日起调查的安全事件：攻击者劫持一名员工的企业 GitHub 账号，窃取私有仓库源码、侵入 CI/CD 并向后端推送恶意代码，导出了部分客户的姓名、登录邮箱、账户 ID、公钥、SRP 参数及部分邀请/配置/恢复邮件令牌。",
-          "impact": "1Password 个人与企业用户（尤其是使用 SCIM 托管配置或处于账户恢复流程的管理员），以及依赖 GitHub + CI/CD 流水线的研发安全团队。",
-          "limits": "官方强调客户保险库内容、主密码、Secret Key 与恢复密钥均未受影响，并将邮件验证码从 6 位数字增至 10 位字母数字；但公告**未披露**初始入侵方式、攻击潜伏时长及受影响客户具体规模，也尚无第三方独立取证报告；用户需重点防范高度定制化的钓鱼邮件。",
-          "region": "北美 / 全球",
-          "evidence": "有原始依据",
-          "heat": "Hacker News 第 3 位（1,451 分 / 625 评论）",
-          "sources": [
-            {
-              "label": "1Password 官方安全通告",
-              "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-            }
-          ],
-          "is_ai": true
-        },
-        {
-          "index": "4",
-          "title": "Linux 内核 NFS 服务器潜伏 12 年认证前远程 Root 漏洞“Nfs2root”（CVE-2026-99362）公开细节",
-          "whats_new": "11月25日，OpenSec 披露 CVSS 9.8 级高危漏洞 CVE-2026-99362（11月20日随上游补丁公开）细节：自 2014 年 Linux 3.16 起，内核态 `nfsd` 在处理 NFSv4.1/4.2 `SEQUENCE` 会话槽缓存时存在认证前 61 字节堆溢出，单条 tcp/2049 连接即可串联泄露 KASLR 并获取 root shell。该洞由法国 ANSSI 研究员与 OpenSec 的白盒自动化系统 Antara 分别独立发现。",
-          "impact": "所有向非回环网络暴露 tcp/2049 端口且启用 NFSv4.1/4.2 的 Linux 文件服务器、NAS、编译集群与 Kubernetes 存储节点运维团队。",
-          "limits": "上游已在 Linux `6.12.117`、`6.18.61`、`7.3.2`、`7.4-rc1` 修复，完整利用代码未公开；OpenSec 宣称其 Antara 系统“无人介入端到端自动生成 root shell”，该自动化能力目前系厂商自述，缺乏独立第三方评测验证。",
-          "region": "欧洲 / 全球",
-          "evidence": "有原始依据",
-          "heat": "Hacker News 153 分 / 63 评论",
-          "sources": [
-            {
-              "label": "OpenSec 技术披露",
-              "url": "https://opensec.in/blog/nfs2root-cve-2026-99362"
-            }
-          ],
-          "is_ai": true
-        },
-        {
-          "index": "5",
-          "title": "arXiv 实证研究量化代码 Agent“过度编辑”：额外改动多为测试，但 11% 代码单元冗余且多改变行为",
-          "whats_new": "11月25日提交的论文《How Much Do Coding Agents Over-Edit, and Why?》（`arXiv:2611.34875v1`）提出“增量残差归因（DRA）”评测方法，通过逐块回退补丁并重跑测试，对 18 个前沿模型在 GitHub Copilot CLI 上的 7,660 条已解决轨迹（SWE-bench Verified 与 DeepSWE）进行归因分析。",
-          "impact": "代码 Agent 评测设计者、AI 编程工具（IDE/CLI Agent）开发者以及评估 AI 生成 PR 维护成本的工程团队。",
-          "limits": "研究发现 Agent 补丁代码必要性均值反而不低于人类（0.887 vs 0.864），SWE-bench 多出的行数 61% 是测试、13% 是文档；但仍有 11% 代码单元冗余且其中 89% 会改变行为，在 DeepSWE 上代码必要性更与解决率呈负相关（Spearman -0.59, p=0.01）。**本条仅阅读了 arXiv 摘要与元数据，未读全文 PDF，亦未检查代码与数据**；结论基于单一 CLI 框架与两个基准，真实生产仓泛化性待验证。",
-          "region": "全球 / 学术",
-          "evidence": "有原始依据",
-          "heat": "热度未知（低热度、高方法论价值新论文）",
-          "sources": [
-            {
-              "label": "arXiv:2611.34875v1 摘要与元数据",
-              "url": "https://arxiv.org/abs/2611.34875v1"
-            }
-          ],
-          "is_ai": true
-        }
-      ],
-      "D": [
-        {
-          "index": "1",
-          "title": "美国 14 经济体“产能过剩”301 拟议关税：重塑全球贸易规则还是新一轮博弈筹码？",
-          "evidence": "多源支持",
-          "background": "2026年2月，美国最高法院裁定特朗普政府援引《国际紧急经济权力法》（IEEPA）加征的“解放日”关税违法，但未全面限制总统动用其他贸易法条的权限。白宫随即转向 1974 年《贸易法》第 301 条款，在 3 月并行发起“强迫劳动”与“结构性产能过剩”两批调查；前者已于 7 月对逾 60 个经济体落地 10%–12.5% 关税并正面临国际贸易法院诉讼，此次 11月25日落锤的正是覆盖 16 个经济体中 14 方的第二批裁定。",
-          "known_facts": "USTR 拟对中（20% 上限、部分商品叠加可达 45%）、欧/日/韩/台/瑞（15% 上限）、东南亚多国（18%–35%）及印度（25%）加征关税，并与 7 月关税采取“取高者不叠加”规则；泰国逾半数对美出口（2,121 类电子与 AI 硬件）及约 300 亿美元中国商品被纳入拟议豁免；巴西则因双边谈判停滞被单列，面临糖类及 10% 飞机关税威胁（直指巴航工业 Embraer）。中、巴、欧、日、新均于 24 小时内公开表态反对或遗憾。",
-          "disputes": "美国国内刚在中期选举后迎来民主党掌控的新国会，10 月消费通胀升至 3.8%，耶鲁预算实验室估算现有关税已令美国家庭年均多支 900 美元；既有保守派智库批评对中国方案“力度不足”，也有民主党参议员 Ron Wyden 痛批其“借壳恢复非法全球关税”。联邦公报最终豁免细目与最终税率尚未落定。",
-          "watch_next": "1）2027 年 1 月 5 日公众书面意见截止及各经济体提交的反驳清单；2）2027 年 1 月 10 日中美贸易休战到期前双方是否续签，避免 20% 上限跳升至 40%；3）1 月 25 日公开听证会后，2–3 月实际生效税率及美国国际贸易法院对 7 月 301 关税案的判决。"
-        },
-        {
-          "index": "2",
-          "title": "FCC 放行 SpaceX 百万颗“Starmind”轨道数据中心：算力上天的监管破冰与物理/法律硬墙",
-          "evidence": "有原始依据",
-          "background": "随着美国本土大规模 AI 数据中心引发电价、耗水与社区强烈反弹（今年中期选举中多地选民通过了限制地面数据中心的提案），SpaceX 于 2026 年 1 月底申请在 500–2,000 公里轨道部署太阳能驱动的“Starmind”轨道算力星座，并已在 5 月 IPO 文件中将其列为核心叙事。相比目前在轨约 11,200 颗 Starlink 卫星，百万颗规模将人类在轨航天器数量级推高近百倍。",
-          "known_facts": "11月25日 FCC 以 `DA-26-1273` 命令批准最多 100 万颗部署上限，要求 2033 年首发、2038 年达 50%、2040 年完工；单星翼展 75 米、功率约 250 kW、由 SpaceX 与 Nvidia 合作在得州制造。但许可并非一路绿灯：FCC 明确暂缓了 SpaceX 将 600 公里以上退役卫星送入日心墓地轨道的豁免申请，且拒绝就光学天文污染设立强制约束，招致美国天文学会（AAS）强烈谴责。",
-          "disputes": "天体物理学家 Adam Becker 与美国政府问责局（GAO-26-109012）均指出，太空虽冷但属真空，芯片废热只能靠巨型辐射板排散，全生命周期碳排、再入大气产生的氧化铝对臭氧层影响均无实证证明优于地面。安全世界基金会测算，即便单星离轨成功率达 99%–99.9%，百万颗规模下仍可能残留 1,000 至 10,000 颗失效卫星，现行单星碰撞概率模型难以评估累积凯斯勒综合征风险；同时《外层空间条约》第六条“持续监管”与第九条国际磋商义务如何履行仍存法律空白。",
-          "watch_next": "1）AAS、Viasat 或 Amazon Leo 是否就 `DA-26-1273` 提起联邦法院行政诉讼；2）SpaceX 针对 600 公里以上退役方案提交的补充修改申请及 FAA 商业发射环境评估；3）Starship 实际复飞频次与 2027 年 Q3 首批原型星能否按期验证在轨散热与光互联。"
-        },
-        {
-          "index": "3",
-          "title": "AI 数学证明“井喷周”：形式化验证正在改写科研范式，但须把“机器通过”与“攻破加密”分开看",
-          "evidence": "多源支持",
-          "background": "自 2026 年 10 月 6 日 OpenAI 发布一批算法上界结果、11 月中旬 Levent Alpöge 联合 Claude 宣布广义黎曼猜想（GRH）形式化证明以来，前沿模型与自动定理证明器（Lean 4）的结合已从辅助文献检索跨越到密集攻克数十年未决难题。11 月 24–25 日，OpenAI、Anthropic 与 Google Research 几乎同步在 GitHub 放出新一批高规格数学与理论计算机成果，引发 Scott Aaronson 发文称其如同“微距显微镜初探微生物世界”与“AI 奇点在数学角落的初现”。",
-          "known_facts": "经核查第一手仓库与评论，本轮具体进展包括：OpenAI 提出矩阵乘法指数 `ω = 9/4` 的匹配下界及傅里叶变换线性门复杂度 `N(log N)^(1/2+o(1))`；Anthropic 团队将 GRH 的 Lean 4 形式化证明压缩至 30 万行可读版与 7.6 万行精简版，并明确列出仅使用 `propext`、`Classical.choice`、`Quot.sound` 三条标准公理；Google Research 的 Cogentic（基于 Gemini 4、除初始提示外无人工干预）一次性发布 6 篇论文，含时间复杂度 `L_N[1/3, 105]` 的无条件亚指数整数分解算法。",
-          "disputes": "关键边界不能混淆：第一，`grh-lean` README 白纸黑字写明“仅通过机器检验，尚无数学家通读且无配套论文”，学界同时提醒需核查陈述定义（`Statements.lean`）是否与数学界原命题完全等价，以及 Lean 编译器本身是否存在安全漏洞；第二，Google Cogentic 的无条件分解算法常数高达 105（远慢于现行启发式数域筛的约 1.92），属纯理论去假设突破，**并未在工程上攻破 RSA**，且其 Companion Lean 证明尚未随库释放；第三，Aaronson 虽称听闻实验室内部可能有密码学重磅成果，但也明确拒绝背书任何未公开细节的“破密/比特币危机”传言。",
-          "watch_next": "1）数学界在 Lean Zulip 与独立重放器上对 `Statements.lean` 与精简版 GRH 证明的人类语义审读结果；2）OpenAI `ω = 9/4` 预印本及 Google Cogentic 配套 Lean 仓库公开后的第三方审计；3）是否存在经同行评议或权威机构确认的、具有现实威胁的密码学算法突破（避免被社交平台谣言带偏）。"
-        }
-      ]
     }
   ],
   "bio_oncology": {
     "module_id": "bio_oncology",
     "module_name": "生物医学期刊 · 癌症与放疗",
-    "fetched_at": "2027-01-01T10:00:39+08:00",
-    "fetched_date": "2027-01-01",
+    "fetched_at": "2027-01-02T10:00:44+08:00",
+    "fetched_date": "2027-01-02",
     "disclaimer": "学术声明：本频道仅追踪公开同行评审期刊与预印本科研进展，如实标注研究阶段与阅读深度，不构成任何个体临床诊疗或用药建议。",
     "subtopics": [
       {
@@ -12145,7 +12214,7 @@
         "summary": "Journal of applied clinical medical physics · 2027 Jan · Holley J, DiTusa C, Mavroidis P et al. · PMID: 43241994 · DOI: 10.1002/acm2.70963 · Journal Article",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43241994/",
-        "score": 140.99
+        "score": 89.67
       },
       {
         "id": "fa271cf5a6",
@@ -12156,7 +12225,7 @@
         "summary": "Journal of applied clinical medical physics · 2027 Jan · Li Y, Dai Y, Liao YP et al. · PMID: 43262287 · DOI: 10.1002/acm2.70958 · Journal Article",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43262287/",
-        "score": 140.99
+        "score": 89.67
       },
       {
         "id": "d15230ee40",
@@ -12167,7 +12236,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Clifford G, Rumgay H · PMID: 43258587 · DOI: 10.1016/S1470-2045(26)00685-6 · Letter",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258587/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "50f2dc69f6",
@@ -12178,7 +12247,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Shen J, Zheng Y · PMID: 43258585 · DOI: 10.1016/S1470-2045(26)00675-3 · Letter",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258585/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "1001fdfe7f",
@@ -12189,7 +12258,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Storey B, UK Cancer Vaccine AI Scientist and Supercomputing Consortium · PMID: 43258576 · DOI: 10.1016/S1470-2045(26)00487-0 · Journal Article",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258576/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "4b7fcbdbcd",
@@ -12200,7 +12269,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Bottomley A, Gotay C, Chow E et al. · PMID: 43258582 · DOI: 10.1016/S1470-2045(26)00457-2 · Journal Article / Review",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258582/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "f185b0dbd0",
@@ -12211,7 +12280,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Ayanambakkam A, Balkhi SS, Chen YW et al. · PMID: 43258584 · DOI: 10.1016/S1470-2045(26)00389-X · Journal Article / Review",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258584/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "ea6829525e",
@@ -12222,7 +12291,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Fitzgerald RC · PMID: 43258577 · DOI: 10.1016/S1470-2045(26)00554-1 · Journal Article",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258577/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "5e7106f960",
@@ -12233,7 +12302,7 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Rha SY, Smyth E, Pazo Cid R et al. · PMID: 43258580 · DOI: 10.1016/S1470-2045(26)00452-3 · Journal Article / Randomized Controlled Trial",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258580/",
-        "score": 135.96
+        "score": 86.47
       },
       {
         "id": "ca04ee5a54",
@@ -12244,7 +12313,29 @@
         "summary": "The Lancet. Oncology · 2027 Jan · Batumalai V, Liao A, Chitapanarux I et al. · PMID: 43258586 · DOI: 10.1016/S1470-2045(26)00544-9 · Journal Article / Review",
         "date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258586/",
-        "score": 135.96
+        "score": 86.47
+      },
+      {
+        "id": "f8ffaccd43",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "The Lime Mouse: a new tool for whole body to single cell analysis of the TGFβ/activin signaling landscape in homeostasis and disease",
+        "summary": "TGF{beta}s regulate homeostasis, but their diverse, context-dependent effects complicate therapeutic targeting in disease. To interrogate TGF{beta} responses from whole animal to single cells, we generated the Lime reporter mouse, in which a strong SMAD3-binding element drives green fluorescent protein expression in response to TGF{beta}…",
+        "date": "2027-01-01",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775856v1?rss=1",
+        "score": 63.86
+      },
+      {
+        "id": "a589e6beae",
+        "subtopic": "preprints",
+        "subtopic_label": "预印本",
+        "journal": "bioRxiv · Cancer Biology",
+        "title": "Extracellular vesicles bearing short macrophage colony-stimulating factor restrain tumor progression by skewing the immune microenvironment",
+        "summary": "Extracellular Vesicles (EVs) transfer molecular cargo to recipient cells to modulate their physiology. We previously showed that EVs from triple-negative breast cancer cells expose the macrophage colony-stimulating factor CSF1 and promote monocyte differentiation toward a pro-inflammatory macrophage phenotype associated with improved pat…",
+        "date": "2027-01-01",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775120v1?rss=1",
+        "score": 63.86
       },
       {
         "id": "21449d4319",
@@ -12255,7 +12346,7 @@
         "summary": "The New England journal of medicine · 2026 Dec 31 · Drilon A, Cho BC, Lin JJ et al. · PMID: 43258102 · DOI: 10.1056/NEJMoa2511031 · Journal Article / Clinical Trial, Phase II",
         "date": "2026-12-31",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258102/",
-        "score": 86.47
+        "score": 64.6
       },
       {
         "id": "d31ee0b9d6",
@@ -12266,7 +12357,7 @@
         "summary": "The New England journal of medicine · 2026 Dec 31 · Mayer EL, Tolaney SM, Rugo HS · PMID: 43258115 · DOI: 10.1056/NEJMc2614033 · Letter / Comment",
         "date": "2026-12-31",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258115/",
-        "score": 86.47
+        "score": 64.6
       },
       {
         "id": "f7a5f29a9e",
@@ -12277,7 +12368,7 @@
         "summary": "The New England journal of medicine · 2026 Dec 31 · Ozaki Y · PMID: 43258114 · DOI: 10.1056/NEJMc2614033 · Letter / Comment",
         "date": "2026-12-31",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258114/",
-        "score": 86.47
+        "score": 64.6
       },
       {
         "id": "02868d8872",
@@ -12288,7 +12379,7 @@
         "summary": "The New England journal of medicine · 2026 Dec 31 · Smyth E, Lagergren J · PMID: 43258120 · DOI: 10.1056/NEJMc2613553 · Letter / Comment",
         "date": "2026-12-31",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258120/",
-        "score": 86.47
+        "score": 64.6
       },
       {
         "id": "e45c85da54",
@@ -12299,7 +12390,7 @@
         "summary": "To determine the most condensed safe regimen of post-operative Hypofractionated Adjuvant Radiation Therapy for Resected Head and Neck Cancers (HART-HN) in a Phase I trial.",
         "date": "2026-12-31",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04614-6/fulltext?rss=yes",
-        "score": 84.18
+        "score": 60.69
       },
       {
         "id": "bfa05b2189",
@@ -12310,7 +12401,7 @@
         "summary": "Importance China has become an increasingly important location for oncology clinical research. Whether this represents displacement of US research or expansion of a distinct domestic drug-development ecosystem is less clear. Objective To characterize longitudinal changes in US and Chinese participation in registered early-phase oncology…",
         "date": "2026-12-31",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371826v1?rss=1",
-        "score": 66.76
+        "score": 48.13
       },
       {
         "id": "eee5fd1d6a",
@@ -12321,7 +12412,7 @@
         "summary": "In brain tumour surgeries, rapid intraoperative frozen-section haematoxylin and eosin (H&E) staining is a routine and indispensable standard for achieving safe resection of gliomas. Unfortunately, a second or repeated H&E pathology for maximal glioma resection is rarely performed by operating surgeons due to the time constraints and impe…",
         "date": "2026-12-31",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371323v1?rss=1",
-        "score": 66.76
+        "score": 48.13
       },
       {
         "id": "b5f8c0e036",
@@ -12332,7 +12423,7 @@
         "summary": "Cancer-associated fibroblasts (CAFs) shape the solid tumor microenvironment and limit therapeutic response. Paired related homeobox 1 (PRRX1) governs myofibroblastic CAF identity, yet it lacks tractable small-molecule binding pockets and the mechanisms sustaining its stability and transcriptional programs remain unknown. Combining AlphaF…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777616v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "2cac19ff34",
@@ -12343,7 +12434,7 @@
         "summary": "Programmed death-ligand 1 (PD-L1) protein plays a key role in tumor immune escape and is also linked to cancer cell survival and therapeutic resistance. PD-L1 expression is governed by a multilayered regulatory network from transcriptional to post-transcriptional levels. Here, we identified that the RNA-binding protein RBM38 as a novel r…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777586v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "a34a20952b",
@@ -12354,7 +12445,7 @@
         "summary": "Resistance to HER2-targeted therapy remains a major clinical challenge in HER2-positive breast cancer, and tumor glycosylation, which influences how cancer cells are seen by immune effectors, is a largely unexplored contributor. Analysis of I-SPY 2 clinical data revealed elevated expression of the -mannosidase MAN2A2 associated with non-…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777480v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "36cdbb904c",
@@ -12365,7 +12456,7 @@
         "summary": "The vast majority of prostate cancers retain functional homologous recombination repair (HRR) pathways, which limits their intrinsic sensitivity to poly(ADP-ribose) polymerase (PARP) inhibitors. Pathways that sustain genome maintenance in these tumors are therefore potential targets for extending PARP inhibitor activity. Here, we identif…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777376v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "9dd9e4278c",
@@ -12376,7 +12467,7 @@
         "summary": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments. This challenge is particularly pronounced in acute myeloid leukemia (AML), where relapse is common and strategies to enhance T-cell-mediated antileukemic activity remain limited. Small-mol…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777380v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "c6d5d27014",
@@ -12387,7 +12478,7 @@
         "summary": "Metastasis is the leading cause of cancer-related mortality, and in melanoma it is the primary determinant of patient outcome. Successful metastatic outgrowth is constrained by the ability of disseminated cancer cells to withstand the metabolic stresses of target tissues. Defining the metabolic programs that enable cells to overcome thes…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777496v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "8c2a48c3f6",
@@ -12398,7 +12489,7 @@
         "summary": "Comparative profiling of extracellular vesicle (EV) release, physicochemical properties and surface markers provides insight into EV heterogeneity across cellular sources. We systematically compared EV-associated particle release, mean diameter, zeta potential and surface marker signatures across 24 human cell lines representing six canc…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.776956v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "f2243fb4a9",
@@ -12409,7 +12500,7 @@
         "summary": "Abstract Background Recurrence following standard therapy is nearly universal in glioblastoma (GBM) and remains the major cause of treatment failure. Previous studies have identified both mesenchymal (MES) and neuronal (NEU) phenotypes in recurrent GBM. However, the relationship between these recurrence-associated phenotypes, their patte…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777644v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "cd66e92e6d",
@@ -12420,7 +12511,7 @@
         "summary": "Gingival squamous cell carcinoma (GSCC) is associated with diverse patterns of osteolytic lesions in the maxilla and mandible. We previously established mandibular and calvarial models of tumor-induced bone resorption using subclones of the murine squamous cell carcinoma cell line SCCVII with high or low bone-resorptive capacity (HBR and…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777446v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "19c4c64f3e",
@@ -12431,29 +12522,7 @@
         "summary": "Development of new diagnostic approaches and patient-specific systems for in vitro disease modeling is of great interest in the current era of precision medicine. Such a need is strongly reflected in the case of difficult-to-detect, invasive diseases, such as pancreatic cancer (PC). PC is one of the leading cancer-related causes of death…",
         "date": "2026-12-31",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777566v1?rss=1",
-        "score": 63.86
-      },
-      {
-        "id": "30efe79192",
-        "subtopic": "preprints",
-        "subtopic_label": "预印本",
-        "journal": "bioRxiv · Cancer Biology",
-        "title": "A branching-process analysis of cancer relapse risk across treatment schedules",
-        "summary": "Background: Cancer relapses from rare cells that resist drugs or evade immune recognition, yet treatment schedules are usually judged by tumour burden and are rarely compared at equal drug exposure. Methods: We built a stochastic branching-process model with eight cancer-cell genotypes defined by resistance to a cytotoxic drug, compensat…",
-        "date": "2026-12-31",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777463v1?rss=1",
-        "score": 63.86
-      },
-      {
-        "id": "533362aec5",
-        "subtopic": "preprints",
-        "subtopic_label": "预印本",
-        "journal": "bioRxiv · Cancer Biology",
-        "title": "A UUGGAAU RNA motif within DRAIC engages a defined amino acid interface in IKKα to suppress NF-kB signaling in cancer cells",
-        "summary": "Although thousands of lncRNA protein interactions have been reported, the sequence and structural rules governing selective recognition remain poorly defined, particularly for proteins that lack canonical RNA-binding domains. We previously showed that a 36-nt hairpin within the lncRNA DRAIC suppresses cancer cell phenotypes by directly b…",
-        "date": "2026-12-31",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777628v1?rss=1",
-        "score": 63.86
+        "score": 46.04
       },
       {
         "id": "e58b677469",
@@ -12464,7 +12533,7 @@
         "summary": "International journal of radiation oncology, biology, physics · 2026 Dec 30 · Lin B, Psoroulas S, Lang J et al. · PMID: 43258751 · DOI: 10.1016/j.ijrobp.2026.12.028 · Journal Article",
         "date": "2026-12-30",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258751/",
-        "score": 67.0
+        "score": 54.21
       },
       {
         "id": "b9ea8262d0",
@@ -12475,7 +12544,7 @@
         "summary": "Risk stratification of oestrogen receptor positive (ER+)/human epidermal growth factor receptor 2 negative (HER2-) breast cancer patients is central in clinical decision-making relating to adjuvant chemotherapy. To determine the prognostic performance of the artificial intelligence (AI)-based medical device Stratipath Breast with respect…",
         "date": "2026-12-30",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371692v1?rss=1",
-        "score": 48.13
+        "score": 37.63
       },
       {
         "id": "32f8d76975",
@@ -12486,7 +12555,7 @@
         "summary": "Many women with breast cancer in Bangladesh present at an advanced stage, but stage alone does not show where time is lost between the first symptom and diagnosis. We studied factors associated with advanced-stage presentation among women attending a tertiary hospital in Chattogram, and we described breast cancer awareness and screening…",
         "date": "2026-12-30",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371638v1?rss=1",
-        "score": 48.13
+        "score": 37.63
       },
       {
         "id": "8a3a2f5039",
@@ -12497,7 +12566,7 @@
         "summary": "AbstractClinical and pathological variables predict biochemical recurrence after radical prostatectomy only in part, and few expression signatures were frozen before testing or compared with established tools. We developed a transcriptomic risk score under a pre-specified analysis plan in the prostate adenocarcinoma cohort of The Cancer…",
         "date": "2026-12-30",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371672v1?rss=1",
-        "score": 48.13
+        "score": 37.63
       },
       {
         "id": "bb1980a09c",
@@ -12508,7 +12577,7 @@
         "summary": "Extramedullary acute myeloid leukemia (eAML) is recognized when clinically apparent tissue involvement develops, but it is unclear whether normal-appearing tissues harbor biologically relevant occult disease. We analyzed paired bone marrow and clinically normal lumbar skin samples from patients with newly diagnosed AML and detected leuke…",
         "date": "2026-12-30",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371647v1?rss=1",
-        "score": 48.13
+        "score": 37.63
       },
       {
         "id": "5656065327",
@@ -12519,7 +12588,7 @@
         "summary": "Cyclin E1 (CCNE1) amplification is associated with homologous recombination proficiency, primary platinum resistance, and poor prognosis in high-grade serous ovarian cancer (HGSC). Identification of patients suitable for CCNE1-targeted trials currently requires tumor tissue, which often is limited to a single timepoint, and may not captu…",
         "date": "2026-12-30",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371187v1?rss=1",
-        "score": 48.13
+        "score": 37.63
       },
       {
         "id": "8e946c7d4e",
@@ -12530,7 +12599,7 @@
         "summary": "International journal of radiation oncology, biology, physics · 2026 Dec 29 · Hu L, Guo Z, OuYang P et al. · PMID: 43254175 · DOI: 10.1016/j.ijrobp.2026.12.027 · Journal Article",
         "date": "2026-12-29",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43254175/",
-        "score": 54.21
+        "score": 46.01
       },
       {
         "id": "6709e5cdbb",
@@ -12541,7 +12610,7 @@
         "summary": "Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) · 2026 Dec 29 · Moretti I, Nardini M, Galetto M et al. · PMID: 43258200 · DOI: 10.1016/j.ejmp.2026.107361 · Journal Article",
         "date": "2026-12-29",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43258200/",
-        "score": 54.21
+        "score": 46.01
       },
       {
         "id": "2c8aeb2d41",
@@ -12552,7 +12621,7 @@
         "summary": "Established clinical and molecular prognostic features are currently used to individualize intensity of treatment of medulloblastoma. Lymphocyte counts during radiotherapy (RT) may also predict survival; however, no such study has analyzed chemotherapy-naïve patients with molecularly-characterized disease, incorporating additional cell s…",
         "date": "2026-12-29",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04612-2/fulltext?rss=yes",
-        "score": 47.45
+        "score": 38.95
       },
       {
         "id": "45a747f951",
@@ -12563,7 +12632,7 @@
         "summary": "Radiotherapy-related MRI changes, with or without symptoms, may occur after radiotherapy for pediatric brain tumors. As proton therapy (PT) is increasingly used to reduce dose to surrounding tissues, patterns of MRI changes may differ from those after photon therapy (XRT). This review evaluated the incidence, timing, and risk factors of…",
         "date": "2026-12-29",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04613-4/fulltext?rss=yes",
-        "score": 47.45
+        "score": 38.95
       },
       {
         "id": "53fa65bff3",
@@ -12574,7 +12643,7 @@
         "summary": "On April 18, 1935, Marie Skłodowska-Curie appeared on a Turkish postage stamp (Fig. 1). Measuring only 2.5 cm × 4 cm, the stamp depicts Curie not in a laboratory coat with scientific instruments but as a portrait of a distinguished woman citizen. Issued less than a year after her death, it is the first postage stamp created to honor her…",
         "date": "2026-12-29",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00365-6/fulltext?rss=yes",
-        "score": 44.18
+        "score": 36.27
       },
       {
         "id": "183325fd95",
@@ -12585,7 +12654,7 @@
         "summary": "A look back at some of the year’s physics-based healthcare innovations",
         "date": "2026-12-29",
         "url": "https://physicsworld.com/a/medical-physics-and-biotechnology-highlights-of-2026/",
-        "score": 43.2
+        "score": 34.84
       },
       {
         "id": "9689502691",
@@ -12596,7 +12665,7 @@
         "summary": "Prostate cancer (PCa) is a leading cause of cancer-related death among men worldwide. While interventions exist that improve survival rates, overtreatment of milder disease can cause lasting harm to quality of life, including incontinence and erectile dysfunction. Due to uncertainty about future progression risk, Grade Group 2 (GG2) pros…",
         "date": "2026-12-29",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371631v1?rss=1",
-        "score": 37.63
+        "score": 30.89
       },
       {
         "id": "e84f6d90f4",
@@ -12607,7 +12676,7 @@
         "summary": "Gynecologic oncology · 2026 Dec 28 · Kwong F, Yu H, Weil C et al. · PMID: 43250535 · DOI: 10.1016/j.ygyno.2026.11.018 · Journal Article",
         "date": "2026-12-28",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43250535/",
-        "score": 46.01
+        "score": 40.3
       },
       {
         "id": "438601f239",
@@ -12618,7 +12687,7 @@
         "summary": "Short-course radiotherapy (SCRT) followed by consolidation chemotherapy (CNCT) is an established total neoadjuvant therapy strategy for rectal cancer, but randomised evidence for its role in organ-preservation is limited. We compared clinical response after SCRT-CNCT versus long-course chemoradiotherapy (LCRT)-CNCT to select the more pro…",
         "date": "2026-12-28",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04604-3/fulltext?rss=yes",
-        "score": 38.95
+        "score": 33.04
       },
       {
         "id": "2a11527ff5",
@@ -12629,7 +12698,7 @@
         "summary": "While prior studies on local therapy for oligo-progressive disease (Oligo-PD) included heterogeneous treatment settings, data specifically evaluating the first-line immunotherapy context remain limited. This study aimed to evaluate the therapeutic efficacy of local therapy LAT for all progressive lesions in patients with advanced non-sma…",
         "date": "2026-12-28",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00296-4/fulltext?rss=yes",
-        "score": 33.58
+        "score": 28.48
       },
       {
         "id": "1ca5ba1915",
@@ -12640,7 +12709,7 @@
         "summary": "Circulating tumor DNA marks residual cancer after treatment. We describe an analysis that measures it from standard whole-genome sequencing of plasma cell-free DNA, using markers taken from the patient's own tumor and normal genomes. Three kinds of tumor evidence are counted in the plasma reads: single-nucleotide variants confirmed by bo…",
         "date": "2026-12-28",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371543v1?rss=1",
-        "score": 30.89
+        "score": 26.2
       },
       {
         "id": "2d7e882a0d",
@@ -12651,7 +12720,7 @@
         "summary": "Gene expression assays guide adjuvant chemotherapy decisions in oestrogen receptor positive HER2-negative (ER+/HER2-) early breast cancer but are costly and not available to all eligible patients. Stratipath Breast (Stratipath AB, Stockholm, Sweden) is a CE-IVDR marked medical device for AI-based risk stratification from routine hematoxy…",
         "date": "2026-12-28",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371343v1?rss=1",
-        "score": 30.89
+        "score": 26.2
       },
       {
         "id": "d60b29e75c",
@@ -12662,7 +12731,7 @@
         "summary": "Results of the phase III randomized RASolute 302 trial showed substantial improvements with daraxonrasib compared with standard chemotherapy in both progression-free survival (PFS) and overall survival (OS) among patients with metastatic pancreatic ductal adenocarcinoma. Using publicly available data, we reconstructed individual patient…",
         "date": "2026-12-28",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26370869v1?rss=1",
-        "score": 30.89
+        "score": 26.2
       },
       {
         "id": "a2b8d6672e",
@@ -12673,7 +12742,7 @@
         "summary": "Background. Although prostate cancer is the most common malignancy in Nigeria, there are very few facility-level estimates of survival from Nigerian treatment centres. This study estimated overall survival and determined the factors associated with mortality in men treated for prostate cancer at a tertiary oncology centre in Lagos, Niger…",
         "date": "2026-12-27",
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371472v1?rss=1",
-        "score": 26.2
+        "score": 22.75
       },
       {
         "id": "b6411055f0",
@@ -12681,10 +12750,10 @@
         "subtopic_label": "前沿放疗技术",
         "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
         "title": "C-arm LINAC-based electron hybrid ultra-high dose rate and conventional radiotherapy for palliative treatment of malignant melanoma skin lesions (Flash-Skin I): a non-randomized clinical trial",
-        "summary": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology · 2026 Dec 26 · von der Grün J, Bello RD, Herrera FG et al. · PMID: 43243124 · DOI: 10.1016/j.radonc.2026.111918 · Journal Article",
+        "summary": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology · 2026 Dec 26 · von der Grün J, Dal Bello R, Herrera FG et al. · PMID: 43243124 · DOI: 10.1016/j.radonc.2026.111918 · Journal Article",
         "date": "2026-12-26",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43243124/",
-        "score": 36.09
+        "score": 32.86
       },
       {
         "id": "06f4e4f2fb",
@@ -12695,7 +12764,7 @@
         "summary": "Human papillomavirus-associated oropharyngeal squamous cell carcinoma (HPV + OPSCC) has favorable prognosis compared with tobacco- and alcohol-related head and neck cancers [1]. HPV-associated disease is now the predominant OPSCC subtype in North America, and its incidence continues to rise [1,2]. This has prompted substantial interest i…",
         "date": "2026-12-26",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04596-2/fulltext?rss=yes",
-        "score": 28.68
+        "score": 25.34
       },
       {
         "id": "d1d97f40af",
@@ -12706,7 +12775,7 @@
         "summary": "Radiation-induced oral mucositis (RIOM) is a frequent, dose-limiting complication of radiotherapy for head and neck cancer. Given the potential synergistic effect of promoting mucosal repair (glutamine) and inhibiting NF-κB-mediated inflammatory pathways (thalidomide), we hypothesized that their combination would be superior to glutamine…",
         "date": "2026-12-26",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04602-X/fulltext?rss=yes",
-        "score": 28.68
+        "score": 25.34
       },
       {
         "id": "33a941ae32",
@@ -12717,7 +12786,7 @@
         "summary": "Metastatic directed radiotherapy (MDRT) showed promising outcomes for metachronous oligometastatic prostate cancer. However, high recurrence rates highlight the need for treatment optimalization. The phase III ADOPT trial evaluates the addition of short-term androgen deprivation therapy (ADT) to MDRT in a cohort staged exclusively using…",
         "date": "2026-12-26",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04562-1/fulltext?rss=yes",
-        "score": 28.68
+        "score": 25.34
       },
       {
         "id": "561c6adb5d",
@@ -12728,7 +12797,7 @@
         "summary": "While 3D-conformal RT (3DCRT) is the historic standard treatment for early glottic larynx cancer (EGLC), intensity-modulated radiation therapy (IMRT) is increasingly used with varying target volumes. We aimed to characterize dosimetric coverage achieved by 3DCRT to exemplary IMRT target volumes to inform best practices of IMRT for EGLC.",
         "date": "2026-12-26",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00304-0/fulltext?rss=yes",
-        "score": 24.72
+        "score": 21.84
       },
       {
         "id": "cf0513ac0f",
@@ -12739,29 +12808,18 @@
         "summary": "Treatment response assessed by PET/CT is an established prognostic factor in locally advanced cervical cancer (LACC). While a complete metabolic response (CR) is associated with favorable outcomes and progressive disease (PD) with poor outcomes, a partial metabolic response (PR) has intermediate outcomes and lacks PET/CT parameters for f…",
         "date": "2026-12-25",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00305-2/fulltext?rss=yes",
-        "score": 21.84
+        "score": 19.56
       },
       {
-        "id": "7292ccf7a3",
-        "subtopic": "rt_tech",
-        "subtopic_label": "前沿放疗技术",
-        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
-        "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer: a retrospective cohort study",
-        "summary": "Journal of radiation research · 2026 Dec 24 · Hattori Y, Iwata H, Nakajima K et al. · PMID: 43235889 · DOI: 10.1093/jrr/rrag110 · Journal Article",
-        "date": "2026-12-24",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43235889/",
-        "score": 30.31
-      },
-      {
-        "id": "7f3e3939d4",
-        "subtopic": "rt_tech",
-        "subtopic_label": "前沿放疗技术",
-        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "id": "811dfeb34a",
+        "subtopic": "radiotherapy",
+        "subtopic_label": "放疗核心期刊",
+        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
         "title": "Five-year outcome results of a prospective trial of MRI-guided adaptive radiotherapy: The PRISM trial",
-        "summary": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology · 2026 Dec 24 · Pathmanathan A, Dewan M, Sritharan K et al. · PMID: 43240873 · DOI: 10.1016/j.radonc.2026.111915 · Journal Article",
+        "summary": "Magnetic resonance imaging (MRI) guided adaptive radiotherapy (MRIgART) allows online replanning based on daily anatomy and real-time MRI imaging during treatment delivery [1]. The Elekta Unity MR-Linac (Elekta AB, Stockholm, Sweden) combines a 1.5 Tesla (T) MRI scanner with a linear accelerator (linac). Utilising the ‘adapt-to-shape’ (A…",
         "date": "2026-12-24",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43240873/",
-        "score": 30.31
+        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04588-3/fulltext?rss=yes",
+        "score": 20.55
       },
       {
         "id": "0140582c2c",
@@ -12772,7 +12830,7 @@
         "summary": "External beam radiotherapy (EBRT) with chemotherapy followed by image-guided adaptive brachytherapy (IGABT) is the standard treatment for locally advanced cervical cancer (LACC) [1–3]. Together with major developments in MRI-based IGABT [1,4], EBRT has advanced from 3D-conformal radiotherapy (3D-CRT) to image-guided (IGRT) and intensity-…",
         "date": "2026-12-24",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04586-X/fulltext?rss=yes",
-        "score": 22.69
+        "score": 20.55
       },
       {
         "id": "f6e48c7053",
@@ -12783,7 +12841,7 @@
         "summary": "Cardiotoxicity is an important complication in patients with locally advanced non-small cell lung cancer (LA-NSCLC) treated with concurrent chemoradiotherapy (CCRT) and immunotherapy, yet reliable predictors for risk stratification remain unavailable. We investigated whether a comprehensive cardiac assessment incorporating impedance card…",
         "date": "2026-12-24",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04605-5/fulltext?rss=yes",
-        "score": 22.69
+        "score": 20.55
       },
       {
         "id": "dbddffc986",
@@ -12794,7 +12852,7 @@
         "summary": "The role of elective pelvic nodal radiotherapy (ENRT) in prostate cancer remains uncertain. We evaluated outcomes and patterns of failure following comprehensive radiotherapy incorporating ENRT in men with pelvic nodal disease and low-volume extra-pelvic metastases.",
         "date": "2026-12-24",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00415-7/fulltext?rss=yes",
-        "score": 21.13
+        "score": 19.13
       },
       {
         "id": "d029bae5ec",
@@ -12805,7 +12863,7 @@
         "summary": "Early-stage squamous cell carcinoma (SqCC) of the supraglottis and hypopharynx is relatively uncommon, and optimal radiotherapy (RT) strategies remain uncertain. While treatment intensification strategies such as accelerated fractionation, hyperfractionation, or concurrent chemoradiotherapy (chemoRT) improve outcomes in advanced disease,…",
         "date": "2026-12-24",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00300-3/fulltext?rss=yes",
-        "score": 19.56
+        "score": 17.72
       },
       {
         "id": "25fa8b524c",
@@ -12816,7 +12874,7 @@
         "summary": "Low-dose radiation therapy (LDRT) is a viable treatment option for osteoarthritis, owing to its proposed anti-inflammatory effects. Although generally well tolerated, rare or delayed cutaneous adverse effects remain poorly characterized. We report a case of clinically observed adermatoglyphia following LDRT for bilateral hand osteoarthri…",
         "date": "2026-12-24",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00302-7/fulltext?rss=yes",
-        "score": 19.56
+        "score": 17.72
       },
       {
         "id": "ed34b41975",
@@ -12827,7 +12885,7 @@
         "summary": "To characterize PSMA-PET/CT-defined recurrence patterns after dose-escalated 45 Gy in 5 fractions stereotactic ablative radiotherapy (SABR) for localized prostate cancer, assess anatomical sector concordance between intraprostatic recurrence and the pretreatment dominant intraprostatic lesion (DIL), and identify clinical and whole-target…",
         "date": "2026-12-24",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00294-0/fulltext?rss=yes",
-        "score": 19.56
+        "score": 17.72
       },
       {
         "id": "da3522b5d8",
@@ -12838,18 +12896,7 @@
         "summary": "To report treatment approaches and outcomes for adult head and neck (H&N) soft tissue sarcoma (STS) patients treated with radiation therapy (RT).",
         "date": "2026-12-24",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00298-8/fulltext?rss=yes",
-        "score": 19.56
-      },
-      {
-        "id": "bb59a2846e",
-        "subtopic": "rt_tech",
-        "subtopic_label": "前沿放疗技术",
-        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
-        "title": "FLASH Radiotherapy: History, Systemic and Tissue-Specific Responses, Precision Oncology, and Future Perspective",
-        "summary": "MedComm · 2027 Jan · Feng T, Li H, Wei Z et al. · PMID: 43236772 · DOI: 10.1002/mco2.71247 · Journal Article / Review",
-        "date": "2026-12-23",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43236772/",
-        "score": 28.24
+        "score": 17.72
       },
       {
         "id": "602f1f51ef",
@@ -12860,7 +12907,7 @@
         "summary": "EMERALD demonstrates the feasibility of ultra-hypofractionated SMART for localised pancreatic cancer in one and three fractions and met its primary safety endpoint, with no DLT. Survival outcomes should be interpreted cautiously given the small sample size and limited follow-up. These regimens merit investigation in phase II/III trials f…",
         "date": "2026-12-23",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04601-8/fulltext?rss=yes",
-        "score": 20.55
+        "score": 18.78
       },
       {
         "id": "e6aa8632dc",
@@ -12871,7 +12918,7 @@
         "summary": "Nature Cancer, Published online: 23 December 2026; doi:10.1038/s43018-026-01289-x Cheung et al. use spatial transcriptomics to characterize the bone marrow of individuals with multiple myeloma who experience cytopenia after CAR T cell therapy and describe an inflammatory cellular network that induces senescence in hematopoietic stem cell…",
         "date": "2026-12-23",
         "url": "https://www.nature.com/articles/s43018-026-01289-x",
-        "score": 19.13
+        "score": 17.48
       },
       {
         "id": "08a6f140bc",
@@ -12882,7 +12929,7 @@
         "summary": "Nature Cancer, Published online: 23 December 2026; doi:10.1038/s43018-026-01297-x Cellular senescence restricts the ex vivo expansion and function of T and natural killer cells, constraining production of off-the-shelf cell therapies at scale. CRISPR–Cas9 editing of three genes enabled the engineering of cells capable of quintillion-fold…",
         "date": "2026-12-23",
         "url": "https://www.nature.com/articles/s43018-026-01297-x",
-        "score": 19.13
+        "score": 17.48
       },
       {
         "id": "e4593bd5b4",
@@ -12893,7 +12940,7 @@
         "summary": "The Society for Women in Radiation Oncology (SWRO), founded in 2017, promotes gender equity, mentorship, professional development, and advancement within radiation oncology. Although SWRO leadership members have contributed to scholarship addressing workforce and specialty-level issues, this body of literature has not been systematically…",
         "date": "2026-12-23",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00295-2/fulltext?rss=yes",
-        "score": 17.72
+        "score": 16.19
       },
       {
         "id": "18a54fc8cb",
@@ -12904,7 +12951,7 @@
         "summary": "The chemical mechanism underlying the biological FLASH responses remains elusive, particularly regarding the distinct roles of pulse parameters. This study aimed to clarify how pulse structure modulates radical reaction kinetics in pure water under pulsed ultra-high-dose-rate radiation and to resolve debates concerning dose per pulse (DP…",
         "date": "2026-12-22",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04608-0/fulltext?rss=yes",
-        "score": 18.78
+        "score": 17.28
       },
       {
         "id": "3ba106fef0",
@@ -12915,7 +12962,7 @@
         "summary": "Distinguishing recurrent brain metastases (BM) from treatment-related changes post-radiotherapy remains challenging. The Phase 3 REVELATE study (NCT04410133) evaluated 18F-fluciclovine-PET for distinguishing between these two entities, using previously established visual-only image interpretation criteria (IIC) (PURSUE; NCT04410367).",
         "date": "2026-12-22",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04561-X/fulltext?rss=yes",
-        "score": 18.78
+        "score": 17.28
       },
       {
         "id": "4292af22c4",
@@ -12926,7 +12973,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-12-22",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01597?af=R",
-        "score": 18.0
+        "score": 16.53
       },
       {
         "id": "fbb505309d",
@@ -12937,7 +12984,7 @@
         "summary": "Unresectable osteosarcoma requires high doses of radiation for local control (LC). In theory, these tumors are well-suited for proton therapy (PT), particularly in young patients with non-metastatic disease who are at risk of serious long-term toxicity from radiation doses >70 GyRBE.",
         "date": "2026-12-22",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00407-8/fulltext?rss=yes",
-        "score": 17.48
+        "score": 16.09
       },
       {
         "id": "0386ecac21",
@@ -12948,7 +12995,7 @@
         "summary": "Adjuvant radiotherapy (RT) increases the risk of radiation-induced heart disease, but universal access to advanced heart-sparing techniques is limited. This study aimed to evaluate the cumulative incidence of post-radiation cardiac events (PRCE) and major adverse cardiac events (MACE), and to identify independent prognostic factors in br…",
         "date": "2026-12-22",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00408-X/fulltext?rss=yes",
-        "score": 17.48
+        "score": 16.09
       },
       {
         "id": "d454b5d6fb",
@@ -12959,7 +13006,7 @@
         "summary": "Spine Stereotactic Body Radiation Therapy (sSBRT) is a precise, non-invasive treatment modality associated with >90% local tumor control when utilized in the management of spinal metastases. Limited data exists regarding the impact of sSBRT for craniovertebral junction (CVJ) osseus metastases. While CVJ metastases arise infrequently, the…",
         "date": "2026-12-22",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00293-9/fulltext?rss=yes",
-        "score": 16.19
+        "score": 14.9
       },
       {
         "id": "2a04c9dbb8",
@@ -12970,7 +13017,7 @@
         "summary": "In preclinical studies, intermittent fasting, or fasting-mimicking diets (FMD)—diets that are calorie restricted, low in carbohydrate, or low in protein—have demonstrated additive effects in combination with cytotoxic chemotherapy, immunotherapy, and radiation therapy.1 The ketogenic diet (KD) is a type of FMD which consists approximatel…",
         "date": "2026-12-22",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00297-6/fulltext?rss=yes",
-        "score": 16.19
+        "score": 14.9
       },
       {
         "id": "2931f1049a",
@@ -12981,7 +13028,7 @@
         "summary": "A liquid-free, soft and pliable elastomer maintains effective ultrasound coupling during prolonged drying and vigorous exercise",
         "date": "2026-12-22",
         "url": "https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/",
-        "score": 16.06
+        "score": 14.74
       },
       {
         "id": "15d3765cbb",
@@ -12992,7 +13039,7 @@
         "summary": "Prostate cancer (PCa) is the most common cancer among men in the Netherlands, with approximately 16 000 new diagnoses in 2025. The vast majority of patients, approximately 75%, is diagnosed with localized or locally advanced disease [1]. Based on clinical and pathological features, these patients can be further classified into low-, inte…",
         "date": "2026-12-21",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04593-7/fulltext?rss=yes",
-        "score": 17.28
+        "score": 16.01
       },
       {
         "id": "e4cc87a93e",
@@ -13003,7 +13050,7 @@
         "summary": "Glioblastoma (GBM) remains the most aggressive and lethal primary brain tumour in adults, characterized by extensive heterogeneity, rapid recurrence, and poor prognosis despite multimodal treatment [1,2]. Standard-of-care therapy comprises neurosurgical resection followed by radiotherapy and temozolomide chemotherapy, however this extend…",
         "date": "2026-12-21",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04590-1/fulltext?rss=yes",
-        "score": 17.28
+        "score": 16.01
       },
       {
         "id": "315c874a3f",
@@ -13014,7 +13061,7 @@
         "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01272-6 KRAS G12D-targeted therapies are rapidly reshaping the RAS treatment landscape. Early clinical successes established KRAS G12D as an important target and accelerated the development of diverse therapeutic approaches. In this Clinical Outlook, we discuss the…",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s43018-026-01272-6",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "df2d453345",
@@ -13025,7 +13072,7 @@
         "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01296-y Solid tumors present physical barriers that reduce the penetration of T cell engagers, resulting in suboptimal activity limited by systemic drug toxicity. An aptamer-coated nanoparticle combines light-driven motion with T cell engagement and inflammatory tu…",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s43018-026-01296-y",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "fc52597697",
@@ -13036,7 +13083,7 @@
         "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01320-1 Our December issue focuses on 2026 in cancer research and oncology through news features, commissioned opinion pieces and research articles highlighted by the editorial team.",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s43018-026-01320-1",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "6885d58385",
@@ -13047,7 +13094,7 @@
         "summary": "An hour earlier, I’d first seen the image of the recurrent brain tumor, with its bright white tendrils radiating into the surrounding dark like a demonic supernova. Adrenaline had flooded my limbic system, and my gut felt heavy.",
         "date": "2026-12-21",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00371-1/fulltext?rss=yes",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "d1dc65f0e9",
@@ -13058,7 +13105,7 @@
         "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01291-3 Cancer cells that cannot synthesize thymidylate can keep dividing by acquiring it from neighboring cells through gap junctions. This contact-dependent sharing supports tumor growth in mouse models and may weaken responses to therapies that block thymidylate…",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s43018-026-01291-3",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "8cc60c7075",
@@ -13069,7 +13116,7 @@
         "summary": "Magnetic resonance (MR)–guided adaptive radiation therapy (MRgART) on the 1.5 T Elekta Unity MR-linac can be performed using 2 primary strategies: (1) adapting to the patient’s position via a rigid shift, which is fast but may compromise dosimetric accuracy in some cases; (2) adapting to shape (ATS) by recontouring daily MR imaging struc…",
         "date": "2026-12-21",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00358-9/fulltext?rss=yes",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "fada57650c",
@@ -13080,7 +13127,7 @@
         "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01310-3 In 2026, AI scientists generated hypotheses, selected experiments to test them, and directed robots to run the experiments. Their value for cancer research will depend on a range of factors, from the quality of tumor models to their ability to learn from ne…",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s43018-026-01310-3",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "b637ff9244",
@@ -13091,7 +13138,7 @@
         "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01319-8 A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s43018-026-01319-8",
-        "score": 16.09
+        "score": 14.91
       },
       {
         "id": "90ed62a380",
@@ -13102,7 +13149,7 @@
         "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01017-8 Glioma-induced acidosis drives collagen deposition in the perivascular space. In a recent study, Cheng, Huang, Liang, Han et al. show that this impairs CD8+ T cell entry into the tumour and limits antitumour immunity.",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s41568-026-01017-8",
-        "score": 15.5
+        "score": 14.36
       },
       {
         "id": "29a2389455",
@@ -13113,7 +13160,7 @@
         "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01016-9 In a recent study, Schmoellerl, Maerschalk et al. describe a streamlined CRISPR-based sensitizer screening platform for identifying determinants of drug hypersensitivity.",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s41568-026-01016-9",
-        "score": 15.5
+        "score": 14.36
       },
       {
         "id": "3b08fe4677",
@@ -13124,7 +13171,7 @@
         "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01015-w Wilhelm et al. identify a non-invasive blood-based RNA marker, termed Tu-stroma, for the detection of premalignant and early stages of high-grade serous carcinoma, which outperforms CA125 in both sensitivity and specificity.",
         "date": "2026-12-21",
         "url": "https://www.nature.com/articles/s41568-026-01015-w",
-        "score": 15.5
+        "score": 14.36
       },
       {
         "id": "4eff651dac",
@@ -13135,7 +13182,7 @@
         "summary": "England's health is declining and health inequities are widening, concludes the 2026 Marmot Review of Health Equity. As a result, the life expectancy gap between the most and least deprived areas has increased to an alarming 10·4 years for men and 8·0 years for women, with inequities costing the National Health Service (NHS) an additiona…",
         "date": "2026-12-18",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00692-3/fulltext?rss=yes",
-        "score": 13.46
+        "score": 12.65
       },
       {
         "id": "2a2c378483",
@@ -13146,7 +13193,7 @@
         "summary": "The resilience of health-care supply chains is essential to the future of health care, experts warn—requiring new measures to help to safeguard the supply chain in the UK and on a global level.",
         "date": "2026-12-18",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00691-1/fulltext?rss=yes",
-        "score": 13.46
+        "score": 12.65
       },
       {
         "id": "1f789d9070",
@@ -13157,7 +13204,7 @@
         "summary": "New insights and analytics platform from Sun Nuclear unifies radiotherapy QA data across every linac, every site and every point in time",
         "date": "2026-12-18",
         "url": "https://physicsworld.com/a/transforming-qa-data-into-clinical-intelligence-introducing-the-simon-analytics-platform/",
-        "score": 11.9
+        "score": 11.16
       },
       {
         "id": "bef8a874b8",
@@ -13168,7 +13215,18 @@
         "summary": "iScience · 2027 Jan 18 · Sannachi L, Alberico D, Osapoetra LO et al. · PMID: 43249142 · DOI: 10.1016/j.isci.2026.118505 · Journal Article",
         "date": "2026-12-17",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43249142/",
-        "score": 21.06
+        "score": 20.34
+      },
+      {
+        "id": "2fe3b99924",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Autologous tumor-immune co-cultures as preclinical models for radiotherapy-immunotherapy research: a critical review of capability limits, evidence quality, and the TLS-modeling gap",
+        "summary": "Frontiers in immunology · 2026 · Feng Z, Wang Y, Zhang S et al. · PMID: 43264522 · DOI: 10.3389/fimmu.2026.2034607 · Journal Article / Review",
+        "date": "2026-12-17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43264522/",
+        "score": 20.34
       },
       {
         "id": "9a4d6b5282",
@@ -13179,7 +13237,7 @@
         "summary": "Astatine-211 is a promising radionuclide for emerging targeted alpha therapy (TAT). We aimed to optimize 211At SPECT/CT using phantom measurements and Monte Carlo (MC) simulations and evaluate quantification accuracy using clinically realistic virtual patients modeling systemic [211At]At-PSMA TAT and intravesical [211At]At-Girentuximab T…",
         "date": "2026-12-17",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04565-7/fulltext?rss=yes",
-        "score": 13.12
+        "score": 12.37
       },
       {
         "id": "13ee12090e",
@@ -13190,7 +13248,7 @@
         "summary": "Frontiers in oncology · 2026 · Zhu P, Kang X, Ma L et al. · PMID: 43260136 · DOI: 10.3389/fonc.2026.2036315 · Journal Article",
         "date": "2026-12-16",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43260136/",
-        "score": 20.34
+        "score": 19.7
       },
       {
         "id": "85eb35403b",
@@ -13201,7 +13259,18 @@
         "summary": "To evaluate the clinical outcomes and hepatic functional deterioration associated with various respiratory motion management and proton beam therapy (PBT) delivery techniques in hepatocellular carcinoma (HCC), including the efficacy and safety of stereotactic body PBT (SBPT).",
         "date": "2026-12-16",
         "url": "https://www.redjournal.org/article/S0360-3016(26)04557-8/fulltext?rss=yes",
-        "score": 12.37
+        "score": 11.7
+      },
+      {
+        "id": "270267fa58",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Performance evaluation of the motion management system on a 1.5 T MR-Linac",
+        "summary": "Frontiers in oncology · 2026 · Yang B, Zhang K, Tian Y et al. · PMID: 43255546 · DOI: 10.3389/fonc.2026.2027388 · Journal Article",
+        "date": "2026-12-15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43255546/",
+        "score": 19.12
       },
       {
         "id": "7f98f1a504",
@@ -13212,7 +13281,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-12-15",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01892?af=R",
-        "score": 11.1
+        "score": 10.52
       },
       {
         "id": "0a2e7c05c4",
@@ -13223,7 +13292,18 @@
         "summary": "A significant proportion of patients with locally advanced breast cancer suffer from local symptoms. The optimal dose fractionation of palliative radiotherapy for symptom control remains debated. This retrospective study presents the real-world data on local control (LC) and toxicity outcomes of ultrahypofractionated regimen (UHRT) of 26…",
         "date": "2026-12-15",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00288-5/fulltext?rss=yes",
-        "score": 10.09
+        "score": 9.57
+      },
+      {
+        "id": "571a0410d7",
+        "subtopic": "rt_tech",
+        "subtopic_label": "前沿放疗技术",
+        "journal": "PubMed · 前沿放疗技术专题（FLASH/质子/MR-Linac/放免）",
+        "title": "Efficacy and safety of hypofractionated radiotherapy plus sequential chemotherapy with immunotherapy in patients with locally advanced unresectable stage III non-small-cell lung cancer",
+        "summary": "Frontiers in immunology · 2026 · Yu Y, Yu J, Yang D et al. · PMID: 43249749 · DOI: 10.3389/fimmu.2026.1848430 · Journal Article",
+        "date": "2026-12-14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249749/",
+        "score": 18.6
       },
       {
         "id": "70d65edfde",
@@ -13234,7 +13314,7 @@
         "summary": "Meningioma is the most diagnosed primary brain tumor, and patients have been traditionally risk-stratified based on patient and tumor factors, disease presentation (initial versus recurrent disease), World Health Organization (WHO) grade, and extent of resection (EOR) [1,2]. For patients categorized as intermediate-risk, which include WH…",
         "date": "2026-12-13",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04570-6/fulltext?rss=yes",
-        "score": 10.57
+        "score": 10.08
       },
       {
         "id": "fd299cfee9",
@@ -13245,7 +13325,7 @@
         "summary": "Radiation physics is an essential component of radiation oncology training and clinical practice. We conducted a needs assessment to identify the physics education needs of radiation oncology residents. Based on the findings, we developed a web-based physics educational resource.",
         "date": "2026-12-12",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00403-0/fulltext?rss=yes",
-        "score": 9.38
+        "score": 8.97
       },
       {
         "id": "de98d39a4f",
@@ -13256,7 +13336,7 @@
         "summary": "Studies evaluating access to proton beam therapy (PBT) have primarily relied on frameworks that assume proximity translates to utilization, yet Medicare Advantage (MA) utilization may differ substantially from that of traditional Medicare. Administrative processes such as prior authorization, network design, and utilization management ar…",
         "date": "2026-12-12",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00285-X/fulltext?rss=yes",
-        "score": 8.69
+        "score": 8.3
       },
       {
         "id": "ecc25cf1fa",
@@ -13267,7 +13347,7 @@
         "summary": "A new report from the Royal College of Pharmacy (RCPharm) and Macmillan Cancer Support, published on Nov 30, 2026, raised growing concerns over medicines-related support for people living with cancer in the UK, and called for the creation of a Cancer Medicines Optimisation Framework. The report also outlined recommendations to improve ho…",
         "date": "2026-12-11",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00680-7/fulltext?rss=yes",
-        "score": 9.29
+        "score": 8.9
       },
       {
         "id": "030aa168ec",
@@ -13278,7 +13358,7 @@
         "summary": "Around 4000 patients per year in England might be eligible for the first nationally commissioned routine genomic liquid biopsy to help guide cancer treatment for patients with cancer of unknown primary (CUP).",
         "date": "2026-12-11",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00679-0/fulltext?rss=yes",
-        "score": 9.29
+        "score": 8.9
       },
       {
         "id": "d930dce0c6",
@@ -13289,7 +13369,7 @@
         "summary": "On Dec 2 and 3, 2026, the Pan American Health Organization (PAHO) hosted a subregional meeting on eliminating cervical cancer in the Caribbean. 15 countries and territories in the Caribbean sent representatives. They discussed strategies for improving coverage of the human papillomavirus (HPV) vaccine, rolling out HPV testing for cervica…",
         "date": "2026-12-11",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00681-9/fulltext?rss=yes",
-        "score": 9.29
+        "score": 8.9
       },
       {
         "id": "ee7282be2b",
@@ -13300,7 +13380,7 @@
         "summary": "Diffuse midline glioma (DMG), H3K27-altered, is a rare central nervous system (CNS) malignancy associated with a poor prognosis. Because DMGs develop in the midline structures of the CNS and are difficult to resect completely, radiation therapy remains the standard treatment; however, controlling the disease has proven challenging.1,2 Al…",
         "date": "2026-12-11",
         "url": "https://www.advancesradonc.org/article/S2452-1094(26)00284-8/fulltext?rss=yes",
-        "score": 8.3
+        "score": 7.95
       },
       {
         "id": "7d0007210b",
@@ -13311,7 +13391,7 @@
         "summary": "A start-up company established by a team of high-school students aims to increase accessibility to Alzheimer's disease screening techniques",
         "date": "2026-12-11",
         "url": "https://physicsworld.com/a/from-high-school-project-to-clinical-design-screening-for-alzheimers-disease/",
-        "score": 8.1
+        "score": 7.76
       },
       {
         "id": "0c04ced19d",
@@ -13322,7 +13402,7 @@
         "summary": "Magnetic resonance (MR) imaging is routinely used to contour targets for stereotactic radiotherapy. However, MR images contain susceptibility-induced distortions, especially near air–tissue interfaces. This work quantifies and evaluates the dosimetric impact of these distortions in organs at risk (OARs) and cranial targets for stereotact…",
         "date": "2026-12-10",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00372-3/fulltext?rss=yes",
-        "score": 8.59
+        "score": 8.24
       },
       {
         "id": "7521b8ffc9",
@@ -13333,7 +13413,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-12-08",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01821?af=R",
-        "score": 8.02
+        "score": 7.71
       },
       {
         "id": "0bc75e9d56",
@@ -13344,7 +13424,7 @@
         "summary": "Short-course radiation therapy (SCRT; 5×5 Gy) is an established preoperative treatment for locally advanced rectal cancer. In patients with involved lateral pelvic lymph nodes (LPLNs) or those ineligible for surgery, a simultaneous integrated boost (SIB) to 5 × 6 Gy may improve complete response while maintaining acceptable toxicity.",
         "date": "2026-12-08",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00402-9/fulltext?rss=yes",
-        "score": 7.92
+        "score": 7.62
       },
       {
         "id": "eb3c993af0",
@@ -13355,7 +13435,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-12-07",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00680?af=R",
-        "score": 7.71
+        "score": 7.43
       },
       {
         "id": "4291fd1898",
@@ -13366,7 +13446,7 @@
         "summary": "Treatment session time on the Elekta Unity MR-Linac is a primary operational concern for programs adopting MR-guided online adaptive radiotherapy, yet the sources of session-time variation in routine practice have not been systematically characterized.",
         "date": "2026-12-07",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00400-5/fulltext?rss=yes",
-        "score": 7.62
+        "score": 7.34
       },
       {
         "id": "2bdc3991e9",
@@ -13377,7 +13457,7 @@
         "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01013-y Publisher Correction: Recent advances in therapeutic cancer vaccines",
         "date": "2026-12-07",
         "url": "https://www.nature.com/articles/s41568-026-01013-y",
-        "score": 7.34
+        "score": 7.07
       },
       {
         "id": "f7ff26ca39",
@@ -13388,7 +13468,7 @@
         "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-00998-w Engineered extracellular vesicles can deliver therapeutics, act as decoys to sequester pro-tumorigenic factors, modify the extracellular matrix and present tumour antigens to stimulate immune responses. In this Roadmap, Rohde et al. outline the barr…",
         "date": "2026-12-07",
         "url": "https://www.nature.com/articles/s41568-026-00998-w",
-        "score": 7.34
+        "score": 7.07
       },
       {
         "id": "9577b19fd8",
@@ -13399,7 +13479,7 @@
         "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01011-0 In this Tools of the Trade, Victoire Guéroult describes the development and use of OneCell CUT&Tag, a single-cell multiomic approach that integrates cell-surface marker profiling with transcriptomic and epigenomic analysis in the same cell, providin…",
         "date": "2026-12-07",
         "url": "https://www.nature.com/articles/s41568-026-01011-0",
-        "score": 7.34
+        "score": 7.07
       },
       {
         "id": "c4e91ca752",
@@ -13410,7 +13490,7 @@
         "summary": "In November, 2026, a Working Group of 20 scientists, including one invited specialist, from ten countries met at the International Agency for Research on Cancer (IARC) in Lyon, France, to finalise their evaluation of the carcinogenicity of cannabis smoking.",
         "date": "2026-12-04",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00669-8/fulltext?rss=yes",
-        "score": 7.18
+        "score": 6.94
       },
       {
         "id": "2113d73d2b",
@@ -13421,7 +13501,7 @@
         "summary": "Morris et al. show that EGFR-mutant drug-tolerant persister cells contain a population that resembles injury-associated aberrant basaloid cells, exhibits phenotypic heterogeneity, and can be identified by KRT17 expression. KRT17+ persisters are significantly enriched in human residual disease. Manipulation of KRT17 is sufficient to alter…",
         "date": "2026-12-04",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00519-2?rss=yes",
-        "score": 6.84
+        "score": 6.62
       },
       {
         "id": "9862ab81c6",
@@ -13432,7 +13512,7 @@
         "summary": "Lineage plasticity is a key driver of targeted therapy failure. In this issue of Cancer Cell, two studies identify adaptive persisters in preclinical models and patient cohorts with EGFR-mutant lung adenocarcinoma linked to therapy-induced intra-lineage and inter-lineage transitions and uncover a critical association between MAPK signali…",
         "date": "2026-12-04",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00509-X?rss=yes",
-        "score": 6.84
+        "score": 6.62
       },
       {
         "id": "218c1f4ab4",
@@ -13443,7 +13523,7 @@
         "summary": "Zatzman et al. show that MAPK transcriptional output and adenocarcinoma identity are coupled in EGFR-mutant lung adenocarcinoma, declining together through disease progression. This coupling defines archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity or MAPK-low lineage plasticity, with poorly differen…",
         "date": "2026-12-04",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00516-7?rss=yes",
-        "score": 6.84
+        "score": 6.62
       },
       {
         "id": "a5e0ab659e",
@@ -13454,7 +13534,7 @@
         "summary": "Testicular cancer is the most common malignancy in young men between the age of 15 and 44 years, with seminoma comprising approximately half of the cases. Cure rates with current regimens are amongst the highest of any solid tumor, with five-year survival rates exceeding 95 % for newly diagnosed seminoma. This therapeutic success means t…",
         "date": "2026-12-03",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04566-4/fulltext?rss=yes",
-        "score": 7.11
+        "score": 6.89
       },
       {
         "id": "391759de09",
@@ -13465,7 +13545,7 @@
         "summary": "Accelerator physicist Carsten Welsch is our podcast guest",
         "date": "2026-12-03",
         "url": "https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/",
-        "score": 5.99
+        "score": 5.8
       },
       {
         "id": "f1e6c4e06e",
@@ -13476,7 +13556,7 @@
         "summary": "The lack of standardisation in adverse event reporting for clinical trials offers many opportunities for bias and misinterpretation of results.1 Consider one analysis of 209 phase 1 and 2 lung cancer trials presented at the ASCO annual meetings 2017–19.2 Six different thresholds for reporting adverse events of any grade were used. Treatm…",
         "date": "2026-12-02",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00539-5/fulltext?rss=yes",
-        "score": 6.78
+        "score": 6.57
       },
       {
         "id": "020d92c4f1",
@@ -13487,7 +13567,7 @@
         "summary": "Nature Reviews Cancer, Published online: 02 December 2026; doi:10.1038/s41568-026-01009-8 In this Tools of the Trade article, Mingying Chen describes the development of ctEV-CLOCK, a strategy for characterizing circulating tumour-derived extracellular vesicles with 12-h temporal resolution in mouse tumour models.",
         "date": "2026-12-02",
         "url": "https://www.nature.com/articles/s41568-026-01009-8",
-        "score": 6.17
+        "score": 5.98
       },
       {
         "id": "196dd881a5",
@@ -13498,7 +13578,7 @@
         "summary": "In The Lancet Oncology, Kamran A Ahmed and colleagues report results of the INSPIRE-LM clinical trial, a single-arm, multicentre, phase 2 trial of radiotherapy followed by intrathecal trastuzumab and pertuzumab in the management of patients with HER2-positive leptomeningeal metastatic disease,1 a devastating pattern of CNS involvement as…",
         "date": "2026-12-01",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00615-7/fulltext?rss=yes",
-        "score": 6.44
+        "score": 6.25
       },
       {
         "id": "46f9e475fd",
@@ -13509,7 +13589,7 @@
         "summary": "(Cancer Cell 44, 1799–1814.e1–e11; September 14, 2026)",
         "date": "2026-12-01",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00522-2?rss=yes",
-        "score": 6.21
+        "score": 6.03
       },
       {
         "id": "f4005faac9",
@@ -13520,7 +13600,7 @@
         "summary": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and haematological cancer models.",
         "date": "2026-12-01",
         "url": "https://www.nature.com/articles/s41568-026-01008-9",
-        "score": 5.98
+        "score": 5.81
       },
       {
         "id": "cef404d705",
@@ -13531,7 +13611,7 @@
         "summary": "Daily Cone-Beam CT (CBCT)-guided online adaptive radiotherapy (oART) may improve treatment precision in adjuvant postoperative endometrial cancer treatment and enable margin reduction without compromising target coverage. This analysis assessed the dosimetric impact of an internal target volume (ITV) free, small planning target volume (P…",
         "date": "2026-11-30",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00369-3/fulltext?rss=yes",
-        "score": 6.03
+        "score": 5.86
       },
       {
         "id": "c18a1bb2b9",
@@ -13542,7 +13622,7 @@
         "summary": "Treatment of locally advanced rectal cancer (LARC) consisted since about two decades of long-course chemoradiotherapy (CRT) and subsequent total mesorectal excision (TME), followed by postoperative chemotherapy in some countries. More recently, randomised controlled trials (RCTs) have investigated total neoadjuvant treatment (TNT) schedu…",
         "date": "2026-11-28",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04551-2/fulltext?rss=yes",
-        "score": 6.11
+        "score": 5.95
       },
       {
         "id": "1827fdf44a",
@@ -13553,7 +13633,7 @@
         "summary": "Proton therapy is increasingly used for the treatment of solid tumors because of its ability to deliver highly conformal dose distributions while sparing normal tissues. Unlike photon therapy, proton dose is conventionally prescribed using a fixed relative biological effectiveness (RBE) of 1.1. However, growing evidence suggests that RBE…",
         "date": "2026-11-28",
         "url": "https://www.practicalradonc.org/article/S1879-8500(26)00370-X/fulltext?rss=yes",
-        "score": 5.69
+        "score": 5.54
       },
       {
         "id": "e4082672d7",
@@ -13564,7 +13644,7 @@
         "summary": "Cancer services in Europe face increasing threats from hostile actors, a new report from the European Cancer Organisation (ECO) has warned.",
         "date": "2026-11-27",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00660-1/fulltext?rss=yes",
-        "score": 5.74
+        "score": 5.58
       },
       {
         "id": "1c39bd0d5d",
@@ -13575,7 +13655,7 @@
         "summary": "660 000 women in the UK will be invited to participate in a breast cancer screening trial to see whether artificial intelligence (AI) can improve early diagnosis rates and outcomes compared with analysis only by human radiologists. This use of AI could possibly reduce workload of overstretched radiology teams and allow breast cancer spec…",
         "date": "2026-11-27",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00661-3/fulltext?rss=yes",
-        "score": 5.74
+        "score": 5.58
       },
       {
         "id": "77fdad24b5",
@@ -13586,7 +13666,7 @@
         "summary": "Thrombocytopenia commonly complicates chemotherapy, especially platinum-based and gemcitabine-based regimens.1 Persistent chemotherapy-induced thrombocytopenia is generally defined as platelet counts under 100 × 109/L at the end of a chemotherapy cycle or on day 1 of the following planned cycle despite sufficient time to recover, and it…",
         "date": "2026-11-27",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00617-0/fulltext?rss=yes",
-        "score": 5.74
+        "score": 5.58
       },
       {
         "id": "f190205592",
@@ -13597,7 +13677,7 @@
         "summary": "Glioblastoma invasion is shaped by tumor-intrinsic programs and interactions with surrounding myeloid cells. In this issue of Cancer Cell, Pallarés Moratalla et al. uncover a lipid signaling circuit between glioblastoma cells and tumor-associated microglia/macrophages that promotes invasion and reveals a potential therapeutic target.",
         "date": "2026-11-25",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00514-3?rss=yes",
-        "score": 5.25
+        "score": 5.12
       },
       {
         "id": "9bd94c82f4",
@@ -13608,7 +13688,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-11-24",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01504?af=R",
-        "score": 5.16
+        "score": 5.03
       },
       {
         "id": "92450d2de8",
@@ -13619,7 +13699,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-11-24",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01835?af=R",
-        "score": 5.16
+        "score": 5.03
       },
       {
         "id": "58ecec5ded",
@@ -13630,7 +13710,7 @@
         "summary": "Bone metastases are a frequent site of tumour spread causing significant morbidity, with up to 70% of the lesions localised to the vertebral spine [1,2]. Recent advances in systemic therapy have significantly improved overall survival rates for patients with bone metastases, shifting the paradigm from palliative care towards durable symp…",
         "date": "2026-11-22",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04536-6/fulltext?rss=yes",
-        "score": 5.23
+        "score": 5.11
       },
       {
         "id": "a46c8938a8",
@@ -13641,7 +13721,7 @@
         "summary": "Stereotactic body radiotherapy (SBRT), a type of radiotherapy that delivers highly conformal, high-dose irradiation in a limited number of fractions, is now an established treatment option for localised prostate cancer. The randomised, phase 3 PACE-B and PACE-C studies demonstrated the efficacy of prostate SBRT for patients with low-to-i…",
         "date": "2026-11-21",
         "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00520-6/fulltext?rss=yes",
-        "score": 4.93
+        "score": 4.82
       },
       {
         "id": "9b75b6e60a",
@@ -13652,7 +13732,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-11-20",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01296?af=R",
-        "score": 4.68
+        "score": 4.58
       },
       {
         "id": "199f4a3a2e",
@@ -13663,7 +13743,7 @@
         "summary": "(Cancer Cell 43, 308–316.e1–e6; February 10, 2025)",
         "date": "2026-11-19",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00477-0?rss=yes",
-        "score": 4.54
+        "score": 4.44
       },
       {
         "id": "5440a85089",
@@ -13674,7 +13754,7 @@
         "summary": "Lymphopenia occurs frequently in patients with cancer treated with radiation therapy (RT). The proportion of patients experiencing lymphopenia differs depending on the irradiated site, radiation modality [1,2], parameters of the radiation plan [3], clinical factors (age, sex) and concurrent chemotherapy use. Retrospective studies and met…",
         "date": "2026-11-18",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04537-8/fulltext?rss=yes",
-        "score": 4.77
+        "score": 4.67
       },
       {
         "id": "dfd702e5dc",
@@ -13685,7 +13765,7 @@
         "summary": "Radiation therapy plays a significant role in the management of cancer and has also long been used in treating benign diseases such as osteoarthritis, hyperproliferative disorders, and endocrinopathies. Further, its tissue-modulating effects have been deployed in managing enthesopathies, dysrhythmias, pain, movement disorders, and refrac…",
         "date": "2026-11-18",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04533-0/fulltext?rss=yes",
-        "score": 4.77
+        "score": 4.67
       },
       {
         "id": "b5e946984a",
@@ -13696,7 +13776,7 @@
         "summary": "Replacing energy switching with passive beam shaping could pave the way for FLASH-compatible carbon-ion treatments",
         "date": "2026-11-18",
         "url": "https://physicsworld.com/a/patient-specific-3d-range-modulator-enables-rapid-motion-robust-carbon-ion-therapy/",
-        "score": 3.99
+        "score": 3.91
       },
       {
         "id": "1f8ccf5147",
@@ -13707,7 +13787,7 @@
         "summary": "Radiotherapy (RT) can modulate the immune system [1] but may also deplete circulating and tissue-resident lymphocytes. Treatment induced lymphocytopenia has been associated with poorer outcomes in patients with locally advanced non-small cell lung cancer (LA-NSCLC) [2,3]. Lymphocyte-sparing RT has been proposed to improve patient outcome…",
         "date": "2026-11-17",
         "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04531-7/fulltext?rss=yes",
-        "score": 4.67
+        "score": 4.57
       },
       {
         "id": "380820d746",
@@ -13718,7 +13798,7 @@
         "summary": "Journal of Clinical Oncology, Volume 45, Issue 1 , Page 38-46, January 2027.",
         "date": "2026-11-17",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00969?af=R",
-        "score": 4.38
+        "score": 4.29
       },
       {
         "id": "080104406b",
@@ -13729,7 +13809,7 @@
         "summary": "Journal of Clinical Oncology, Volume 45, Issue 1 , Page 1-3, January 2027.",
         "date": "2026-11-16",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-02081?af=R",
-        "score": 4.29
+        "score": 4.2
       },
       {
         "id": "b5f4055b42",
@@ -13740,18 +13820,7 @@
         "summary": "Join the audience for a live webinar at 4 p.m. GMT/8 a.m. PST on 4 February 2027 Beyond dogma: what does the evidence say about SRS prescription isodose?",
         "date": "2026-11-16",
         "url": "https://physicsworld.com/a/cranial-radiosurgery-homogeneity-versus-heterogeneity-across-delivery-platforms-does-one-size-fit-all/",
-        "score": 3.82
-      },
-      {
-        "id": "e09815ec49",
-        "subtopic": "radiotherapy",
-        "subtopic_label": "放疗核心期刊",
-        "journal": "绿皮杂志 Radiotherapy & Oncology (ESTRO)",
-        "title": "Bioabsorbable spacer-assisted high-dose proton beam therapy for unresectable locally advanced pancreatic cancer of the body or tail: a feasibility and safety study",
-        "summary": "Pancreatic cancer remains a treatment-refractory malignancy, and many patients present with locally advanced or metastatic disease that precludes curative surgery [1,2]. In patients with locally advanced pancreatic cancer (LAPC) controlled after 4 months of gemcitabine-based induction chemotherapy, LAP07 found no significant overall surv…",
-        "date": "2026-11-15",
-        "url": "https://www.thegreenjournal.com/article/S0167-8140(26)04541-X/fulltext?rss=yes",
-        "score": 4.48
+        "score": 3.74
       },
       {
         "id": "8309258b57",
@@ -13762,7 +13831,7 @@
         "summary": "Journal of Clinical Oncology, Volume 45, Issue 1 , Page 4-7, January 2027.",
         "date": "2026-11-13",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-02258?af=R",
-        "score": 4.03
+        "score": 3.95
       },
       {
         "id": "6a7f2015f6",
@@ -13773,7 +13842,7 @@
         "summary": "In this multicenter phase 2 clinical study, Jiang et al. report that the antimicrobial metronidazole plus tislelizumab and fruquintinib achieved encouraging clinical activity with manageable toxicity in F. nucleatum-positive MSS metastatic CRC. Metronidazole reduced F. nucleatum without widespread dysbiosis, and the regimen enhanced CD8+…",
         "date": "2026-11-13",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes",
-        "score": 4.0
+        "score": 3.93
       },
       {
         "id": "af5288da22",
@@ -13784,7 +13853,7 @@
         "summary": "Antibiotics usually sabotage immune checkpoint blockade. In this issue of Cancer Cell, Jiang et al. report that pulsed, anaerobe-directed metronidazole added to an anti-PD-1 antibody and a VEGF receptor inhibitor achieved encouraging progression-free survival in Fusobacterium nucleatum-positive microsatellite-stable metastatic colorectal…",
         "date": "2026-11-13",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00479-4?rss=yes",
-        "score": 4.0
+        "score": 3.93
       },
       {
         "id": "e0ac2cd3bb",
@@ -13795,7 +13864,7 @@
         "summary": "Early endpoints as surrogates for long-term outcomes are essential for treatment efficacy evaluation. In this issue of Cancer Cell, Conforti et al. report that CPS + EG and Neo-Bioscore scores predict long-term outcomes at the patient level but not at the trial level, highlighting the need for better early endpoints that reliably capture…",
         "date": "2026-11-06",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00476-9?rss=yes",
-        "score": 3.52
+        "score": 3.46
       },
       {
         "id": "efb52c8149",
@@ -13806,7 +13875,7 @@
         "summary": "An electrocatalyst that removes excess glucose from the bloodstream could offer a new way to manage type 2 diabetes and obesity",
         "date": "2026-11-04",
         "url": "https://physicsworld.com/a/electronic-implant-shows-promise-for-drug-free-diabetes-control/",
-        "score": 3.04
+        "score": 2.99
       },
       {
         "id": "cb608b5dc7",
@@ -13817,7 +13886,7 @@
         "summary": "Reprogramming existing brain support cells into neurons offers a novel way to combat brain degeneration in mice with Alzheimer’s disease",
         "date": "2026-11-03",
         "url": "https://physicsworld.com/a/reversing-alzheimers-disease-nanoparticle-platform-converts-brain-cells-into-new-neurons/",
-        "score": 2.99
+        "score": 2.94
       },
       {
         "id": "e8f16860b0",
@@ -13828,7 +13897,7 @@
         "summary": "Journal of Clinical Oncology, Ahead of Print.",
         "date": "2026-10-30",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00578?af=R",
-        "score": 3.15
+        "score": 3.1
       },
       {
         "id": "31989a8428",
@@ -13839,7 +13908,7 @@
         "summary": "Journal of Clinical Oncology, Volume 45, Issue 1 , Page 60-68, January 2027.",
         "date": "2026-10-28",
         "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00802?af=R",
-        "score": 3.05
+        "score": 3.01
       },
       {
         "id": "bbc779395b",
@@ -13850,7 +13919,7 @@
         "summary": "Pallarés-Moratalla et al. identify a lipid-mediated paracrine circuit where glioblastoma (GBM) cells reprogram tumor-associated microglia/macrophages (TAMs) via CSF1R-PI3K to induce lysophosphatidylcholine (LPC) secretion and conversion to lysophosphatidic acids (LPAs) that drive GBM invasion. Disruption of the TAM-GBM crosstalk suppress…",
         "date": "2026-10-27",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00472-1?rss=yes",
-        "score": 3.0
+        "score": 2.95
       },
       {
         "id": "e1e90d3452",
@@ -13861,7 +13930,7 @@
         "summary": "Using data from 8,359 patients across nine randomized trials, Conforti et al. show that CPS + EG and Neo-Bioscore predict individual outcomes after neoadjuvant chemotherapy for early breast cancer but do not reliably predict long-term treatment effects at the trial level, highlighting their clinical value and limitations.",
         "date": "2026-10-27",
         "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00437-X?rss=yes",
-        "score": 3.0
+        "score": 2.95
       },
       {
         "id": "b0ed89a621",
@@ -13872,7 +13941,7 @@
         "summary": "Researchers report encouraging findings from the first clinical cohort of blind people treated with optogenetic therapy",
         "date": "2026-10-08",
         "url": "https://physicsworld.com/a/optogenetic-therapy-shows-promise-for-vision-restoration/",
-        "score": 2.09
+        "score": 2.07
       },
       {
         "id": "e801ea1b07",
@@ -13883,7 +13952,7 @@
         "summary": "Studies presented at the ASTRO 2026 meeting provide new evidence that could help inform radiation treatments of patients with brain metastases",
         "date": "2026-09-30",
         "url": "https://physicsworld.com/a/radiotherapy-trials-shape-future-treatments-of-brain-metastases/",
-        "score": 1.91
+        "score": 1.89
       },
       {
         "id": "be78587c91",
@@ -13894,7 +13963,7 @@
         "summary": "Launched at ASTRO 2026, the high-speed Accela platform can deliver stereotactic treatments in a single breath-hold",
         "date": "2026-09-29",
         "url": "https://physicsworld.com/a/siemens-healthineers-unveils-ultrafast-accela-radiotherapy-system/",
-        "score": 1.89
+        "score": 1.87
       }
     ]
   },
@@ -14101,6 +14170,434 @@
     }
   ],
   "workshop": [
+    {
+      "id": "w20270101_b1a52bd4",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T19:50:00+08:00",
+      "category": "AI与科技",
+      "title": "买回家的草莓蘑菇两天就烂？仿生秋葵保鲜膜测完，能买到了吗",
+      "lead": "买回家的草莓、香蕉和蘑菇放两天就发黑长毛，裹塑料保鲜膜还容易闷出水珠。2026年12月15日，青岛农业大学团队在国际期刊发表基于秋葵黏液的可降解保鲜膜与可水洗涂层，面向生鲜冷链与买菜家庭，但目前仍在实验室阶段，超市和菜场还买不到。",
+      "cover": "",
+      "image_count": 0,
+      "read_minutes": 4,
+      "word_count": 1795,
+      "pinned": false,
+      "sections": [
+        {
+          "heading": "裹着塑料保鲜膜，草莓和蘑菇为什么照样烂得快",
+          "paragraphs": [
+            "买回家的草莓、白双孢菇和香蕉，放两三天就容易软塌、长斑甚至冒白毛。果蔬摘下来还在继续呼吸和散水，从冷库运到货架再拎回室温厨房，温度一冷一热反复波动，变质更快。",
+            "日常最常见的商业聚乙烯（PE）塑料保鲜膜能拦住一部分水分散失，却很难调好透气比例。温度一变，膜内壁很容易凝出一层细密水珠。",
+            "在青岛农业大学团队的对照测试里，裹着普通PE膜的双孢菇很快闷出冷凝水、菌盖褐变并内部发黑长霉；香蕉和芒果也易加速熟烂。换用山梨酸钾等常规防腐剂浸泡，后段仍会发软暗沉，而用完即扔的塑料膜又难自然降解。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "学姑娘果搭只透气灯笼，秋葵黏液做成两套新外衣",
+          "paragraphs": [
+            "自然界早有现成解法：姑娘果（酸浆）果实外包着一层中空网状花萼，像只镂空小灯笼，既挡磕碰，又能调节内部氧气、二氧化碳和水汽。",
+            "2026年12月15日，青岛农业大学特种食品研究院鞠健课题组联合江南大学等团队，在国际材料期刊《先进复合与杂化材料》在线发表论文（8月4日投稿、12月4日接收；校方12月17日发布消息，科技日报12月21日报道）。团队以天然多糖“秋葵黏液”为底料，做出两套互补方案。",
+            "一套是可降解复合保鲜膜：在秋葵黏液里加入纤维素纳米纤维、羧甲基纤维素钠，以及装着姜黄素的壳聚糖多孔微球。微球撑出多级孔隙，把二氧化碳与氧气选择性透过比从2.6抬到约6.4（加0.7%微球）和8.0（加1.1%微球），形成低氧、中等二氧化碳微环境，放慢果蔬呼吸；姜黄素也在192小时测试里平缓缓释，兼顾抗氧化抑菌。",
+            "另一套是可食用水洗涂层：用双醛基化纤维素纳米晶加固秋葵黏液并加姜黄素。果蔬整颗浸液2分钟、室温晾干成膜；吃前放清水里泡4分钟即溶解澄清，自来水一冲就净。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "冷链小样多撑1到5天，表现和安全测到哪一步",
+          "paragraphs": [
+            "团队挑了草莓、芒果、香蕉、牛油果和双孢菇五种易腐果蔬，模拟“先4℃冷藏2到4天，再转25℃常温”的波动冷链。未处理对照组里，草莓、香蕉、双孢菇第6天失效，芒果和牛油果第10天失效。",
+            "换上秋葵复合保鲜膜后，货架期拉长到草莓7天、双孢菇8天、香蕉7天、芒果12天、牛油果13天，失重率比未处理组压低28.0%到59.6%（牛油果比商业PE膜再少22%），双孢菇第6天仍洁白紧实。",
+            "换用可水洗涂层后，货架期拉长到草莓7天、双孢菇8天、芒果11天、牛油果12天，香蕉从6天撑到11天、黑斑从第2天推迟到第5天。五种果蔬失重率比未涂组降43%到56%，测试结束可食用率稳在82.1%到93.6%，整体好于商业山梨酸钾。",
+            "安全与降解方面，细胞存活率高于91%、溶血率远低于5%，斑马鱼14天100%存活，绿豆芽6天发芽率86%（对照84%），24只小鼠灌胃指标正常；复合膜埋土第5天开裂、15天内明显分解，并富集链霉菌和芽孢杆菌、压低假单胞菌。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "实验室跑通之后，离超市和冰箱还差四道关",
+          "paragraphs": [
+            "从实验室小样走到超市货架，眼前还有四道实打实的门槛。",
+            "第一道是量产工艺与成本账。论文里的膜是将浆液倒入A4玻璃模具、50℃烘箱烘干制成的0.3毫米厚膜，涂层也是手工浸液晾干。秋葵黏液提取加上微球与纳米晶制备，如何改造成高速连续卷材产线、每斤果蔬多花多少钱，目前尚无中试和成本数据。",
+            "第二道是耐水耐拉的实战关。涂层浸水4分钟就溶解，保鲜膜泡水3小时也会瓦解分散，复合膜拉伸强度约2.97兆帕。遇到冷库结霜、菜场喷水加湿和长途货车颠簸，它能不能像普通塑料膜那样扛拉耐湿，还待真实冷链验证。",
+            "第三道是娇气浆果增幅有限，口感与审批未完。皮薄多汁的草莓用两套方案都只多撑1天；加了姜黄素的涂层偏淡黄到橙黄，论文未报告真人盲测气味与口感，商用前也必须通过食品接触材料和食用涂层审批。",
+            "第四道是降解终点尚未完全查清。埋土15天只是明显分解，不等于彻底矿化消失，作者在论文结尾明确提到，土壤微生物分解后的最终产物仍需后续研究追踪。",
+            "用秋葵黏液仿照姑娘果花萼，把少烂果与少塑料合到一处，实验室已经交出可比实证；但在工艺放大、耐湿测试、口感审批和降解终产物查清之前，这层植物外衣短期内还替不掉家里的保鲜盒和冰箱。"
+          ],
+          "callout": "",
+          "images": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Composites and Hybrid Materials（原始论文）",
+          "url": "https://link.springer.com/article/10.1007/s42114-026-02225-4"
+        },
+        {
+          "label": "青岛农业大学新闻网",
+          "url": "https://news.qau.edu.cn/content/xueshu/04b39e31b2a7466990974056cba55317"
+        },
+        {
+          "label": "科技日报",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/21/content_633552.html"
+        }
+      ]
+    },
+    {
+      "id": "w20270101_75603fd3",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T17:10:00+08:00",
+      "category": "AI与科技",
+      "title": "Grok 5值得花钱买吗？实测两档同拿60分，贵2.3倍",
+      "lead": "Grok 5内测眼下别急着花200美元尝鲜，多数开发者等公测更划算；仅重度高频写代码的企业团队可申请测试半价接口。",
+      "cover": "",
+      "image_count": 0,
+      "read_minutes": 3,
+      "word_count": 1566,
+      "pinned": false,
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "2026年12月31日，SpaceX Super Intelligence跨年前放出Grok 5测试版，主打编程、工程和长流程办公。",
+            "独立评测机构Artificial Analysis同日端出实测账本，反差很扎眼：Grok 5比上代猛跳一大级，可真要掏钱开顶档，多花一倍多反而一分没涨。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "独立实测账：High和Max同拿60分，钱花在哪了",
+          "paragraphs": [
+            "在Artificial Analysis综合智商指数里，Grok 5四个档位Low、Medium、High、Max依次拿48、57、60和60分。",
+            "落差就在后两档：High和Max同拿60分，但按标准API价算，High档单任务仅2.98美元，Max档飙到6.97美元。多掏134%算力钱没涨1分，选High档直省57%。",
+            "横向对比，Grok 5比上代Grok 4.7的34分大涨25分以上，追平谷歌Gemini 4 Neon的59分，紧贴GPT-6.3 Astra的61分，距榜首Claude Opus 5.6的65分差5分。",
+            "它的强弱项分化很明显：办公与终端最猛，AA-Briefcase拿1822分排第一，Terminal-Bench 4.1和科学终端榜冲到68%和79%，远超上代的25%和13%；幻觉率压到6%，Grok Bot首字回复快约六成。",
+            "遇上高难学术推理短板仍在。HLE-Diamond难题榜上，Grok 5官方60.2%、独立复测59.4%，落后Claude Opus 5.6的75.9%整整15.7个百分点。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "算力与定价：接口打五折，个人尝鲜卡在两道坑",
+          "paragraphs": [
+            "成绩大跨步靠堆算力和重写底层。官方披露，Grok 5采用1.8万亿参数循环Transformer架构，吃下100万亿Token，动用22万块英伟达GPU搭自研C++栈训了11天，136千瓦机柜中位功耗拉到86%，纯CUDA推理引擎让单卡吞吐快5倍。",
+            "官方放出公开浏览器演示：Grok 5单次调度29000个智能体写出450万行代码，还原超45000栋曼哈顿建筑和可运行地铁。",
+            "API标价也很狠：256K提示词以内输入每百万Token 2美元、输出6美元、缓存0.20美元，缓存折扣提至九折，内测再打五折，输出价不到Claude Opus 5.6标价20美元的三分之一。",
+            "可真上手有两道坑。先看接口，开发者文档明确内测API仅限受邀企业，普通开发者后台连模型都看不见；输入满256K整单全部Token直接翻倍计费，内测后上100万长文本还将收3倍价。",
+            "再看个人端，免排队只能订Ultra会员。9to5Mac核对发现，网页端月费200美元，在苹果美区商店的Grok Build内购却标259.99美元，每月多交近60美元苹果税。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "海外开发者实测口碑：现在该换还是该等",
+          "paragraphs": [
+            "跨年这两天，Hacker News讨论帖已冲到近600赞、400多条评论，Reddit编程与本地模型社区也在集中复盘。",
+            "工程师买账的地方很具体：底层训练推理栈扎实，办公流程单任务账单压得低，开发者Simon Willison也在原名Cursor的Grok Build里第一时间跑通了鹈鹕骑自行车矢量图测试。",
+            "泼冷水的同样清醒。不少人指出官方自测的航天飞控等内部工程榜外人无法复核，完整安全模型卡还没补齐；Reddit高赞回复直指关键，选编程模型不能光看百万Token单价，得算配工具链跑完真实项目的总账，以及会不会顺手改坏无关代码。",
+            "结论其实清楚：个人用户没必要花1400多元月费追测试版，去官网排队等免费内测或试玩曼哈顿演示就够；团队打算切接口，等公测放开后先拿High档跑自家代码库对账，别在Max档白交算力税。"
+          ],
+          "callout": "",
+          "images": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "SpaceX Super Intelligence 官方公告",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "label": "Artificial Analysis 独立评测报告",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        },
+        {
+          "label": "Grok 官方开发者文档",
+          "url": "https://docs.grok.com/developers/models/grok-5-beta"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        },
+        {
+          "label": "Simon Willison 工程笔记",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51141579"
+        }
+      ]
+    },
+    {
+      "id": "w20270101_48e40088",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T13:10:00+08:00",
+      "category": "科技数码",
+      "title": "买手机选512G还是1T？国产机曝上QLC，满盘跌至45兆",
+      "lead": "今年买新机优先选512GB，想买1TB趁现款TLC促销更稳。只存照片聊天、很少导大文件，降价后的QLC版也能用。",
+      "cover": "",
+      "image_count": 0,
+      "read_minutes": 3,
+      "word_count": 1465,
+      "pinned": false,
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "12月31日，数码博主“数码闲聊站”爆料，2027年国产手机将对标苹果引入QLC闪存（指机身存储，非运行内存）。首批落地品牌与容量暂未公布，但IT之家1月1日早报已点出核心疑问：以后买手机，1TB不一定比512GB更好。",
+            "过去加钱买顶配存储，大家默认空间更大、速度和寿命也跟着升档。可从苹果2026年9月开售iPhone 18 Pro系列起，这条老经验已经失效。",
+            "据IT之家援引第三方拆解统计，iPhone 18 Pro的256GB、512GB仍为TLC闪存，1TB的24个样本里有23个是QLC，2TB全为QLC，官网规格页却从未标注。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "同样叫1TB，为什么用久了会差一截",
+          "paragraphs": [
+            "主流TLC每单元存3 bit数据，只需分辨8种电压状态；QLC塞进4 bit，要精准识别16种状态。相同芯片面积下，QLC理论存储密度高约33%，单GB成本低20%到30%，在手机主板上更容易堆出1TB或2TB。",
+            "代价出在擦写寿命与原生速度。消费级QLC理论寿命约几百至1000次P/E，低于TLC常见的1000到3000次；原生写入也更慢。新机刚买来感觉不出来，是因为主控划出部分空间模拟高速SLC缓存兜底。",
+            "测试团队HOMOLAB对1TB QLC版iPhone 18 Pro Max做过FIO压测（Heise与快科技转引）：空盘动态缓存约250GB，连写可达3.2GB/s。可空间占用超60%后，缓存缩至约58GB，写穿落回原生颗粒时，后半程均速跌至约45MB/s，最低仅1.14MB/s。低队列混合读写里，512GB TLC版反超约38%。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "国产机为何跟进，成本卡死在内存上",
+          "paragraphs": [
+            "集邦咨询12月29日刚预测，2027年一季度NAND闪存合约价将回落3%到8%，国产机怎么反倒盯上更省钱的QLC？卡脖子的其实是运行内存。",
+            "中关村在线12月31日援引群智咨询数据，2027年一季度手机存储彻底劈成两半：256GB UFS闪存合约价预计跌8%，运行内存却继续大涨，4GB LPDDR4X预计环比涨21%，12GB LPDDR5X涨13%。市场还传有存储大厂向国际手机巨头提价约30%，虽未官宣，供应收紧已是事实。",
+            "AI服务器与高带宽内存抢走大批产能。Counterpoint指出，2026年以来全球手机均价已涨20%，运行内存成了旗舰机最贵单一元件。卢伟冰12月31日发文也直言，2027年内存还要涨。闪存小跌填不平内存窟窿，上QLC就成了保住1TB定价与毛利的现实退路。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "今年换机买还是等，三类人照着选",
+          "paragraphs": [
+            "先吃颗定心丸：1TB QLC按600次P/E粗算，理论总写入量也在600TB级别。普通人三五年聊微信、刷视频根本写不坏，真正要防的是高价买降级和满盘卡顿。",
+            "重度主力机用户，常拍4K视频、玩大型手游或频繁导几十GB素材，优先趁元旦春节促销挑2026年底上市、明确全系TLC的现款1TB机型；想等2027年新机，发售后先看拆解实测确认颗粒再下单。",
+            "在512GB和1TB间犹豫的主流买家，直接停在512GB更稳妥。按行业规律，256GB和512GB大概率保留TLC主力；面对今年运行内存继续涨价，预算有限优先保12GB以上运存，别为了大存储缩水运存。",
+            "只拿1TB囤微信记录和照片、很少连拷大文件的轻度用户，只要今年国产机换QLC后把1TB差价压下来，平时留出两三成空余空间，日常滑屏拍照一样顺手，不用为参数多掏冤枉钱。"
+          ],
+          "callout": "",
+          "images": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/050/679.htm"
+        },
+        {
+          "label": "凤凰网科技",
+          "url": "https://tech.ifeng.com/c/8zIyJZudU6U"
+        },
+        {
+          "label": "新浪财经",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzctk0425207.shtml"
+        },
+        {
+          "label": "中关村在线",
+          "url": "https://news.zol.com.cn/1290/12909596.html"
+        },
+        {
+          "label": "Heise Online",
+          "url": "https://heise.de/en/news/iPhone-18-Pro-QLC-storage-in-the-most-expensive-versions-11462316.html"
+        }
+      ]
+    },
+    {
+      "id": "w20270101_c68069cd",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T12:18:20+08:00",
+      "category": "全网热议",
+      "title": "75度坡10分钟清500米！高压线除冰机器人，最难不是敲冰",
+      "lead": "2026年12月中下旬寒潮冻雨接连南下，湖北、贵州、四川和云南四省高海拔山区的电网除冰机器人集体上场。武汉清凉寨220千伏京广高铁供电线跑出10分钟清冰500米的实测，贵州铜仁110千伏地线不到10分钟清完400米，12月25日到27日四川泥巴山和贵州六盘水又接连完成实战。拆开这套装备和一线运维账本就会明白，它真正值钱的本事不在敲冰力气大，而在专啃不能停电、没法直流融冰的架空地线死角，把电力工人撤回了地面安全线外。",
+      "cover": "",
+      "image_count": 0,
+      "read_minutes": 8,
+      "word_count": 3385,
+      "pinned": false,
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "12月15日，武汉黄陂清凉寨海拔800多米的山脊气温跌到零下5摄氏度，还刮着5到7级阵风。这里的局部山体坡度达到75度，冻雨一落，山路结成一片冰壳，连站稳都费劲。",
+            "架在山梁上的220千伏闵冯一二回输电线路，是京广高铁石武段的核心供电通道。国网武汉供电公司输电运检分公司运检六班班员柴进讲得很直白，列车天天跑，这条线一刻都不能停电，冰越结越厚就容易出故障。",
+            "这次上山的主角，是国网武汉供电公司启用的一台带桨叶蓝色无人机除冰机器人一体机。地面人员先放巡检无人机升空摸清覆冰点位，随后一键启动除冰机器人，它靠厘米级高精度北斗定位自己飞到导线上方稳稳挂线。",
+            "挂稳之后，机身前端的电动重锤、破冰轮和铲刀三路并进，一路把冰壳震碎、碾压、剥离，10分钟就能清完500米高压导线覆冰。更省事的是，清完这一档距它不用放回地面拆装搬运，自己松开爪子就能直接飞往下一档继续干，作业效率是上一代除冰机器人的三倍以上。",
+            "紧接着在12月25日到26日，西南高海拔重冰区也迎来新一轮实战。在四川雅安海拔2300多米的泥巴山垭口，国网四川超高压公司用大型无人机把除冰机器人吊上距地面60多米的500千伏石雅四回线，不停电清冰保住了川西水电送往成都的大动脉；在云南曲靖海拔近4000米的大海草山，两台提前驻线、带光伏板持续补能的防覆冰机器人，双电机爬30度坡、最快每秒移动2米，远程遥控就把110千伏金海龙线地线上的6毫米覆冰清干净了。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "直流融冰1小时融350公里，为何还要机器人一米米啃",
+          "paragraphs": [
+            "很多人看到机器人10分钟清500米，心里都会冒出一个问号：国内电网早就有大功率直流融冰技术，何必派个机器人在高空一米一米啃？",
+            "这笔账得翻回2008年贵州那场特大雪凝灾害来看。当年贵州平均覆冰厚度达到110毫米，每基铁塔承压高达36吨，而铁塔设计承重只有4到6吨，超载六到九倍。全省倒塔18.5万基，461万户停电，全部恢复耗了近两个月。",
+            "痛定思痛之后，电力系统建起了固定式和移动式直流融冰体系。据贵州广播电视台2026年12月23日报道，一套500千伏固定式直流融冰装置1小时就能融掉350公里长、最厚10厘米的线路覆冰；今年入冬前，贵州电网已备齐46套固定式和32套移动式融冰装置，倒闸操作时间从近两小时压到了7分钟。",
+            "既然直流融冰这么猛，为什么还得造除冰机器人？关键死角出在铁塔最顶上的那根架空地线上。",
+            "直流融冰的逻辑是把输电主导线当成一根超大号电热丝，通入几百甚至上千安培大电流让导线自己发热化冰。可高挂在塔顶防雷的架空地线平时根本不走负荷电流，不少既有线路地线没有做全绝缘化改造，没法直接通大电流加热；如果地线里面复合了通信光缆，贸然强电流高温融冰还可能烤伤内部光纤。",
+            "12月20日下午贵州铜仁110千伏开豹线的现场就把这个问题摆上了台面。这条线的主导线已经提前完成了直流融冰，顶上那根裹着超2厘米厚冰的架空地线却化不掉。过去这段地线只能停电，靠工人踩着结冰山路爬上铁塔一点点敲。当天无人机吊起除冰机器人挂上地线，破冰锤和除冰刀开道，不到10分钟就清完了约400米。铜仁供电局输电管理二所副总经理邱实算过时间账，这一趟省下了八成以上的时间，还做到了全程不停电。",
+            "同天黔东南镇远110千伏镇羊线的双履带碾压式机器人，6分18秒清完140多米地线。再加上京广高铁供电线、川西水电通道这类停不起电的大动脉，以及山谷垭口只有几百米局部结冰的微地形区段，为了几档冰拉掉整条主干线太不划算，除冰机器人正好把这块三不管死角严丝合缝补上了。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "最难不在敲碎冰壳，而在护线、越障和防弹跳",
+          "paragraphs": [
+            "在普通人印象里，高空除冰好像就是找个铁疙瘩把冰砸掉。可在四川泥巴山清溪观冰站值守人员彭智谋眼里，冬季高压线上最毒的覆冰叫雨凇，它不像松散的积雪一抖就落，而是冻雨水滴一层层冻实、密度接近纯冰，厚的时候有成人手腕粗细，像焊在铝线上的铁壳。",
+            "如果机器人只顾着使蛮力硬砸，会立刻惹出两桩大麻烦。",
+            "头一桩是伤线。高压导线多为钢芯铝绞线，外层铝股一旦被硬刀削出毛刺或断股，高电压下就会产生电晕放电，埋下断线隐患；架空光缆地线更是碰不得蛮力。另一桩更要命，叫脱冰跳跃。一档几百米线路裹着几百公斤甚至上吨冰壳，如果一整段冰在瞬间齐刷刷砸落，失去重压的导线会像拉满的弓弦一样猛地向上回弹，剧烈舞动极易引发相间短路，甚至把铁塔横担拽变形。",
+            "所以新型除冰机器人把破冰做成了一套分步配合的细活。电动重锤先高频小幅冲击，把硬如玻璃的雨凇震出裂纹；后面的破冰轮借着双凹槽防滑纹路把冰碾碎；铲刀或交错双履带再随着机身匀速前行，让碎冰一段一段有序剥落，既避免整档瞬间卸荷弹跳，又靠高精度传感器和算法实时测冰厚、调力度，保护铝股和光缆。",
+            "比破冰更让工程师头疼的，是线路上密密麻麻的障碍物。导地线上隔一段就挂着防震锤、悬垂线夹和接续管，早年的爬行机器人一顶到防震锤线夹凸起就卡死，得降回地面人工挪位。现在业内两条路并进：骑跨式机型换上可开合行走轮组，贴近防震锤时张开轮体跨过去再合拢；武汉清凉寨那台带旋翼的一体机更干脆，清完这一档直接松爪起飞，越过铁塔落到下一档继续清，把最耗时的反复装卸砍掉了。",
+            "把人工和机器的实测效率摆到同一张桌子上，差距一眼就能算清。国网安徽送变电2026年1月公开实测显示，传统人工登塔敲冰一天也就清理1到2公里，履带碾压式除冰机器人单日能跑出5公里以上；国网湖北送变电专责董运松披露过另一组数据，过去6名抢修人员冒险爬塔安装一套震动除冰装置要干6个小时，换成远程协同后2人监护2小时就能搞定。",
+            "四川泥巴山值守员杨磊说得实在，以前除冰得背着沉重工具爬上40多米高的结冰铁塔，爬到顶上整个人都累脱力了，再悬在半空抡锤敲冰，每一下都在跟打滑和高空坠落赌运气。机器人把单档作业压进10分钟，真正值钱的账不在省了几个工时，而在把人从结冰高塔撤回了地面。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "别神化黑科技：一线运维亲口认下的三道硬边界",
+          "paragraphs": [
+            "虽然除冰机器人刷足了存在感，但跑去听一线供电局的实话，没人会吹它能彻底替代直流融冰和人工运维。",
+            "最直接的硬约束就是天气窗口。12月26日到27日，南方电网贵州六盘水供电局在董地乡两条500千伏电厂送出线上，用大型无人机挂载一米多长的高强度金属棒带电敲冰，五次击打就震落了数十米覆冰。可同一轮寒潮里，海拔2600多米的梅花山110千伏铁路供电线遇上大风加浓雾，无人机根本没法安全起飞挂载，供电局立刻切回220千伏水城变电站，往线路输送500安培直流电流融冰兜底。",
+            "无人机挂载模式怕大风、怕浓雾、怕低能见度冻雨，电池在零下低温里掉电也快。这也是为什么云南曲靖大海草山、湖北和浙江部分重冰区，开始把自带光伏板和储能电池的小机器人提前常驻挂在线上，不等大雪封山、车进不去无人机飞不起来再应急救火，而是覆冰刚长到几毫米就自动启动清掉。",
+            "线路结构本身也卡着边界。耐张塔两侧金具密集的跳线区段、极端冻雨下超厚偏心冰凌，机器人的轮组夹持和越障仍有盲区，复杂精密部位依旧需要人工在安全条件下做最后一道兜底。与此同时，直流融冰本身也在进化，2026年12月16日南网超高压大理局就在正负800千伏新东直流首次跑通了地线与光缆的不停电融冰，地线升温8.1摄氏度平稳脱冰，期间照常向广东送电1668万千瓦时。",
+            "今天国内高海拔重冰区真正跑顺的，是一套各守其职的梯队配合：主网大动脉靠直流融冰成百公里清场，直流融不到、停电停不起的架空地线和陡坡哑口交给无人机或驻线机器人精准啃掉，极端复杂节点留给专业队伍守底。从2008年踩着冻雨滑坡拿竹竿敲冰、近两个月才全网复电，到如今人在山脚盯着遥控屏、10分钟清完几百米冰线，电力装备升级最踏实的意义，就是让高危苦活离一线工人越来越远。后续高山驻线防冰机器人和特高压不停电融冰的下一轮冬季实战账本，极轨备忘录会继续盯紧拆解。"
+          ],
+          "callout": "",
+          "images": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "科技日报",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/16/content_630895.html"
+        },
+        {
+          "label": "湖北日报",
+          "url": "https://news.hubeidaily.net/pc/c_6265099.html"
+        },
+        {
+          "label": "贵州广播电视台",
+          "url": "https://gzstv.com/a/bb74d9d9bd9b4196bc3f6ee71df1e44d"
+        },
+        {
+          "label": "中国新闻网（新浪财经转载）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmpup6648477.shtml"
+        },
+        {
+          "label": "南方电网贵州六盘水供电局（腾讯新闻）",
+          "url": "https://news.qq.com/rain/a/20261229A0FGFQ00"
+        },
+        {
+          "label": "武汉市科学技术局",
+          "url": "https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202612/t20261217_2895127.html"
+        },
+        {
+          "label": "科技日报（湖北破冰机器人首战）",
+          "url": "https://www.stdaily.com/web/gdxw/2026-01/22/content_464973.html"
+        },
+        {
+          "label": "腾讯新闻（安徽送变电除冰机器人）",
+          "url": "https://news.qq.com/rain/a/20260122A05WE200"
+        }
+      ]
+    },
+    {
+      "id": "w20270101_42a61529",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T10:40:00+08:00",
+      "category": "全网热议",
+      "title": "用海盗船原厂线竟拒保显卡！蓝宝石强推自带转接线，已烧9起",
+      "lead": "花钱买大牌电源的原厂600W直连线，原本是想避开16针转接头烧卡的坑，结果蓝宝石客服一封邮件把玩家整懵了：只要走保修时查出没用蓝宝石自带线，直接不予保修。更讽刺的是，蓝宝石自家官网安装图把电源原生线排在第一位，而被客服力推的随卡蓝头转接线，此前早就被外媒追踪出至少9起烧熔案例。",
+      "cover": "",
+      "image_count": 0,
+      "read_minutes": 6,
+      "word_count": 2672,
+      "pinned": false,
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "事情刚在2026年底至2027年元旦期间在外网硬件圈炸锅。据Wccftech和Reddit装机板块公开记录，玩家u/ina2702入手了一张蓝宝石RX 9070 XT NITRO+显卡，打算配手里的海盗船RM850x电源，还专门从海盗船官网买了一根标称600W的原厂Type 4供电线，型号CP-8920332。",
+            "这不是地摊杂牌线，也不是跨品牌混插。装机前为了稳妥，他先给蓝宝石客服发邮件确认会不会影响售后，结果收到一段白纸黑字的硬话：一旦发生保修索赔，如果查明没有使用蓝宝石自带线缆，将无法获得保修，只是这类情况非常罕见。",
+            "他紧接着追问：那如果换成海盗船、海韵这类大牌ATX 3.1电源出厂自带的原生12V-2x6线呢？蓝宝石客服依旧不肯给明确承诺，反复建议想省心就老实用随卡附带的转接线。",
+            "这条回复一贴出来，海外DIY玩家直接炸了。大家花钱升级新电源、买大厂原装线，图的就是少一层转接点、降低烧接口概率，现在显卡厂反手拿保修画圈，等于把消费者架在火上烤：用自家转接线怕烧卡，用电源原厂线怕拒保。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "官网叫直插，客服喊拒保：自打耳光的九起旧账",
+          "paragraphs": [
+            "最让玩家血压拉满的，不是客服照本宣科，而是蓝宝石自己买前和买后的口径完全拧着来。",
+            "翻开蓝宝石RX 9070 XT NITRO+英文与德文官网产品页，白纸黑字写得清清楚楚：随卡附带的3×8-pin转12V-2x6转接线，是给没有原生12V-2x6接口的电源备用的。德媒Blogspan在2026年12月31日核对官网安装示意图时发现，蓝宝石甚至把直插电源自带12V-2x6线排在第一顺位，压根没指定过必须用哪家线材。",
+            "再查蓝宝石欧盟官网保修条款，免责清单里只写了不兼容或不合适配件直接导致的损坏不保，通篇找不到一句禁用电源原厂直连线的规定。买前宣传怎么顺手怎么画，买后真问到售后责任，立刻缩回只认自带转接线的安全屋。",
+            "更打脸的旧账在过去一年已经摆了一地。外媒VideoCardz从2025年10月一路追踪到2026年4月，蓝宝石RX 9070 XT NITRO+公开记录在案的12V-2x6烧熔案例至少达到9起，到了2026年6月和9月社区里又冒出新受害者，而这些烧糊的卡几乎清一色用的正是蓝宝石盒里那根蓝头3×8-pin转接线。",
+            "2025年11月第二起案例的苦主就直言，自己正是听信说明书推荐才老实插了原装转接线，结果顶部一整排针脚烧黑黑屏。连蓝宝石自家公关负责人Ed Crisler在2025年12月受访时，都曾把当时见到的3起烧熔案指向转接线问题，而不是显卡接口或电源本身。",
+            "甚至到了2026年6月，还有玩家全程使用盒内原装蓝头转接线、显卡跑在280W就烧毁了插头，寄修后渠道售后测了48小时说卡还能点亮，直接把原卡退了回来，连烧糊的转接线都没给换。真按客服说的乖乖用自带线，出事照样未必顺当。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "不止蓝宝石：PNY早就拿原装电源线秒拒5090",
+          "paragraphs": [
+            "如果觉得这只是蓝宝石某位一线客服嘴瓢，看看2026年9月PNY那场风波，就知道整条显卡售后链条早就暗藏这套免责剧本。",
+            "据Tom's Hardware与TweakTown报道，玩家u/Melodic_Initial_1767的PNY RTX 5090在未超频、甚至手动拉低功耗上限的情况下，待机时把12V-2x6供电线两头烧了个彻底。他用的并非来路不明的转接线，而是华擎PG-1600G这款ATX 3.1电源出厂自带的原装直连线。",
+            "结果提交售后当天，PNY直接书面拒保，理由嚣张又直白：只有PNY核准的随卡线或转接头在保，使用任何第三方线、转接头或电源自带线导致的熔毁一律不保，让消费者去找电源厂索赔。",
+            "当事人把PNY的2025年新版保修文档和盒内安装说明书从头搜到尾，里面压根没提过16针供电线限制，说明书配图甚至还停留在老旧的6针和8针接口。他连续两次邮件追问到底援引哪一条条款，二十分钟后换来高级技术员一句决定为最终裁定，工单直接被强行关闭。",
+            "这套踢皮球逻辑一旦摊开看，荒诞感拉满：ATX 3.1电源厂花大价钱把16针直出线做成行业新标准，显卡厂顺手把16针焊上旗舰卡卖高价，可一旦小尺寸高电流接口扛不住发热熔毁，显卡厂一推二六五把锅甩给电源线，电源厂又咬定显卡端负载不均，最后真金白银买单的普通玩家两头落空。"
+          ],
+          "callout": "",
+          "images": []
+        },
+        {
+          "heading": "正反两派吵翻：普通玩家买卡怎么躲开售后死局",
+          "paragraphs": [
+            "事件发酵后，外网评论区迅速撕成两派。帮厂商说话的工程实用派拿出德国大零售商Mindfactory的数据，指出RX 9070 XT NITRO+的整体返修率其实只有0.99%，大盘并未失控。他们认为海盗船这根Type 4线在电源端是双8-pin转16针，跟蓝宝石标配三8-pin结构不同，显卡厂管不住市面几十家电源厂的端子公差，客服给出保守答复只是在守免责底线。",
+            "反对派的回怼则一针见血：12V-2x6接口在ATX 3.1电源端和显卡端早就统一规格，如果厂商真觉得别家线不靠谱，为什么不随卡直接送一根双头原生直连线，偏偏给一根公认更容易松动偏载的三合一八爪鱼转接线？",
+            "法律派更是搬出欧洲消费保修法规反击：在德国等欧盟市场，零售商承担法定质保，首年出现故障默认推定出厂缺陷，必须由商家自证是第三方线材直接导致损坏，根本不是客服一封邮件就能单方面作废保修。评论区甚至冒出辛辣的黑色幽默，劝大家真出事别傻傻主动交代用了电源线，免得白白送给售后拒保把柄。",
+            "抛开口水仗，这起风波给今年打算装机升级的普通玩家划出了三条硬账。第一，AMD官方压根没强制RX 9070 XT必须上16针接口，如果不想在选线和保修之间反复内耗，同代直接选传统双8-pin或三8-pin供电的版本，比如同门蓝宝石Pulse、Pure或其他老接口非公卡，是最省心的躲坑办法。",
+            "第二，已经买了12V-2x6显卡的玩家，装机时务必把官网支持电源原生线的页面和沟通记录留档，同时优先选择合规ATX 3.1电源原装直连线，插到底听见卡扣锁死、避免背板强行死折。第三，坚决别跨品牌混用模组线，也别迷信彩色防呆头就能免疫烧毁，蓝头和黄头在过去一年里都烧过。",
+            "后续蓝宝石是否会正面修订保修口径，以及新一代显卡供电接口的实测动态，「极轨备忘录」会继续盯紧拆解。"
+          ],
+          "callout": "",
+          "images": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wccftech",
+          "url": "https://wccftech.com/sapphire-rx-9070-xt-12v-2x6-cable-warranty/"
+        },
+        {
+          "label": "Reddit r/buildapc原帖（u/ina2702）",
+          "url": "https://www.reddit.com/r/buildapc/comments/1yxd7o7/sapphire_told_me_my_warranty_is_void_if_i_use_a/"
+        },
+        {
+          "label": "Blogspan（德国科技媒体）",
+          "url": "https://www.blogspan.net/sapphire-rx-9070-xt-garantie-stromkabel/"
+        },
+        {
+          "label": "VideoCardz",
+          "url": "https://videocardz.com/newz/sapphire-nitro-rx-9070-xt-hits-8-reported-12v-2x6-connector-melt-cases"
+        },
+        {
+          "label": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/pny-allegedly-refuses-to-cover-melted-rtx-5090-powered-by-native-power-supply-cable-company-closes-users-ticket-when-questioned-on-policy"
+        },
+        {
+          "label": "SAPPHIRE蓝宝石官方产品页",
+          "url": "https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-9070-xt-16g-gddr6"
+        }
+      ]
+    },
     {
       "id": "w20270101_8bcfab2c",
       "date": "2027-01-01",
@@ -16312,452 +16809,6 @@
         {
           "label": "Reddit (r/technology)",
           "url": "https://www.reddit.com/comments/1yt99nr/"
-        }
-      ]
-    },
-    {
-      "id": "w20261227_aab8016d",
-      "date": "2026-12-27",
-      "created_at": "2026-12-27T15:26:00+08:00",
-      "category": "AI与科技",
-      "title": "毛利超阿斯麦7个点！谢志峰拆中芯台积电：卡脖真不止光刻机",
-      "lead": "提起国产芯片制造被卡脖子，多数人第一反应就是阿斯麦的极紫外光刻机。但在12月初《中国基金报》专访里，从业40年的中芯国际联合创始人谢志峰捅破了一层更隐蔽的窗户纸：一条晶圆产线要配齐500多种关键设备，美国一家做在线检测的公司科磊，毛利率甚至比垄断极紫外光刻机的阿斯麦还高。把这份产线设备账和多重曝光良率账算透，才能真正看懂中芯与台积电的差距在哪，以及2032年那句并驾齐驱到底押在什么底牌上。",
-      "cover": "",
-      "image_count": 0,
-      "read_minutes": 8,
-      "word_count": 3738,
-      "pinned": false,
-      "sections": [
-        {
-          "heading": "",
-          "paragraphs": [
-            "在半导体圈里，谢志峰不是纸上谈兵的评论员。他1988年进英特尔，1990年拿过英特尔最高技术成就奖，在新加坡特许半导体时直属上司就是现任台积电董事长魏哲家，2000年又跟着张汝京一起创立了中芯国际。",
-            "正因为摸过整整40年晶圆产线，他12月6日在专访里泼的这盆冷水格外扎心：建一座现代晶圆厂，大约七成投资都用来买设备，光关键设备就有500多种，光刻机只是最显眼的那一台；目前国内还没完全攻克的，还有十几种关键装备。",
-            "他顺手点名了一家圈外人不太熟的美国巨头——科磊（KLA），直言这家做在线检测设备的公司毛利率比阿斯麦还高，全世界就这一家能做到这种地步。",
-            "翻出两家公司向美国证券交易委员会提交的公开数据一核对，谢志峰半句没夸大。截至2026年9月季，科磊近十二个月综合毛利率高达61.5%，单季更是冲到61.9%，核心的半导体工艺控制板块毛利率高达63.6%。",
-            "同期独家垄断全球极紫外光刻机的阿斯麦，近十二个月毛利率为54.3%（2025财年为52.8%）；另外两家美系巨头泛林集团和应用材料，毛利率分别是51.1%和49.4%。科磊硬是比阿斯麦高出整整7.2个百分点。",
-            "这么高的溢价靠什么撑着？2026年12月15日，美国安全与新兴技术中心（CSET）援引TechInsights统计公布的2025年行业账本给出了答案：全球晶圆量测与检测设备市场，科磊一家独吞56.8%，是第二名应用材料11.2%的五倍多；在规模67亿美元、门槛最高的晶圆缺陷检测细分赛道里，科磊更是拿走85.9%的份额，同口径下中国本土厂商当年仅占0.7%。",
-            "下次再听人说“只要造出光刻机就大结局”，直接把这组数字甩出去就行。光刻机负责在硅片上画电路，在线检测设备才是给整条产线良率盖章的终审裁判，少哪一道闸门，芯片都出不了货。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "没极紫外硬做7纳米，多重曝光为何反把账本拖沉",
-          "paragraphs": [
-            "既然国产制造已经能用现有的193纳米深紫外（DUV）浸没式光刻机做出7纳米级芯片，中芯和台积电的真实代差到底差在哪里？谢志峰用纯代工口径点过一句实话：刨除全产业链模式的三星，单论纯晶圆代工，中芯其实早就站稳了全球第二，问题不在成熟制程体量，而在先进制程的工艺成本和良率剪刀差。",
-            "把台积电和缺极紫外（EUV）设备的产线放在一张工程账上比，差距立刻显形。据Semiconductor Engineering公开拆解的7纳米工艺数据，14纳米和10纳米时代，一颗芯片大约需要60层掩膜版；到了7纳米，如果手里有13.5纳米波长的极紫外光刻机，关键微缩层一次曝光就能成型，整套掩膜版可以稳在50到60层。",
-            "可要是没有极紫外，只能拿193纳米深紫外光刻机配合自对准四重曝光（SAQP）加多道切割掩膜硬拼，整颗芯片的掩膜版层数会直接飙升到80至85层，单是关键层的光刻步骤就要从极紫外的9到12步暴涨到34步。",
-            "层数一涨，时间和误差两笔账同时爆炸。每多做一层掩膜，晶圆在厂里平均要多耗1到1.5天加工工时，一套深紫外多重曝光7纳米流程跑下来，出货周期会被拉长到接近5个月，比极紫外产线至少多熬1个月以上。",
-            "更致命的是物理误差的指数级叠加。四重曝光意味着每一层精细线路都要拆成好几轮沉积、涂胶、曝光和刻蚀，只要上下两层套刻偏了哪怕1纳米，晶体管的漏电和信号时序就会当场异常。按TechInsights和第三方半导体研究机构DataDeep Tech公开估算（注：属行业分析估算，非代工厂官方披露），依赖深紫外多重曝光生产7纳米及延伸节点，综合良率大概率落在30%到50%以上区间，折算到每一颗合格芯片，制造成本高达常规极紫外商业代工的2到3倍。",
-            "讽刺的地方就在这里：本来是为了绕开极紫外光刻机才被迫走多重曝光，可每一轮新增的光刻和刻蚀循环结束后，产线都必须额外增加高精度套刻测量与缺陷复查步骤。结果光刻机还没绕完，对科磊这类高端光学和电子束检测机台的依赖反而成倍加重。",
-            "而另一边的台积电，2纳米（N2）工艺引入环绕栅极晶体管，目前公开行业口径显示主流良率已站稳70%左右，单片300毫米晶圆代工价约3万美元依然被算力大厂抢空。中芯与台积电之间拉开的那五六年先进节点身位，差的不只是某一台机器的分辨率，更是整套多重曝光下的工期、良率和单片经济账。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "九大设备劈成三梯队，量检测为何连卡两年14%",
-          "paragraphs": [
-            "把谢志峰说的“500多种设备还有十几种没攻克”摊开对照最新产线采购账，国产替代其实早就不是齐步走，而是撕裂成了截然不同的三个梯队。",
-            "据与非网（Global EEFocus）2026年12月援引MIR DATABANK的统计，2026年上半年中国大陆晶圆制造设备市场规模约1180亿元，主要设备综合国产化率达到26%，比2025年同期提升了6.3个百分点，全年预计摸到30%。",
-            "跑在最前面的是化学机械抛光（CMP）、物理气相沉积（PVD）和刻蚀机三驾马车。2026年上半年，CMP和PVD国产化率双双跨过50%门槛，全年有望冲到55%；刻蚀机也拉到了约40%，中微公司的介质刻蚀机甚至已经打进5纳米产线。而且受限于先进光刻机，国内厂用多重曝光和多层三维闪存堆叠越多，刻蚀步骤越密集，反而把国产刻蚀机的用量硬生生推高了一大截。",
-            "排在中间的是化学气相沉积（CVD）、离子注入和清洗设备，国产化率集中在20%到30%区间，借着国内存储大厂扩产的新建产线窗口，正在加速拿单爬坡。",
-            "真正让人倒吸一口凉气的，是牢牢垫底的第三梯队：涂胶显影设备从2025年上半年的7.3%爬到了12.8%，光刻设备整体约6%且大多停在成熟节点与封装；而九大核心设备里唯一一整年纹丝不动、零增长的死结，恰恰就是谢志峰点名的量测与检测——2025年上半年是14%，2026年上半年依然卡死在14%。",
-            "另外一道更隐蔽的断层藏在制程线里。综合多方行业盘点，28纳米及以上成熟产线的设备国产化率已经过半，可只要跨进14纳米及以下先进节点，全线设备国产化率依然不足15%。",
-            "为什么国产厂商能把刻蚀机打进5纳米，却在量测与检测面前卡得如此吃力？答案很现实：刻蚀机和抛光机直接加工晶圆，参数行不行跑完一批就能验出来；量检测设备不生产电路，它负责揪出纳米级的致命暗伤，决定整批晶圆判死刑还是放行。在产线里换掉科磊，相当于把整座工厂的良率裁判标准推倒重来，哪怕国产机台便宜三成、工程师几小时就能赶到现场，只要高端明场光学和电子束复检漏掉极微小的颗粒缺陷，一整批几十万美元的晶圆就全打了水漂，晶圆厂自然不敢轻易松口。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "2032年喊出并驾齐驱，真底牌不是硬追2纳米",
-          "paragraphs": [
-            "既然高端光刻机和量检测这十几块硬骨头这么难啃，谢志峰凭什么给出一张精确到6年后的2032年时间表？仔细拆他专访里的原话，他压根没打算让中芯沿着2纳米极紫外单点微缩的老路和台积电拼刺刀，而是算了两笔实打实的物理硬账。",
-            "第一笔是全链条攻关加晶圆厂爬坡的硬周期。谢志峰在采访里算得极其直白：一座现代晶圆厂，光打地基建厂房就要18个月，设备进场调试6个月，满打满算2年才能试产；从小批量月产2000片一路爬到5万片满产，还要耗掉3年做工程师磨合和客户验证，整整5年才能走完一轮产能翻倍。如果剩余十几种关键装备和核心光学、射频零部件能在2030年前后攻克产线验证关，再叠上两年量产爬坡，时间坐标正好落在2032年前后。",
-            "第二笔底牌更关键，就是换道做三维集成与存算一体。谢志峰在专访里专门纠正了一个常被念歪的词：三维集成是制造工艺方案，存算一体才是最终跑起来的芯片产品。如今人工智能算力最头疼的早就不只是晶体管尺寸缩得够不够小，而是数据在内存和计算芯片之间来回搬运撞上的“内存墙”——大部分电都白白烧在了数据搬运的路上。",
-            "如果用三维集成把高带宽存储晶圆和逻辑计算晶圆像盖楼一样垂直键合到一块，把传输距离压到微米级，哪怕不靠3万美元一片的2纳米极紫外工艺，照样能在系统能效和算力密度上绕过单点制程封锁。谢志峰直言，这类三维集成生产线眼下全球都在抢着建，而他和老搭档创办的团队已经跑通了早期量产。",
-            "但这条新路也有一道死门槛：没有自己的晶圆制造厂，再漂亮的三维集成图纸也只是废纸。谢志峰把话撂得很重，国内眼下真正攥着存算一体制造命门的就是四家厂——做存储的长鑫、长存，加做逻辑制造的中芯国际、华虹宏力。只有把这四家制造底盘连成一张网，同时在成熟制程把性价比打穿全球市场、拿现金流反哺先进设备验证，2032年的综合赶超才算有地基可踩。",
-            "算清这整本产线账，很多网上的吵架就有了答案：芯片竞争从来不是盯着一个纳米数字喊口号，而是比谁先把那十几种隐形设备短板补齐、把三维集成的量产良率打扎实。后续国产高端量检测机台产线验证与三维堆叠工艺的公开新账本，「极轨备忘录」会继续盯紧拆解。"
-          ],
-          "callout": "",
-          "images": []
-        }
-      ],
-      "sources": [
-        {
-          "label": "中国基金报（新浪财经）",
-          "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcewfm3924946.shtml"
-        },
-        {
-          "label": "SEC-API（科磊Q1 FY27财报SEC解析）",
-          "url": "https://sec-api.io/insights/kla-klac-q1-fy27-earnings-sec-filing-analysis"
-        },
-        {
-          "label": "Chip Supply Chain（CSET/TechInsights）",
-          "url": "https://chipsupplychain.org/pdf/metrology-and-inspection.pdf"
-        },
-        {
-          "label": "与非网 Global EEFocus（MIR 2026H1报告）",
-          "url": "https://global.eefocus.com/article/etching-cmp-and-pvd-lead-chinas-wafer-equipment-localization-in-2026.html"
-        },
-        {
-          "label": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/why-euv-is-so-difficult"
-        },
-        {
-          "label": "DataDeep Tech",
-          "url": "https://datadeep.tech/5nm-without-euv"
-        }
-      ]
-    },
-    {
-      "id": "w20261227_7a33fd34",
-      "date": "2026-12-27",
-      "created_at": "2026-12-27T14:38:30+08:00",
-      "category": "AI与科技",
-      "title": "偷跑86天平安夜才发信！索尼PS拿数据训AI，7开关独缺退出",
-      "lead": "2026年12月24日平安夜，全球大批刚拆开圣诞礼物的PS5玩家收到索尼群发的隐私政策更新邮件。邮件轻飘飘甩出一句“无需操作自动生效”，却被眼尖玩家当场扒穿：新版条款早在9月29日就已静默生效86天，明文允许拿玩家个人信息训练AI，7项隐私开关里偏偏独缺退出项。",
-      "cover": "",
-      "image_count": 0,
-      "read_minutes": 7,
-      "word_count": 3358,
-      "pinned": false,
-      "sections": [
-        {
-          "heading": "平安夜马后炮：先偷跑86天，花钱买机还要免费喂AI",
-          "paragraphs": [
-            "以前互联网有句人尽皆知的老话，免费的产品，你自己就是商品。可到了2026年底，索尼互动娱乐给全球玩家上了一堂更狠的课：就算你真金白银掏钱买了单，照样可能变成大厂AI的免费燃料。",
-            "外媒MakeUseOf在12月26日直接替玩家算了一笔扎心账：在美国市场，一台PS5主机起售价600美元（约合人民币4300元以上），一款新发行的主流游戏卖到70美元（约500元），联机必备的PS Plus年费会员还要再掏80美元（约580元）。硬件、软件、会员三道钱一道没少收。",
-            "偏偏挑在12月24日欧美平安夜，无数人正忙着过节拆礼物的档口，索尼把一封题为“全球隐私政策更新”的邮件塞进了玩家收件箱。邮件语气客气得很，开头说这是为了把各地区版本合并成统一政策，让条款更好懂，紧接着顺嘴带过一句扩展说明，提到可能会用个人信息开发和优化“AI驱动的工具和功能”。",
-            "真正把玩家彻底点炸的，是邮件里藏着的一前一后两句话：第一句写着生效日期是2026年9月29日，最后一句干脆利落告诉你“无需采取任何操作，更改自动生效”。算算日子，从9月29日到12月24日，这套新规已经一声不吭跑了整整86天。先斩后奏近三个月，挑大家最没空细看邮件的节日前夜补发通知，换谁看都像故意打时间差。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "扒穿V10条款：语音录像离线全包，7个开关唯独关不掉AI",
-          "paragraphs": [
-            "别以为这只是索尼拿旧瓶装新酒。游戏媒体Inven Global和Notebookcheck翻出网页存档逐字比对，证据摆得明明白白：索尼上一版2026年3月修订的美国隐私政策，以及更早的英国、日本地区版本里，开发条款只提过用于优化用户界面或游戏性能，通篇没有出现人工智能或机器学习字样。截至12月27日，PlayStation哈萨克斯坦页面上甚至还挂着没同步完的Version 9.3旧版，对照之下新增内容一眼穿帮。",
-            "而在9月29日正式上线的Version 10（标注08.2026）版本里，索尼把相关内容塞进了服务条款，白纸黑字加上了一句狠话：公司可能使用个人信息来开发和优化新技术，“包括开发和训练人工智能及机器学习模型”。",
-            "更让人心里发毛的，是条款里对“个人信息”四个字的口袋式写法。翻开PlayStation美国官方隐私政策原文就能看到，索尼定义的个人信息范围极宽，涵盖你发送和接收的语音与文字消息内容、客服通话录音、用户自制内容、屏幕游戏画面录像、局内操作与菜单路径、系统报错时的截图与视频，以及购买交易记录。",
-            "连拔掉网线打单机都没躲过去。官方条款原话明确写明，如果玩家在离线状态下使用PlayStation主机游玩游戏或应用，设备可能会把这次离线会话的个人信息暂存在本地，等到下一次连接互联网时再上传收集。",
-            "整套条款里，索尼压根没写哪几类数据绝对不准喂给AI，没点名正在训练哪款AI产品，甚至没有单列儿童账号的AI训练豁免项。最讽刺的在设置菜单里：在“你的选择与权利”一栏，索尼整整齐齐列了7项开关，个性化广告、购买推荐、设备数据收集档位、营销邮件、社交信息共享、分享内容、语音聊天转文字数据收集，一样不少，唯独找不到“退出AI训练”的开关。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "外网彻底吵翻：一家独大的傲慢，还是全行业早就在偷干？",
-          "paragraphs": [
-            "邮件一曝光，X平台和Reddit立刻炸成大型对线现场。X博主Pirat_Nation晒出邮件吐槽“9月29日生效、三个月后才发信”，单帖迅速冲上近27万浏览、4700多赞。Reddit隐私板块一篇逐条拆解AI训练与离线记录的帖子，也很快顶破1300赞，两派玩家把底裤扒得干干净净。",
-            "开火最猛的炮轰派，句句都戳在索尼的痛点上。X热评第一直接飙到615赞：“索尼压根不在乎消费者，这就是手握庞大玩家基本盘、一家独大没对手之后的傲慢。”另一条412赞的高赞评论顺手翻出旧账，直指不久前刚闹出PSN账号频频被盗的风波，紧接着就改条款抓数据，很难不让人怀疑。还有玩家算起商业账，质问“拿我们的数据去训模型，回头做成产品再卖回给我们，凭啥不给玩家分红”；更损的一条评论调侃，“一封邮件憋了三个月才发出来，看来索尼那套AI确实急需多练练”。",
-            "Reddit这边的火气同样没压住。一条357赞的神回复直接阴阳：“下一步怕不是半夜休眠时偷跑PS5算力帮他们做AI推理，哪天机箱风扇自己狂转起来我都毫不意外。”还有226赞的高赞评论追问，先悄悄按新规收了三个月数据再发邮件补告，到底合不合法。不少硬核玩家干脆放话，以后给PS5插上WiFi智能插座，不玩就物理断电，或者直接转向PC平台，X评论区里喊着给PS5越狱的留言也拿到140赞。欧洲玩家则去查了英国和爱尔兰官网页面，确认一样塞了AI训练条款，提醒大家留好平安夜邮件日期，因为欧盟通用数据保护条例要求变更数据用途必须事前告知，而不是事后补票。",
-            "当然，评论区里也有反方和冷静派站出来泼冷水。在另一条X热帖下，有用户直接回怼：“所有社交平台都在干一样的事，这算什么大新闻？”还有人反讽发帖博主，“你现在发这条吐槽帖，本身就在喂X平台的AI”，甚至质问“卡普空用AI就没事，怎么轮到索尼就被围攻”。Reddit上也有一条21赞的理性回复指出，把AI那一句撇开，消费记录反欺诈、输入联想词库、奖杯自动截屏本来就是主机厂和科技大厂干了多年的老操作，“无需操作自动生效”无非是行业通用的法务硬话，意思是不同意就别用，法务写明白只是为了防日后吃官司。",
-            "平心而论，事实边界得摆清：索尼条款写的是“可能使用”，目前没有公开实锤证明索尼已经把哪段玩家私聊语音塞进了具体大模型。但拿“别家社交软件也在干”来替索尼洗地，根本站不住脚。社交软件免费开放，PS5却是玩家花几千块买回客厅的私人付费硬件，还得按年续费。更何况，索尼在合法依据一栏列了合同、合法利益、法定义务和用户同意四项，既没在合法利益举例里写AI训练，又没把AI训练绑到用户主动同意上。一边用模糊口袋条款把权利拿满，一边把告知拖后86天，再叠加上近期砍光盘推全面数字租用的积怨，玩家气炸根本不是小题大做，而是忍无可忍。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "既然不给一键退出，PS5玩家眼下能做哪四步止损",
-          "paragraphs": [
-            "条款里确实写着“继续使用PlayStation服务即视同接受修订版本”，而且索尼也没有说明，把主机数据调低或提交删除请求，到底能不能把已有记录彻底挡在AI训练集外面。但什么都不做白白敞开大门显然更亏，眼下能收紧的源头开关，手上有PS5的玩家可以花两分钟先拉满。",
-            "第一步，打开PS5主机“设置”，进入“用户和账号”里的“隐私”菜单，在“您提供的数据”中把设备数据收集从默认的“完整”改为“受限”，只保留维持服务运行必需的最少项，顺手把自动错误报告关掉，避免游戏崩溃前自动截取的画面和视频随日志传走。",
-            "第二步，同一隐私菜单下关闭语音聊天转文字功能的数据收集。DualSense手柄正中本身自带内置麦克风，平时打单机或不打算开麦时，养成顺手按下手柄下方物理静音键的习惯，橘灯亮起才算真正物理掐断拾音。",
-            "第三步，顺手关掉个性化广告、购买推荐，在PlayStation官网的第三方广告设置页面关闭与外部广告商的数据共享，如果之前绑过Discord、Spotify等不太常用的第三方账号，也可以趁机解绑减少跨平台关联。",
-            "第四步，如果你使用的是欧服、英服或美国加州等具备明确隐私立法保护地区的账号，把12月24日收到的那封更新邮件留档，可以通过PlayStation官方消费者隐私请求页面提交书面访问、删除或反对用于AI训练的申请，并保留提交回执。虽然官方条款没承诺这类申请能豁免AI训练，但在监管施压面前，留痕永远比沉默管用。",
-            "一台卖到四千多元的游戏主机，不该在玩家不知情的情况下默许把客厅语音和单机游玩记录变成免费的AI料仓。后续索尼是否会迫于欧美监管与玩家反弹补上独立的AI退出开关，以及欧洲隐私机构的跟进动向，「极轨备忘录」会继续盯紧拆解。"
-          ],
-          "callout": "",
-          "images": []
-        }
-      ],
-      "sources": [
-        {
-          "label": "Sony Interactive Entertainment PlayStation Privacy Policy Version 10",
-          "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
-        },
-        {
-          "label": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-        },
-        {
-          "label": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
-        },
-        {
-          "label": "MakeUseOf",
-          "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/"
-        },
-        {
-          "label": "X (@Pirat_Nation)",
-          "url": "https://x.com/Pirat_Nation/status/2136179985249604073"
-        },
-        {
-          "label": "Reddit (r/privacy)",
-          "url": "https://reddit.com/r/privacy/s/v2SLXAiiZa"
-        }
-      ]
-    },
-    {
-      "id": "w20261227_7807465b",
-      "date": "2026-12-27",
-      "created_at": "2026-12-27T13:20:08+08:00",
-      "category": "全网热议",
-      "title": "140米天桥跨20条货线！海安站房比东台小，真因不在没钱",
-      "lead": "在盐通高铁上直线相距不过四十多公里的两座相邻县级站，东台站只接两条铁路，新建主站房却做到约1.5万平方米；反观坐拥四条铁路交汇、常被叫作苏中铁路枢纽的海安站，主站房竟然只有8,998平方米，成了盐通全线最小站房。掀开两站官方工程账本和股道图才看懂，这笔反差账压根不是谁更有钱，而是站场底盘彻底反着来。",
-      "cover": "",
-      "image_count": 0,
-      "read_minutes": 6,
-      "word_count": 2834,
-      "pinned": false,
-      "sections": [
-        {
-          "heading": "",
-          "paragraphs": [
-            "网上聊起盐通高铁东台站和海安站，光站房面积就吵了好几年。东台站有人写1.48万平方米，有人写2.5万平方米，其实谁都没瞎编，只是把两套口径混在一起了。",
-            "按国务院国资委和设计方公开口径，东台站随盐通高铁拆除老站房重建，纯站房主体建筑面积约1.5万平方米，精确设计约14,850平方米；如果把7,342平方米架空层和2,797平方米架空平台全算进来，澎湃政务披露的站房总建筑面积就达到约2.5万平方米。",
-            "从站台到流线，东台站是标准的新建线侧平式双层站房，外立面用树杈钢结构立柱呼应水绿东台，普速新长场2台4线加盐通高速场2台4线，合起来4台8线，靠10米宽进站天桥和8米宽出站地道串通，清清爽爽。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "站房差六成、站场反着来：海安底下压着整片编组场",
-          "paragraphs": [
-            "镜头切到往南一站的海安站，单看门面确实容易让人愣住。据上铁集团新长车务段通过澎湃政务公布的参数，海安站现用客运站房总建筑面积只有8,998平方米，长139.2米、宽39.1米，候车室一次大约容纳1,000人。",
-            "横向放到盐通高铁全线6座车站里一比更扎眼：大丰站、东台站新建主站房都是1.5万平方米起步，连如皋南站也有1.2万平方米，唯独老牌枢纽海安站的主站房卡在9,000平方米以内，比隔壁东台主站房小了将近5,800多平方米。",
-            "可真把站场股道图摊开，强弱瞬间翻盘。新长车务段官方档案写得很直白：海安站是横列式一级三场二等区段站，整个站场南北拉长12.31公里，东西宽240.8米，下辖富安、泰兴、靖江、如东等9个中间站。",
-            "这里交汇了新长铁路、宁启铁路、海洋铁路和盐通高铁四条线，办理五个方向接发列车。在接通盐通高铁前，海安站内既有线路就已经密布37条，包括货车到发场、调车场和宁启客车场；盐通高铁在东侧再添2台4线高架场后，光客运台线就达到5台11线，全站总股道超过40条，骨子里的站场体量远超东台站。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "不是海安盖不起大站房，是被20多条既有货线硬锁死了",
-          "paragraphs": [
-            "不少坐过车的人纳闷，既然海安是四线交汇的大节点，盐通高铁进站时怎么不干脆推倒重盖一座两三万平方米的新站房？把工程约束拆开看，卡住海安的其实是两道绕不开的硬杠杠。",
-            "先看时间账。东台老站建于2000年，原本只是单线内燃普速小站，既扛不住350公里高铁客流，老站房也没多少保留价值，2019年干脆停办客运四个月彻底拆旧建新，刚好踩中大站房建设窗口。",
-            "海安站的新站房却是2015年2月8日才刚刚建好投用的，配套14,210平方米站台雨棚和10台旅客电梯。2018年盐通高铁全面开工时，这座站房连三年折旧都没跑完，推倒重来根本过不了经济评审账。",
-            "比时间差更要命的，是既有编组场一天都不能停摆。海安站不是只管送旅客的纯客站，而是苏中少有的客货一体区段编组站，站场西边紧贴着既有宁启与普速客场，正中间横着由货车到发线、调车线和简易驼峰组成的庞大货运编组区，还牵着港务专用线和货场联接线。",
-            "盐通高铁作为设计时速350公里的沿海通道干线，既不可能拦腰切穿正在日夜解编的普速货场，还得给中间调车场留出扩建余量。设计方案最后只能绕开老站场，把盐通高速场2台4线整块架在站场最东侧做成高架站台。",
-            "这么一架，就造出了全国县级站里极罕见的夹心布局。经济日报2025年2月实地探访时专门点过这个细节：海安站东西两头是客场，正中间硬生生夹着20余条股道，原有进站天桥被迫向东接长到140米，凌空飞跨整片编组场。",
-            "很多旅客头一次在海安站转乘盐通高铁，觉得走天桥到东侧6、7号高架站台特别费腿，真不是铁路偷懒省材料，而是工程上做出的硬取舍：宁可让进站多走一百多米天桥，也要死保苏中铁路货运编组大动脉不断流。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "一个拉客运通勤，一个吃海铁联运，两站跑出两条区域账",
-          "paragraphs": [
-            "站房和站场的不同长法，几年跑下来，已经实打实改写了东台和海安各自对周边区域的交通带动力。",
-            "先算东台的客运红利账。按中国日报引述国铁集团公开数据，盐通高铁正线长158公里，全线桥梁占比高达94.7%，2020年12月30日通车后，苏北沿海第一次接上全线时速350公里的高速通道。人民网江苏频道披露，东台往来上海的高铁车次已达40多趟，车程压缩到两小时以内。",
-            "借着拆旧建新的机会，东台直接把站前广场、城乡客运、城市公交和长途汽车全拢进高铁站综合交通枢纽，实现了公铁零换乘。往后随着计划2027年底建成的通苏嘉甬高铁南下对接，东台靠这座舒展的新站房和快速通道，承接的是上海、苏州、宁波方向的商务通勤、产业配套和沿海湿地文旅客流。",
-            "再翻海安的物流底账，就更能明白当年死守那20多条货线有多值。凤凰网江苏和中国江苏网的公开数据摆得很硬气：早年海安站货场只有两股长496米的货线，一天只能编两个车皮、几十吨货；依托枢纽改扩建出铁路物流基地后，2020年货物到发突破百万吨，2023年冲过200万吨，2025年前10个月就已突破208万吨，海铁联运班列累计开出802列、36,830车。",
-            "十年累计下来，这座设在县级市里的铁路物流基地已经到发1,300万吨货物、开行3,900列各方向班列，业务半径覆盖周边150公里，把没有深水海港的内陆县城硬生生做成了借港出海的陆港。",
-            "账单落到工厂老板手里更直观。据凤凰网江苏披露，当地一家年出口3.5万标箱的制造企业，改走海安直达上海洋山港的海铁快线后，单只集装箱就能省下1,500元运费，一年直接省出超2,000万元；海安商贸物流产业园各平台累计已帮实体企业压降综合物流成本超过2.5亿元。",
-            "这条货运底盘还在持续加码。2025年11月底，海安物流基地首发直达老挝万象南的中老铁路光伏玻璃专列，把35车70标箱本地光伏板直接送出国门；2026年7月调图增开海安至上海芦潮港海铁联运班列；到2026年11月20日，新华网记录下海安与江都双点齐发班列的节点，共同把南京铁路物流中心年内海铁联运发运量推过500万吨大关。",
-            "平时比火车站，很多人习惯只盯着候车厅够不够气派、站房有没有两三万平方米，动不动拿面积大小给城市排座次。把东台站和海安站并排放一起，这层滤镜立马就破了：东台站的1.5万平方米主站房和公铁零换乘广场，解决的是单一南北高铁通道上的客流提速和城市门面升级；海安站的8,998平方米主站房看似局促，背后却挂着12.31公里长的编组场和一年超200万吨的铁路物流大动脉，把稀缺铁路用地直接换成了当地制造业每箱省几百上千元的硬竞争力。",
-            "往后几年，随着通苏嘉甬、北沿江以及区域海铁联运网络陆续成型，苏中苏北这批县级枢纽的客货分工还会拉得更开。后续江苏沿海铁路网的运力新变化与真实货客账本，「极轨备忘录」会继续盯紧拆解。"
-          ],
-          "callout": "",
-          "images": []
-        }
-      ],
-      "sources": [
-        {
-          "label": "澎湃新闻政务号（东台站总建面与4台8线公开通报）",
-          "url": "https://www.thepaper.cn/newsDetail_forward_9899219"
-        },
-        {
-          "label": "澎湃新闻政务号（上铁新长车务段海安站8998㎡与37条线路档案）",
-          "url": "https://m.thepaper.cn/newsDetail_forward_2346283"
-        },
-        {
-          "label": "中国日报（国铁集团盐通高铁158公里与94.7%桥梁占比开通通报）",
-          "url": "https://cn.chinadaily.com.cn/a/202012/29/WS5feab58ca3101e7ce973805b.html"
-        },
-        {
-          "label": "筑境设计（东台站线侧平式站房与公铁零换乘项目公开说明）",
-          "url": "https://acctn.com/casexq.html?content=161"
-        },
-        {
-          "label": "中国江苏网（海安物流基地海铁联运与企业减负超2.5亿元报道）",
-          "url": "https://jsnews.jschina.com.cn/nt/a/202510/t20251022_s68f89ddfe4b071135945ae4e.shtml"
-        },
-        {
-          "label": "凤凰网江苏（海安物流基地208万吨与单箱省1500元实账报道）",
-          "url": "https://js.ifeng.com/c/8oSTyz3odT9"
-        },
-        {
-          "label": "中共江苏省委新闻网（海安至万象南中老铁路光伏专列首发报道）",
-          "url": "https://zgjssw.gov.cn/shixianchuanzhen/nantong/202512/t20251201_8542563.shtml"
-        },
-        {
-          "label": "新华网（南京铁路物流中心与海安物流基地年内海铁联运破500万吨）",
-          "url": "https://www.news.cn/photo/20261120/16641eb4404e4359842f069825e195af/c.html"
-        }
-      ]
-    },
-    {
-      "id": "w20261227_476a2662",
-      "date": "2026-12-27",
-      "created_at": "2026-12-27T13:15:00+08:00",
-      "category": "科技数码",
-      "title": "装机守DDR4还是上DDR5？新板配5.0，明年底才降价",
-      "lead": "手里有现成DDR4内存，直接留着升级别高价追DDR5；但零基础全新装机别倒回买DDR4，咬牙上DDR5省得锁死升级路。",
-      "cover": "",
-      "image_count": 0,
-      "read_minutes": 3,
-      "word_count": 1527,
-      "pinned": false,
-      "sections": [
-        {
-          "heading": "",
-          "paragraphs": [
-            "眼看要进2027年，板厂却反手给DDR4老平台出新货。12月18日和25日，华擎在日本Dospara渠道开卖两款LGA1700新主板：ATX大板B760 Pro RS/D4 Gen5 WiFi卖19980日元（约124美元），小板B760M卖18980日元（约117美元）。",
-            "两块板子动刀很准：留4条DDR4槽，最高128GB、超频5333+，给8+1+1相供电配Wi-Fi 6E和2.5G网口；最显眼的是把老款PCIe 4.0显卡槽升到PCIe 5.0 x16。",
-            "除了12到14代酷睿，TechPowerUp在12月22日报道提到，它们也能接传闻明年初登场的LGA1700新处理器。此前技嘉也在日本推过同类板子，板厂扎堆给老内存续命，全为应对DDR5高价。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "板厂为何倒回去给老内存续命",
-          "paragraphs": [
-            "这轮存储涨价里，AI数据中心和高带宽内存吃掉大厂大量产能，装机党盯着DDR5看了大半年下不去手。",
-            "集邦咨询12月21日和23日连发两份2027年展望，把固态和内存拐点划清了。闪存因部分云厂商减单叠加扩产，2027年预计转为轻微过剩，消费级固态合约价最快明年一季度先跌0%到5%，上半年逐步走低。",
-            "内存没这么快松口。集邦预计2027年一季度常规DRAM合约价还得涨3%到8%，只是比今年四季度的10%到15%放缓；下半年高位走平，消费级内存真正降价要拖到2027年底。接下来一整年DDR5难回低位，手里有旧条的玩家成了刚需客。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "冲着PCIe 5.0显卡槽换板，真值吗",
-          "paragraphs": [
-            "看到新板把DDR4和PCIe 5.0凑到一块，不少用着B660、B760的老玩家犯嘀咕：换RTX 50系显卡，要不要顺手换5.0新板？实测摆出来，这钱大多能省。",
-            "TechPowerUp测过RTX 5090全档位带宽，从PCIe 5.0 x16降到4.0 x16，1080p到4K平均只差约1%，肉眼根本看不出。主流卡一样，RTX 5060 Ti 16GB跑在4.0 x8下，1080p仅掉2%，2K和4K只掉1%。",
-            "真正吃亏的是8GB显存配8通道的卡。ComputerBase测27款游戏显示，RTX 5060 Ti 8GB在2K下用4.0比5.0平均慢约6%，爆显存时《夺宝奇兵》从40.5帧掉到28.3帧。但TechSpot复测戳破幻想：8GB卡就算插5.0槽，爆显存照样卡顿，加钱买大显存比换板管用。",
-            "还要留心一个细节：华擎两款新板只有主显卡槽上了5.0，M.2固态槽仍是PCIe 4.0 x4（大板3个、小板2个），插5.0固态照样跑不满。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "跨年装机和升级，三类人这样拍板",
-          "paragraphs": [
-            "把新主板、内存走势和实测拼起来，跨年装机按手头配件对号入座就能少花冤枉钱。",
-            "第一类，手里已有16GB或32GB DDR4老条、只换板U的玩家，果断守住DDR4。内存明年底前难大跌，省下一套高价DDR5够把显卡升一档。不过华擎这两款新品目前是日本Dospara独家，国内买现售行货B760 DDR4就行，别加价海淘。",
-            "第二类，手里一根条都没有、从零全新装机的买家，别倒回去买全新DDR4。连DDR4都被行情拽在高位，LGA1700已是接口末代，高价买老内存等于焊死未来升级路。更稳的做法是压缩主板和散热预算，把平台定在DDR5上，先插单根16GB过渡，等2027年底降价再补双通道。",
-            "第三类，机箱里已有PCIe 4.0主板、打算换RTX 50系显卡的玩家，直接留用原板。省下八九百元换板预算全砸进显存，避开8GB入门卡直奔12GB或16GB型号，实战体验比盯着接口版本实在得多。"
-          ],
-          "callout": "",
-          "images": []
-        }
-      ],
-      "sources": [
-        {
-          "label": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/ASRock-launches-new-DDR4-motherboards-with-PCIe-5-0-graphics-support.1484069.0.html"
-        },
-        {
-          "label": "TechPowerUp",
-          "url": "https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700"
-        },
-        {
-          "label": "TrendForce 集邦咨询",
-          "url": "https://trendforce.com/research/download/RP261218KL"
-        },
-        {
-          "label": "TechPowerUp实测",
-          "url": "https://techpowerup.com/review/nvidia-geforce-rtx-5060-ti-pci-express-x8-scaling/31.html"
-        },
-        {
-          "label": "TechSpot",
-          "url": "https://techspot.com/review/3004-nvidia-rtx-5060-ti-pcie-benchmark"
-        }
-      ]
-    },
-    {
-      "id": "w20261227_970d4f18",
-      "date": "2026-12-27",
-      "created_at": "2026-12-27T12:25:00+08:00",
-      "category": "全网热议",
-      "title": "昨跑1万人演练！翔安机场下月一夜转场，最难根本不是值机",
-      "lead": "不少网友还在翻厦门翔安国际机场10月底那场7000人次演练的视频，以为只是找几千名志愿者走一遍排队登机的过场。其实昨天上午，投运前最后一次万人全流程综合演练已经收官，2027年1月21日零时起，运转43年的高崎机场将同步关闭，迎来民航界难度最高的一夜转场，真正要命的硬仗根本不在值机大厅。",
-      "cover": "",
-      "image_count": 0,
-      "read_minutes": 6,
-      "word_count": 2714,
-      "pinned": false,
-      "sections": [
-        {
-          "heading": "",
-          "paragraphs": [
-            "12月26日上午，厦门翔安国际机场刚刚完成投运前第四次全流程综合演练。现场一口气塞进78架次模拟航班、10000人次进出港旅客和6800件次托运行李，连地面路网也直接拉真车上阵，120辆大巴、90辆小客车、约500辆私家车和约600名地铁换乘旅客同时涌向航站楼。",
-            "网上流传最广的7000人次演练实拍，其实是10月31日进行的第二次演练，当时对应的是50架次航班和4800件次托运行李。把时间轴拉通看，这四轮压测走的是非常清晰的爬坡节奏。",
-            "9月22日首次演练先用3000人次、20架次和2000件行李，把航站区、飞行区、公共区153项基础科目跑顺；10月31日拉升到7000人次，首次把海关、边检、空管和国内国际中转全接进来；11月15日第三次直接冲上14000人次、100架次、9400件行李的高峰极限；到了昨天第四次，再按贴近开航首日真实运行状态的1万人次收口复验。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "真难的不是排队值机，是无脚本砸场子",
-          "paragraphs": [
-            "外行看机场演练只盯着大屏幕和值机队，内行盯着的是突发掉链子时整个系统能不能兜住。",
-            "在旅客看得见的前台动线上，翔安机场把大量排队压力提前卸在了主楼外面。乘地铁抵达综合交通中心（GTC）后，不用进航站楼就能在地下出站口或GTC柜台提前打登机牌、办自助托运；入境旅客走到C指廊和D指廊交汇处的海关集中卫检区，面对的是16条一体化通道，把红外测温、核辐射监测和手提行李预检揉进一次过检，这也是海关在新机场落地的31个智慧旅检场景之一。昨天的收官演练还专门增设了厦门至台北模拟航班，把台胞旅客从值机、海关、边检到行李提取整条链子实测了一遍。",
-            "真正让保障团队绷紧神经的，是专门往流程里埋雷。10月底7000人次那场，专门演练了凌晨大面积航班延误滞留疏散、旅客证件遗失、候机楼充电宝自燃和外围道路拥堵；11月中旬1.4万人次那场更狠，直接往四大区域丢进20余种无脚本突发故障，包括验证闸机罢工、托运行李主传送带停摆、航显黑屏、网约车上客区堵死以及地铁换乘口大客流积压；昨天又把重心压向飞行区，重点测货邮装卸机、特种车辆靠机、太古调机、货机全流程以及飞行区运行异常处置。",
-            "过去高崎机场的旧系统是二维表格，飞行区、航站楼、停车场各管一摊；翔安机场的智能联合运控中心把整座空港做成了三维立体图，航班流、旅客流、行李流、货邮流和综合交通流全汇总到同一张屏上。哪条行李分拣带起高峰、哪条进场车道开始排队，后台能直接定位堵点派人介入，四轮演练的核心就是逼着百余家驻场单位把磨合期的卡壳点全部暴露在通航之前。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "离开岛内搬到大嶝岛，出行账到底亏不亏",
-          "paragraphs": [
-            "对习惯了岛内打车二十分钟就进高崎航站楼的老厦门人来说，机场东移到大嶝岛，最实在的顾虑就是路上会不会变远、换乘会不会折腾。",
-            "路程拉长是客观事实，所以环湾立体交通必须拿轨道和零台阶接驳把时间找补回来。按厦门市交通运输部门和官宣方案，两条地铁线将直接嵌入航站楼西侧的GTC负二层，计划与新机场同步投用，分工非常明确。",
-            "地铁3号线机场段从蔡厝站延到翔安机场站，长约10公里、设6座车站，主打站点密、覆盖广。岛内市民在湖滨东路、体育中心、火炬园、五缘湾都能换乘3号线直达，从厦门火车站出发全程大约1小时，票价只需6到7元，哪怕从漳州龙江明珠站坐过来也只要9元。",
-            "赶时间的岛外和动车转机旅客，走的是全长45公里的岛外环湾快线地铁4号线。它串起集美、同安、翔安并直连厦门北站与翔安机场，列车最高设计时速120公里、采用GoA4级全自动运行，过站比3号线少一大截。11月合练实测中，从距离机场直线近9公里的洞庭站出发，搭4号线只要8分钟就能到站。",
-            "进了GTC之后，省力细节抠得很实在。地铁进出站闸机通道从标准60厘米加宽到了90厘米，拖着20寸行李箱可以人箱并行通过；出站口百米范围内并排布设双扶梯和双无障碍直梯，一路无台阶直上GTC三层，已经线上值机的国内旅客穿过连廊，步行3分多钟就能进安检区。开车去的旅客也有南北两座停车楼兜底，总面积近17万平方米、3600个车位加656个充电桩，车位总量超过高崎T3和T4之和，停好车走30秒就能进电梯厅。此外，元翔快线初步规划了4条市内快线和多条城际线路，机场远期还预留了金门专用航站楼用地与厦金大桥接口。"
-          ],
-          "callout": "",
-          "images": []
-        },
-        {
-          "heading": "单跑道撑到2919万，为何敢一夜关高崎",
-          "paragraphs": [
-            "很多人聊天时都会问一句：北京大兴、成都天府都是新旧两场一起飞，厦门为啥偏偏选民航界最难的整体迁建、一夜转场，2027年1月20日夜间到21日零时一停一启，直接让运行43年的高崎机场同步谢幕？",
-            "翻开高崎机场的家底账就明白了。1983年10月22日通航至今，高崎靠着唯一一条跑道，把一座特区的航空需求顶到了物理极限。2025年，高崎全年保障航班19.86万架次、货邮37.7万吨、旅客吞吐量达到2919万人次，创下国内单跑道机场的最高纪录。高峰时段不到2分钟就起降一架飞机，从1993年起连续盈利超过30年。",
-            "但这座距离市区零公里的老机场，四面早已被岛内城区锁死，历经两轮扩建、年吞吐量三次饱和后已寸土难增，净空限高也长期压着厦门地理几何中心的城市生长。按厦门十五五规划纲要，高崎退出历史舞台后，这片黄金地段将解除限高转型建设零碳科技城。不搞双场分流、一次性把高崎209条覆盖五大洲152座机场的航线平移过去，反而能让中转网络和空域资源一步整合到位。",
-            "接棒的大嶝岛新场底子厚了一倍不止：总规批复用地20.16平方公里，单体航站楼55万平方米，是高崎T3和T4总和23.69万平方米的两倍多；整个飞行区976万平方米，相当于1367个足球场。北一跑道长3800米、宽45米，按最高4F级建造，能起降空客A380和波音777-8这类巨无霸宽体机；南一跑道长3600米、4E级，两条跑道间距拉到2250米，南跑道还特意向西错开400米减少干扰。一期直接具备年旅客吞吐量4500万人次、货邮75万吨、起降38万架次的保障能力。",
-            "为了把一夜切换的风险压到最低，翔业集团把百余家运行保障单位的交接动作细拆成了5843项任务和10个专项方案，从校飞、试飞、行业验收、口岸验收到昨天的第四次万人演练一步步闭环。离2027年1月21日零时开航只剩不到一个月，下月这场跨岛一夜大迁徙的最终切换细节与投运首周实测账本，「极轨备忘录」会继续盯紧拆解。"
-          ],
-          "callout": "",
-          "images": []
-        }
-      ],
-      "sources": [
-        {
-          "label": "东南网",
-          "url": "https://xm.fjsen.com/2026-12/26/content_32306185.htm"
-        },
-        {
-          "label": "央广网",
-          "url": "https://xm.cnr.cn/yw/20261102/t20261102_527859694.shtml"
-        },
-        {
-          "label": "福建省人民政府门户网站",
-          "url": "https://fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202612/t20261213_7265388.htm"
-        },
-        {
-          "label": "央视网",
-          "url": "https://local.cctv.com/2026/12/13/ARTI7rWiASrb8d3TTg4iPKG0261213.shtml"
-        },
-        {
-          "label": "泉州网",
-          "url": "https://qzwb.com/gb/content/2026-12/12/content_9266775.htm"
         }
       ]
     }
